@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="horizontal" data-stripe-width="7" data-stripe-gap="11">
+  <style>
+    .body,.trim,.rib{fill:#a9a9a9;stroke:#3d3d3d;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#6e6e6e;stroke:#3d3d3d;stroke-width:1.1}
+    .shade{fill:#000;opacity:.09}
+    .seam{fill:none;stroke:#3d3d3d;stroke-width:.8;opacity:.5}
+    .crease{fill:none;stroke:#3d3d3d;stroke-width:.7;opacity:.22}
+    .stitch{fill:none;stroke:#3d3d3d;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.5}
+    .hardware{fill:#b9b4aa;stroke:#3d3d3d;stroke-width:.6}
+    [data-when*="neck=mock"],[data-when*="closure=zip"]{display:none}
+  </style>
+
+  <!-- Raglan sleeves -->
+  <path id="sleeve" class="body" d="M96,46 C78,54 56,64 46,84 C40,98 37,116 34,140 L26,222 L54,226 L64,148 C66,136 68,128 69,122 L70,120 Z"/>
+  <use href="#sleeve" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff" class="rib" d="M26,222 L54,226 L52,248 L24,244 Z"/>
+  <use href="#cuff" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-shade" class="shade" d="M38,110 C42,130 44,160 42,192 L47,194 C50,160 47,130 42,112 Z"/>
+  <use href="#sleeve-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="elbow" class="crease" d="M32,156 C39,153 48,155 56,160 M30,174 C36,172 43,173 50,176"/>
+  <use href="#elbow" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff-gather" class="crease" d="M27,216 C34,214 44,217 54.6,221"/>
+  <use href="#cuff-gather" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Body and hem band -->
+  <path class="body" d="M98,46 C106,58 134,58 142,46 L144,46 L170,120 L170,256 L70,256 L70,120 L96,46 Z"/>
+  <path id="raglan" class="stitch" d="M95.4,49 L72,118"/>
+  <use href="#raglan" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="side-shade" class="shade" d="M70,124 C77,144 80,176 79,222 L74,226 C75,190 73,150 70,124 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="crease" d="M96,156 C98,190 97,222 95,252 M144,156 C142,190 143,222 145,252 M84,244 C98,248 110,249 120,248 C130,249 142,247 156,244"/>
+  <path class="rib" d="M70,256 L170,256 L168,282 L72,282 Z"/>
+
+  <!-- Crew neck -->
+  <path class="inner" data-when="neck=crew" d="M100,46 C108,40 132,40 140,46 C132,57 108,57 100,46 Z"/>
+  <path class="rib" data-when="neck=crew" d="M94,44 C102,36 138,36 146,44 L140,46 C132,40 108,40 100,46 Z"/>
+  <path class="rib" data-when="neck=crew" d="M94,44 C102,66 138,66 146,44 L140,46 C132,57 108,57 100,46 Z"/>
+
+  <!-- Mock neck with a quarter zip -->
+  <path class="rib" data-when="neck=mock" d="M100,26 L140,26 L144,49 C134,57 106,57 96,49 Z"/>
+  <path class="inner" data-when="neck=mock" d="M100,26 C108,22 132,22 140,26 C132,30 108,30 100,26 Z"/>
+  <path class="seam" data-when="neck=mock" d="M98.2,40 C108,45 132,45 141.8,40"/>
+  <path class="inner" data-when="neck=mock;closure=zip" d="M117.4,28 L122.6,28 L122.6,104 L117.4,104 Z"/>
+  <path class="stitch" data-when="neck=mock;closure=zip" d="M115.6,30 L115.6,106 L124.4,106 L124.4,30"/>
+  <path class="hardware" data-when="neck=mock;closure=zip" d="M119,28 L121,28 L121,102 L119,102 Z"/>
+  <path class="hardware" data-when="neck=mock;closure=zip" d="M118,34 L122,34 L123,40 L121.4,50 L118.6,50 L117,40 Z"/>
+</svg>

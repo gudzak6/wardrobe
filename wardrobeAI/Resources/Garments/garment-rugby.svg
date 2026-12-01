@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="horizontal" data-stripe-width="13" data-stripe-gap="13">
+  <style>
+    .body,.trim,.rib{fill:#24365a;stroke:#10182a;stroke-width:1.1;stroke-linejoin:round}
+    .accent{fill:#efe9dc;stroke:#10182a;stroke-width:1.1}
+    .inner{fill:#16213a;stroke:#10182a;stroke-width:1.1}
+    .shade{fill:#000;opacity:.12}
+    .seam{fill:none;stroke:#fff;stroke-width:.8;opacity:.25}
+    .crease{fill:none;stroke:#fff;stroke-width:.7;opacity:.12}
+    .stitch{fill:none;stroke:#fff;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.3}
+    .button{fill:#efe9dc;stroke:#10182a;stroke-width:.6}
+    [data-when*="trim=accent"]{display:none}
+  </style>
+
+  <!-- Sleeves and rib cuffs -->
+  <path id="sleeve" class="body" d="M64,60 C52,63 44,73 40,90 L25,214 L52,219 L67,134 C69,128 72,123 72,120 C72,104 69,82 64,60 Z"/>
+  <use href="#sleeve" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff" class="rib" d="M25,214 L52,219 L49,240 L22,235 Z"/>
+  <use href="#cuff" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="elbow" class="crease" d="M36,150 C42,147 51,149 58,153 M34,166 C40,164 47,165 53,168"/>
+  <use href="#elbow" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Body with a taped hem and side vents -->
+  <path class="inner" d="M98,48 C106,42 134,42 142,48 C134,58 106,58 98,48 Z"/>
+  <path class="body" d="M98,48 C106,58 134,58 142,48 L176,60 C171,82 168,104 168,120 L168,274 L72,274 L72,120 C72,104 69,82 64,60 Z"/>
+  <path id="side-shade" class="shade" d="M72,122 C78,140 81,170 80,214 L75,218 C76,184 75,148 72,122 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="crease" d="M98,150 C100,186 99,226 96,270 M142,150 C140,186 141,226 144,270"/>
+  <path class="stitch" d="M72.6,268.6 L167.4,268.6"/>
+  <path id="vent" class="seam" d="M72,256 L77,256 L77,274"/>
+  <use href="#vent" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="shoulder" class="seam" d="M98,48 L64,60"/>
+  <use href="#shoulder" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Woven placket -->
+  <path class="trim" data-when="trim=plain" d="M113,58 L127,58 L127,118 L113,118 Z"/>
+  <path class="accent" data-when="trim=accent" d="M113,58 L127,58 L127,118 L113,118 Z"/>
+  <path class="stitch" d="M114.6,60 L114.6,116.4 L125.4,116.4 L125.4,60"/>
+  <circle class="button" cx="120" cy="80" r="2.5"/>
+  <circle class="button" cx="120" cy="102" r="2.5"/>
+
+  <!-- Woven collar: stand and wide leaves -->
+  <path class="trim" data-when="trim=plain" d="M98,48 C106,58 134,58 142,48 L143,55 C135,66 105,66 97,55 Z"/>
+  <path class="accent" data-when="trim=accent" d="M98,48 C106,58 134,58 142,48 L143,55 C135,66 105,66 97,55 Z"/>
+  <path id="leaf" class="trim" data-when="trim=plain" d="M119,64 L99,46 C93,47 88,51 85,56 L94,82 C105,79 113,73 119,64 Z"/>
+  <use href="#leaf" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="leaf-accent" class="accent" data-when="trim=accent" d="M119,64 L99,46 C93,47 88,51 85,56 L94,82 C105,79 113,73 119,64 Z"/>
+  <use href="#leaf-accent" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="leaf-stitch" class="stitch" d="M87.6,58 L95.6,79.4 C104.6,77 111.4,72.4 116.4,64.6"/>
+  <use href="#leaf-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+</svg>

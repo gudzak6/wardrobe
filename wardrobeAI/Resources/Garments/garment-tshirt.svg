@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="horizontal" data-stripe-width="6" data-stripe-gap="10">
+  <style>
+    .body,.trim,.rib{fill:#d9d4ca;stroke:#4a463f;stroke-width:1.1;stroke-linejoin:round}
+    .accent{fill:#2a2a2a;stroke:#4a463f;stroke-width:1.1}
+    .inner{fill:#9c968b;stroke:#4a463f;stroke-width:1.1}
+    .shade{fill:#000;opacity:.08}
+    .seam{fill:none;stroke:#4a463f;stroke-width:.8;opacity:.55}
+    .crease{fill:none;stroke:#4a463f;stroke-width:.7;opacity:.22}
+    .stitch{fill:none;stroke:#4a463f;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.5}
+    .button{fill:#f1eee8;stroke:#4a463f;stroke-width:.6}
+    [data-when*="sleeve=long"],[data-when*="neck=henley"],[data-when*="trim=ringer"],[data-when*="pocket=yes"]{display:none}
+  </style>
+
+  <!-- Short sleeves -->
+  <path id="sleeve-short" class="body" data-when="sleeve=short" d="M64,60 C52,63 44,73 40,90 L33,132 L67,139 L72,120 C72,104 69,82 64,60 Z"/>
+  <use href="#sleeve-short" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-hem" class="stitch" data-when="sleeve=short;trim=plain" d="M34,127 L67.8,134"/>
+  <use href="#sleeve-hem" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-ringer" class="accent" data-when="sleeve=short;trim=ringer" d="M34.4,125 L68.4,132 L67,139 L33,132 Z"/>
+  <use href="#sleeve-ringer" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-fold" class="crease" data-when="sleeve=short" d="M44,100 C50,108 56,114 64,118"/>
+  <use href="#sleeve-fold" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Long sleeves with rib cuffs -->
+  <path id="sleeve-long" class="body" data-when="sleeve=long" d="M64,60 C52,63 44,73 40,90 L27,224 L51,228 L66,134 C69,128 72,123 72,120 C72,104 69,82 64,60 Z"/>
+  <use href="#sleeve-long" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff" class="rib" data-when="sleeve=long;trim=plain" d="M27,224 L51,228 L49.4,244 L25.4,240 Z"/>
+  <use href="#cuff" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff-ringer" class="accent" data-when="sleeve=long;trim=ringer" d="M27,224 L51,228 L49.4,244 L25.4,240 Z"/>
+  <use href="#cuff-ringer" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="elbow" class="crease" data-when="sleeve=long" d="M35,152 C41,149 50,151 57,155 M33,170 C38,168 45,169 51,172"/>
+  <use href="#elbow" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Body -->
+  <path class="inner" d="M98,48 C106,42 134,42 142,48 C134,58 106,58 98,48 Z"/>
+  <path class="body" d="M98,48 C106,58 134,58 142,48 L176,60 C171,82 168,104 168,120 L168,270 L72,270 L72,120 C72,104 69,82 64,60 Z"/>
+  <path id="side-shade" class="shade" d="M72,122 C78,140 81,170 80,214 L75,218 C76,184 75,148 72,122 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="crease" d="M98,150 C100,186 99,226 96,266 M142,150 C140,186 141,226 144,266"/>
+  <path class="stitch" d="M72.6,264.6 L167.4,264.6"/>
+  <path id="shoulder" class="seam" d="M98,48 L64,60"/>
+  <use href="#shoulder" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Chest pocket -->
+  <path class="trim" data-when="pocket=yes" d="M136,82 L156,82 L156,104 C156,106 154.6,107 152.4,107 L139.6,107 C137.4,107 136,106 136,104 Z"/>
+  <path class="stitch" data-when="pocket=yes" d="M136.6,85.4 L155.4,85.4"/>
+
+  <!-- Henley placket -->
+  <path class="trim" data-when="neck=henley" d="M115,56 L125,56 L125,106 L115,106 Z"/>
+  <path class="stitch" data-when="neck=henley" d="M116.3,58 L116.3,104.6 L123.7,104.6 L123.7,58"/>
+  <circle class="button" data-when="neck=henley" cx="120" cy="68" r="2"/>
+  <circle class="button" data-when="neck=henley" cx="120" cy="81" r="2"/>
+  <circle class="button" data-when="neck=henley" cx="120" cy="94" r="2"/>
+
+  <!-- Neck band -->
+  <path class="rib" data-when="trim=plain" d="M94,46 C102,38 138,38 146,46 L142,48 C134,42 106,42 98,48 Z"/>
+  <path class="rib" data-when="trim=plain" d="M98,48 C106,58 134,58 142,48 L146,46 C137,63 103,63 94,46 Z"/>
+  <path class="accent" data-when="trim=ringer" d="M94,46 C102,38 138,38 146,46 L142,48 C134,42 106,42 98,48 Z"/>
+  <path class="accent" data-when="trim=ringer" d="M98,48 C106,58 134,58 142,48 L146,46 C137,63 103,63 94,46 Z"/>
+</svg>

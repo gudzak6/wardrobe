@@ -1,0 +1,2852 @@
+{
+  "items": [
+    {
+      "id": "fa265526-5cc4-575b-833e-81c7da6fc9bb",
+      "name": "Grey trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Grey straight trousers.",
+      "imageFilename": "03AB57ED-3271-4C31-B9A9-C2EDD1478937_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 0
+    },
+    {
+      "id": "a3165773-da3f-5020-a239-95f7db616178",
+      "name": "Brown short-sleeve shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A brown short-sleeve button-down.",
+      "imageFilename": "03EE3D37-109D-42F9-A5C7-A94692578144_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 1
+    },
+    {
+      "id": "e5060d0a-81cd-591a-80bf-ba98dcfa523d",
+      "name": "White button-down",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "White",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "office"
+      ],
+      "formality": "office",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "light",
+      "summary": "A white long-sleeve button-down.",
+      "imageFilename": "05CED0E1-6C95-4D00-BF44-EF145588A858_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 2
+    },
+    {
+      "id": "cfe34567-dc82-553b-bd7e-9fab129e25d3",
+      "name": "White short-sleeve shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "White",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A white short-sleeve button-down.",
+      "imageFilename": "09BBD819-16A4-4A4A-9753-98431187AB54_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 3
+    },
+    {
+      "id": "3a553d8e-8641-5a00-b6f2-064429a9a4a3",
+      "name": "Blue striped button-down",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Blue",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "stripe",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "light",
+      "summary": "A blue and white striped button-down.",
+      "imageFilename": "0C859CFA-1777-41E8-AE04-4808B3A56BB4_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 4
+    },
+    {
+      "id": "faddb519-ee2e-520e-8ee0-ecc9af3258fe",
+      "name": "Light blue oxford shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": "H&M",
+      "primaryColor": "Light blue",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "office"
+      ],
+      "formality": "office",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "light",
+      "summary": "A light blue oxford button-down.",
+      "imageFilename": "0DCCC526-68D8-45D9-B893-87FA6B494DBD_1_201_a.jpeg",
+      "wearCount": 4,
+      "sortIndex": 5
+    },
+    {
+      "id": "c70f6db2-02c2-56dc-b85c-e5d8fab95acf",
+      "name": "Olive quarter-zip",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Olive",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "An olive knit quarter-zip.",
+      "imageFilename": "0F79305F-1AA3-4871-A067-20CC60C85826_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 6
+    },
+    {
+      "id": "94891be3-e126-5be6-a884-924490003973",
+      "name": "Brown polo",
+      "category": "tops",
+      "subcategory": "polo",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "light",
+      "summary": "A brown short-sleeve polo.",
+      "imageFilename": "0FCDA89E-1698-49C1-A12C-668CB816E159_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 7
+    },
+    {
+      "id": "909e82e4-614f-5fc3-94a9-f60be9d8b7eb",
+      "name": "Charcoal pleated trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Charcoal",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "office"
+      ],
+      "formality": "office",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Charcoal pleated trousers.",
+      "imageFilename": "1411ED3F-F31A-45B0-A455-F3E1562DD25B_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 8
+    },
+    {
+      "id": "22604e08-a562-5a62-a23e-6bc23ebb7eb2",
+      "name": "Olive long-sleeve shirt",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": null,
+      "primaryColor": "Olive",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "tonal"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "An olive long-sleeve shirt.",
+      "imageFilename": "14A47038-BB11-4E3E-A13A-3A3F1FF53351_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 9
+    },
+    {
+      "id": "0c5fbd6d-0d89-5ce0-8675-a45ed3250c12",
+      "name": "Light blue polo",
+      "category": "tops",
+      "subcategory": "polo",
+      "brand": "Polo Ralph Lauren",
+      "primaryColor": "Light blue",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "light",
+      "summary": "A light blue short-sleeve polo.",
+      "imageFilename": "19088984-8734-46B2-B09E-044D4EC70123_1_201_a.jpeg",
+      "wearCount": 3,
+      "sortIndex": 10
+    },
+    {
+      "id": "fb05e6c2-e197-59a5-9962-3c2dcdd0b86b",
+      "name": "Blue stripe shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Blue",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "stripe",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "light",
+      "summary": "A blue and white vertical-stripe shirt.",
+      "imageFilename": "1AB2C1E0-FB98-4D69-8261-7925BA363CFF_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 11
+    },
+    {
+      "id": "89472c3c-b81b-5e71-af20-bd1cd2180e5b",
+      "name": "Brown plaid shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "plaid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "textured"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "mild",
+      "summary": "A brown plaid button-down.",
+      "imageFilename": "1BDD5D03-B167-46FA-87CB-74F0E3E8A01E_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 12
+    },
+    {
+      "id": "0f9beb5b-2b50-57fc-8fc4-c06b98d441f9",
+      "name": "Navy trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "office"
+      ],
+      "formality": "office",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Navy straight trousers.",
+      "imageFilename": "1CEF0B68-7B14-400A-9620-C523D7F5E19D_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 13
+    },
+    {
+      "id": "b1af92fe-7c5e-5755-8f55-a8560f982a86",
+      "name": "Blue jeans",
+      "category": "bottoms",
+      "subcategory": "jeans",
+      "brand": null,
+      "primaryColor": "Blue",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Denim",
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Mid-blue jeans.",
+      "imageFilename": "216DEE08-785D-4CF6-9890-9C75067434F5_1_201_a.jpeg",
+      "wearCount": 11,
+      "sortIndex": 14
+    },
+    {
+      "id": "dfcab023-65b5-5f8f-b5f5-9f1c0f53f5ea",
+      "name": "Grey v-neck sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [
+        "Black"
+      ],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A grey v-neck sweater with dark trim.",
+      "imageFilename": "2D171C7A-433B-4480-BE83-C871B9AB0F4F_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 15
+    },
+    {
+      "id": "1376f663-8a15-5fc7-a919-524b0ec641e7",
+      "name": "Green long-sleeve polo",
+      "category": "tops",
+      "subcategory": "polo",
+      "brand": null,
+      "primaryColor": "Green",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "A green long-sleeve polo.",
+      "imageFilename": "2E9AC04F-6493-45EB-B09B-3F2B730ECAF6_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 16
+    },
+    {
+      "id": "8500b8d2-4d71-5a01-9cb0-be37780b9406",
+      "name": "Olive long-sleeve tee",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": null,
+      "primaryColor": "Olive",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "tonal"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "An olive long-sleeve tee.",
+      "imageFilename": "2F6812FF-0EBE-403A-9603-3DF2D394D77B_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 17
+    },
+    {
+      "id": "d77e918a-f61f-5556-bf69-cc6efbe5c364",
+      "name": "Light blue zip jacket",
+      "category": "outerwear",
+      "subcategory": "jacket",
+      "brand": null,
+      "primaryColor": "Light blue",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "A light blue zip jacket.",
+      "imageFilename": "31274404-BD37-4862-B2F4-BE534C69D5F3_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 18
+    },
+    {
+      "id": "8cc15ad7-0e70-5a70-bad7-59416fa9f883",
+      "name": "Burgundy sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Burgundy",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "tonal"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A burgundy crewneck sweater.",
+      "imageFilename": "365AF1E0-913E-4382-99F8-1D11DF592341_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 19
+    },
+    {
+      "id": "89ca2df9-29ca-5009-b7e2-5dd9564eadf0",
+      "name": "Black striped sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Black",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "stripe",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "textured"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A black sweater with thin white stripes.",
+      "imageFilename": "39BF02D4-7228-403D-8DB2-3313F8446DA2_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 20
+    },
+    {
+      "id": "56a42132-5c2b-5b2b-af01-b6763aed66d4",
+      "name": "Navy ringer tee",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A navy tee with a white ringer collar.",
+      "imageFilename": "3A951C4C-507C-4E86-939A-E9060A04A8A3_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 21
+    },
+    {
+      "id": "6f086150-e5ca-576b-8583-ae8deda89433",
+      "name": "Grey long-sleeve shirt",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "A heather grey long-sleeve shirt.",
+      "imageFilename": "3FDDB066-2783-48EB-A8EC-2A669AA7BFD9_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 22
+    },
+    {
+      "id": "f2a39d32-2ef7-580f-bf5b-de1c4cbd4bb4",
+      "name": "Black trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Black",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Black straight trousers.",
+      "imageFilename": "481DA4EC-A91F-43A5-9AC4-02A37C2A0D84_1_201_a.jpeg",
+      "wearCount": 3,
+      "sortIndex": 23
+    },
+    {
+      "id": "c5dcf22c-e62d-59ed-b01f-11dc2829fa29",
+      "name": "Black overshirt",
+      "category": "outerwear",
+      "subcategory": "jacket",
+      "brand": null,
+      "primaryColor": "Black",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "A black overshirt with chest pockets.",
+      "imageFilename": "4CA17625-F307-441D-AA9F-C12BAFB21583_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 24
+    },
+    {
+      "id": "b4eee413-d6c8-5870-9b44-f2061913a747",
+      "name": "Grey striped polo",
+      "category": "tops",
+      "subcategory": "polo",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [
+        "Navy",
+        "Red"
+      ],
+      "pattern": "stripe",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "light",
+      "summary": "A grey polo with a navy and red chest stripe.",
+      "imageFilename": "4EA54BEC-2958-438E-8D91-6B248AA4EDF2_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 25
+    },
+    {
+      "id": "1048e197-d37a-56f7-bd65-08618473a4e4",
+      "name": "Black long-sleeve tee",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": null,
+      "primaryColor": "Black",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "A black long-sleeve tee.",
+      "imageFilename": "56BB3A24-196C-42C1-9C3F-B6E7771BBA7C_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 26
+    },
+    {
+      "id": "537e052f-10fe-5150-8007-01063a8be8f6",
+      "name": "Olive sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Olive",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "An olive crewneck sweater.",
+      "imageFilename": "5777BD9A-0EAC-4E9F-9B47-FB6696B1B93C_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 27
+    },
+    {
+      "id": "286cae1a-9a90-5a6d-9e9c-73a40acd12f5",
+      "name": "Grey patterned shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "check",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "light",
+      "summary": "A grey micro-pattern button-down.",
+      "imageFilename": "58CC7C85-387E-4D70-82CE-3B3F46549600_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 28
+    },
+    {
+      "id": "b1f70f24-2b98-528c-bd77-febcb65e88e2",
+      "name": "Tan jacket",
+      "category": "outerwear",
+      "subcategory": "jacket",
+      "brand": null,
+      "primaryColor": "Tan",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "A tan zip jacket.",
+      "imageFilename": "5A8187D0-5057-4393-AF2D-158B4BEC45FA_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 29
+    },
+    {
+      "id": "e87806a8-d67d-5256-a8bb-251ce835fbad",
+      "name": "Burgundy patterned shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Burgundy",
+      "secondaryColors": [],
+      "pattern": "check",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "mild",
+      "summary": "A burgundy patterned button-down.",
+      "imageFilename": "5D3C3599-A110-4EDA-A864-A5F7887787B3_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 30
+    },
+    {
+      "id": "97d922b6-285a-598f-8719-fd01bc66ff4d",
+      "name": "White trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "White",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "White trousers.",
+      "imageFilename": "5E6F9786-F50D-47CD-A2C9-3841B2E90B5D_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 31
+    },
+    {
+      "id": "f5aab162-081d-5925-8290-e48959c72c8b",
+      "name": "Light blue jeans",
+      "category": "bottoms",
+      "subcategory": "jeans",
+      "brand": null,
+      "primaryColor": "Light blue",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Denim",
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Light blue jeans.",
+      "imageFilename": "66D3F325-1C1C-452E-BA7C-54B9037ABAE7_1_201_a.jpeg",
+      "wearCount": 4,
+      "sortIndex": 32
+    },
+    {
+      "id": "3f902e91-5205-51c2-bb97-b0eac43a2acd",
+      "name": "Teal sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Teal",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "tonal"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A teal crewneck sweater.",
+      "imageFilename": "6C0CE110-1EA7-45FA-A2B3-7D3C65B1DFF0_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 33
+    },
+    {
+      "id": "8325a770-b8e9-5638-b4bd-445d6f171c88",
+      "name": "White pants",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "White",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "White straight pants.",
+      "imageFilename": "6C15FDEF-1A91-4EA7-957B-2D91130C23DB_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 34
+    },
+    {
+      "id": "24f856a0-a26c-597a-aa68-9cd1eb35aaf9",
+      "name": "Pale blue jeans",
+      "category": "bottoms",
+      "subcategory": "jeans",
+      "brand": null,
+      "primaryColor": "Light blue",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Denim",
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "mild",
+      "summary": "A pale wash of blue jeans.",
+      "imageFilename": "6C410A8A-E892-408D-A74F-0D744F556DC3_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 35
+    },
+    {
+      "id": "486c8933-ec3f-5c66-b7b9-d6be68c40b95",
+      "name": "Brown knit sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "textured"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A brown crewneck knit.",
+      "imageFilename": "6C46B8EC-1828-4468-A30E-370EB86E66C9_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 36
+    },
+    {
+      "id": "1aa8e1f7-ea05-59a2-9005-428949fc23b2",
+      "name": "Charcoal wide trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Charcoal",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "mild",
+      "summary": "Charcoal wide-leg trousers.",
+      "imageFilename": "6E1CB8EF-E319-4B10-B35F-079E4B1D5A1A_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 37
+    },
+    {
+      "id": "829b1f76-7788-540c-86b4-ae99d71e9e87",
+      "name": "Black zip jacket",
+      "category": "outerwear",
+      "subcategory": "jacket",
+      "brand": null,
+      "primaryColor": "Black",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "A black zip jacket.",
+      "imageFilename": "6E9B1CF0-A2FF-4EC6-A69E-D8173EBCF278_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 38
+    },
+    {
+      "id": "a8db57c7-60ed-5bed-9ba4-55e67ac9f1cf",
+      "name": "Green striped long-sleeve",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": null,
+      "primaryColor": "Green",
+      "secondaryColors": [
+        "Navy",
+        "Yellow"
+      ],
+      "pattern": "stripe",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "A green long-sleeve shirt with narrow stripes.",
+      "imageFilename": "70259097-3EB8-43B0-943D-79F538CD82ED_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 39
+    },
+    {
+      "id": "abaca446-be7d-56cf-97b3-bdee0151f719",
+      "name": "Cream knit sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Cream",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "classic"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A cream crewneck knit.",
+      "imageFilename": "738446C2-1D3A-43B2-9458-97834E1EFB0C_1_201_a.jpeg",
+      "wearCount": 3,
+      "sortIndex": 40
+    },
+    {
+      "id": "69ea15d9-2399-5ea7-80cb-60c3583296d2",
+      "name": "Ivory sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Ivory",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "classic"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "An ivory crewneck sweater.",
+      "imageFilename": "73C5C64F-ACD8-4604-9D45-4368404B110F_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 41
+    },
+    {
+      "id": "443dd6df-93b8-580f-905c-17f66a28c4e9",
+      "name": "Black short-sleeve knit",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Black",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "light",
+      "summary": "A black short-sleeve knit button-up.",
+      "imageFilename": "743B8A83-D507-4BDB-9633-30700EB194A9_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 42
+    },
+    {
+      "id": "cda5891d-2127-5e41-96b2-06545d6f5d71",
+      "name": "Olive trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Olive",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "Olive trousers.",
+      "imageFilename": "7525F5BF-EB7A-4C2C-A4A7-F54BF76F0687_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 43
+    },
+    {
+      "id": "3c5f329a-44a7-505d-90ee-0d6bd2cf6133",
+      "name": "Medium blue jeans",
+      "category": "bottoms",
+      "subcategory": "jeans",
+      "brand": null,
+      "primaryColor": "Blue",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Denim",
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Medium-blue jeans.",
+      "imageFilename": "77411230-D9D5-478C-9018-F26F86056D93_1_201_a.jpeg",
+      "wearCount": 3,
+      "sortIndex": 44
+    },
+    {
+      "id": "3e7e5dae-efcb-58a5-925a-b57c62b7cb8e",
+      "name": "Brown short-sleeve polo",
+      "category": "tops",
+      "subcategory": "polo",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A brown short-sleeve polo with an open collar.",
+      "imageFilename": "7C63A716-1513-4FDA-BCFF-4CA3C362168D_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 45
+    },
+    {
+      "id": "cfca36eb-0594-50d5-af73-7bb529f95a8e",
+      "name": "Grey textured coat",
+      "category": "outerwear",
+      "subcategory": "coat",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "textured",
+        "classic"
+      ],
+      "formality": "elevated",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "warmth": "heavy",
+      "summary": "A grey textured wrap coat.",
+      "imageFilename": "7DBF1D96-F4B7-4C44-8A52-12B11969367F_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 46
+    },
+    {
+      "id": "03fe8b37-029a-5d52-b31f-979b07aefe35",
+      "name": "Black polo",
+      "category": "tops",
+      "subcategory": "polo",
+      "brand": "Calvin Klein",
+      "primaryColor": "Black",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "light",
+      "summary": "A black short-sleeve polo.",
+      "imageFilename": "81008311-E3DF-4BB7-89C6-F688325B7648_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 47
+    },
+    {
+      "id": "b14f5a90-efb5-5c52-b2b8-bc01820180be",
+      "name": "Light grey jeans",
+      "category": "bottoms",
+      "subcategory": "jeans",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Denim",
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Light grey jeans.",
+      "imageFilename": "82B4531D-75DD-4550-8C87-C839ACF9A764_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 48
+    },
+    {
+      "id": "485f5a01-2dab-5817-a800-4dab776d175a",
+      "name": "Brown crewneck sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "classic"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A brown crewneck sweater.",
+      "imageFilename": "82EB83C2-CB17-498E-AA61-2216D0212C7E_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 49
+    },
+    {
+      "id": "17ba1b7d-f359-56bd-89d9-40b86cad0077",
+      "name": "Black knit polo",
+      "category": "tops",
+      "subcategory": "polo",
+      "brand": null,
+      "primaryColor": "Black",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "light",
+      "summary": "A black short-sleeve knit polo.",
+      "imageFilename": "86789943-4C2E-4F57-BE76-E00F40B1D514_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 50
+    },
+    {
+      "id": "ddd7fd6b-4ff0-500b-962c-ea77a05c1250",
+      "name": "Plaid flannel shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Multi",
+      "secondaryColors": [
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "pattern": "plaid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "textured"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "A multicolor plaid flannel.",
+      "imageFilename": "86E7A39B-DB36-48BF-A8CA-B29026898E8D_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 51
+    },
+    {
+      "id": "c89384ba-9a55-5a60-a182-d3c304cf1507",
+      "name": "Brown blazer",
+      "category": "outerwear",
+      "subcategory": "blazer",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "office"
+      ],
+      "formality": "office",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "mild",
+      "summary": "A brown blazer.",
+      "imageFilename": "8B4CF0EF-FBC5-4BF0-B9AF-415019CFACC6_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 52
+    },
+    {
+      "id": "ce62dda5-a75b-539c-8bd0-66d67e624798",
+      "name": "Grey jeans",
+      "category": "bottoms",
+      "subcategory": "jeans",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Denim",
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Grey jeans.",
+      "imageFilename": "97FCE2D4-3E93-4A43-AB66-C617B48FE424_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 53
+    },
+    {
+      "id": "66737d9d-958c-5dd8-9b3c-8f58b85ee4fe",
+      "name": "Navy casual trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Navy casual trousers.",
+      "imageFilename": "9E47E8EE-E922-4F83-8974-29902BEECA01_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 54
+    },
+    {
+      "id": "b9322484-eda2-5074-ba18-11171c56198f",
+      "name": "Brown corduroy jacket",
+      "category": "outerwear",
+      "subcategory": "jacket",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Corduroy",
+      "fit": null,
+      "styleTags": [
+        "textured",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A brown corduroy jacket.",
+      "imageFilename": "A392777D-A9FA-42A0-87F4-FF0A70BA982E_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 55
+    },
+    {
+      "id": "c60352f8-f9a1-58ee-b235-7f38959f41c0",
+      "name": "Navy cable-knit sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "textured"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "warmth": "warm",
+      "summary": "A navy cable-knit sweater.",
+      "imageFilename": "A7F4D9AF-1BAE-40CD-B317-4EDF26851C80_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 56
+    },
+    {
+      "id": "f80aef3e-aae0-598e-a6a7-2310c5edf0f3",
+      "name": "Grey half-zip",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": "The North Face",
+      "primaryColor": "Grey",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A grey half-zip fleece.",
+      "imageFilename": "A921ECBC-6190-440E-9A6A-FDB6DFF7F48D_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 57
+    },
+    {
+      "id": "814dd3e9-a410-5a93-bcf0-c1fcff1752e1",
+      "name": "Navy tailored trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "office"
+      ],
+      "formality": "office",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Navy tailored trousers.",
+      "imageFilename": "ABD4B765-8484-4892-B1F6-4D12313927E3_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 58
+    },
+    {
+      "id": "addf973f-2a23-5253-96d2-71b74ab72bd7",
+      "name": "Black straight trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Black",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Black straight trousers.",
+      "imageFilename": "AE4A54DD-CC0E-444E-8AD4-E47754E32CA9_1_201_a.jpeg",
+      "wearCount": 4,
+      "sortIndex": 59
+    },
+    {
+      "id": "3ffd6589-6420-5d93-9390-f198e5808b04",
+      "name": "Grey cardigan",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A grey button cardigan.",
+      "imageFilename": "B076538A-7520-4BDF-8455-295BFDA148C2_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 60
+    },
+    {
+      "id": "e6109809-6832-51a3-8321-8f4ce5fccfe5",
+      "name": "Cream cable-knit sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Cream",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "textured"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "warmth": "warm",
+      "summary": "A cream cable-knit sweater.",
+      "imageFilename": "B30E765D-7843-4767-9374-2AF70964BE3A_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 61
+    },
+    {
+      "id": "b0992458-a261-586d-ba67-04ee9757cbc6",
+      "name": "Pale yellow shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Yellow",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A pale yellow button-down.",
+      "imageFilename": "B39DB5D3-B866-494B-BB15-966045CF105C_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 62
+    },
+    {
+      "id": "dc857d63-6545-5961-b50a-a67cc482b282",
+      "name": "Brown short-sleeve button-down",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A brown short-sleeve button-down.",
+      "imageFilename": "BBF0EEB2-DC85-4C76-A09B-C5E1EF965B34_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 63
+    },
+    {
+      "id": "5970a3e9-40fb-5a63-b156-d2a34b0586e3",
+      "name": "Navy plaid trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [],
+      "pattern": "plaid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "textured"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "mild",
+      "summary": "Navy plaid trousers.",
+      "imageFilename": "C3B42518-93BE-4BCE-BD5F-4D5E926DF05E_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 64
+    },
+    {
+      "id": "9f5b9b85-9cf1-59c4-a2b7-208fe2ef1ebc",
+      "name": "Navy striped polo",
+      "category": "tops",
+      "subcategory": "polo",
+      "brand": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "stripe",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A navy polo with white stripes.",
+      "imageFilename": "C3BAB8E2-23C4-4C0B-A197-F7A003BFA611_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 65
+    },
+    {
+      "id": "c4f902cd-d77f-5a38-a419-c7b7d82eaaa2",
+      "name": "White T-shirt",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": null,
+      "primaryColor": "White",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A plain white short-sleeve T-shirt.",
+      "imageFilename": "C4C97F2B-0F88-4286-ACF4-E4DF0F4D3105_1_201_a.jpeg",
+      "wearCount": 8,
+      "sortIndex": 66
+    },
+    {
+      "id": "ffdb8d53-e9f3-5fad-9c75-f390df78a47c",
+      "name": "Burgundy long-sleeve",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": null,
+      "primaryColor": "Burgundy",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "tonal"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "A burgundy long-sleeve shirt.",
+      "imageFilename": "C717FD93-65FE-4EBD-BDCC-50283002E6B3_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 67
+    },
+    {
+      "id": "67557125-9c23-55cd-8793-852e7040aac4",
+      "name": "Grey quarter-zip",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A grey quarter-zip sweater.",
+      "imageFilename": "C7AAE6C2-EB15-4D33-B07B-08A72E01C196_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 68
+    },
+    {
+      "id": "d59bb330-a37c-5480-84a1-653f49284470",
+      "name": "Black long-sleeve shirt",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": null,
+      "primaryColor": "Black",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "A black long-sleeve shirt.",
+      "imageFilename": "C812BF0A-8D30-46C8-80FD-5D7C037DFCA2_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 69
+    },
+    {
+      "id": "feb38886-a0f3-5f60-b071-076cf7eb12a6",
+      "name": "Brown T-shirt",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": "Uniqlo",
+      "primaryColor": "Brown",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A brown short-sleeve T-shirt.",
+      "imageFilename": "C8C32167-1B00-480B-AE5A-BAD594992290_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 70
+    },
+    {
+      "id": "41c2023f-4fff-5ed3-91e9-0b1820a07bed",
+      "name": "Navy polo",
+      "category": "tops",
+      "subcategory": "polo",
+      "brand": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "light",
+      "summary": "A navy short-sleeve polo.",
+      "imageFilename": "CD0A74F2-2936-4511-8CB5-DF5C2AECBB9E_1_201_a.jpeg",
+      "wearCount": 3,
+      "sortIndex": 71
+    },
+    {
+      "id": "8b041e2e-2aae-51c4-bc17-acd75dc341f0",
+      "name": "Blue check shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Blue",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "check",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "light",
+      "summary": "A blue check button-down.",
+      "imageFilename": "CDCD8BD2-5129-4BB5-A06F-108E056314B7_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 72
+    },
+    {
+      "id": "4dc6eecf-2f3f-5e60-b729-322aee9c64d1",
+      "name": "Taupe short-sleeve shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Taupe",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A taupe short-sleeve button-down.",
+      "imageFilename": "D0FD45EC-1CB3-4DB0-B73E-C5788889D461_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 73
+    },
+    {
+      "id": "e6f17bb3-5f74-545a-9bec-69df35d34404",
+      "name": "Beige chinos",
+      "category": "bottoms",
+      "subcategory": "chinos",
+      "brand": null,
+      "primaryColor": "Beige",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "Beige chinos.",
+      "imageFilename": "D12F71D3-6045-4BF3-B125-4370CD5F9AED_1_201_a.jpeg",
+      "wearCount": 6,
+      "sortIndex": 74
+    },
+    {
+      "id": "7c114857-e1b7-5cfc-8225-cd5e18b33e55",
+      "name": "Blue oxford shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Blue",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "office"
+      ],
+      "formality": "office",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "light",
+      "summary": "A blue oxford button-down.",
+      "imageFilename": "D313B46F-C5FF-4DBD-BADD-81BA42951B58_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 75
+    },
+    {
+      "id": "30480ae5-631e-5f86-b986-9e5e56b6902a",
+      "name": "Black long-sleeve crew",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": "Van Heusen",
+      "primaryColor": "Black",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "A black long-sleeve crewneck.",
+      "imageFilename": "D50614C6-CECC-4258-90BB-E75468781FB3_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 76
+    },
+    {
+      "id": "06e9c6a1-0aac-5d5a-8da7-b40dbffe10a9",
+      "name": "Olive henley",
+      "category": "tops",
+      "subcategory": "henley",
+      "brand": null,
+      "primaryColor": "Olive",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "tonal"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "An olive henley.",
+      "imageFilename": "D611655B-7992-4CC9-AA07-078F2291D084_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 77
+    },
+    {
+      "id": "e099d893-a4c6-5c3b-8241-1869232cbef6",
+      "name": "Light blue striped shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Light blue",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "stripe",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A light blue and white striped shirt.",
+      "imageFilename": "D7EB64FF-0D7D-4334-B0BB-3126DF3E70A4_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 78
+    },
+    {
+      "id": "9a411ba6-e46e-566e-997d-40f943c38fa5",
+      "name": "Navy flag sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [
+        "Red",
+        "White"
+      ],
+      "pattern": "graphic",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A navy sweater with a flag graphic.",
+      "imageFilename": "D8EF1BAB-23FD-45DC-A3E7-85084C4539BB_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 79
+    },
+    {
+      "id": "cfb46aab-c17a-5d12-8353-3df88cc8fd2a",
+      "name": "Light grey trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "Light grey trousers.",
+      "imageFilename": "DA0DB37E-87CA-4694-8677-FCEDF0DF83EF_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 80
+    },
+    {
+      "id": "258aa7f6-c73e-542f-954b-18989f9c16f2",
+      "name": "Charcoal trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Charcoal",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "office"
+      ],
+      "formality": "office",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "Charcoal trousers.",
+      "imageFilename": "E146D315-F1C1-4082-B9EF-47D3BBFC743B_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 81
+    },
+    {
+      "id": "410a439c-ae61-500d-9a4e-70c2b6ef3931",
+      "name": "Black blazer",
+      "category": "outerwear",
+      "subcategory": "blazer",
+      "brand": null,
+      "primaryColor": "Black",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "office"
+      ],
+      "formality": "office",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "A black blazer.",
+      "imageFilename": "E4646CC0-C6DB-488C-924E-848086853976_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 82
+    },
+    {
+      "id": "15c51f5d-4d88-5fcd-8f4f-e7c6fc54bd28",
+      "name": "Brown trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "mild",
+      "summary": "Brown trousers.",
+      "imageFilename": "E81FD3E1-05F4-48CD-BA52-8DE8DB7DBED4_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 83
+    },
+    {
+      "id": "fb455615-b1ba-508b-8857-ecdca01e0757",
+      "name": "Green rugby polo",
+      "category": "tops",
+      "subcategory": "polo",
+      "brand": null,
+      "primaryColor": "Green",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "A green long-sleeve rugby polo with a white collar.",
+      "imageFilename": "E86B1824-0B43-41F7-A47F-D4E8C33CA3F1_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 84
+    },
+    {
+      "id": "f15fe4d7-945b-591f-947c-fab11cf14530",
+      "name": "Green striped tee",
+      "category": "tops",
+      "subcategory": "t-shirt",
+      "brand": null,
+      "primaryColor": "Green",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "stripe",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "warmth": "light",
+      "summary": "A green and white striped tee.",
+      "imageFilename": "E8933E9F-F8DA-4ECB-B125-285F880B4BD6_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 85
+    },
+    {
+      "id": "3ac7e86f-e7cb-570c-99ca-9f2bc690368a",
+      "name": "Charcoal cardigan",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Charcoal",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A charcoal open cardigan.",
+      "imageFilename": "E8FD3E67-FE63-477B-B8A4-17228059707D_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 86
+    },
+    {
+      "id": "52077329-70c1-50c6-a536-998e8e38d087",
+      "name": "Beige overcoat",
+      "category": "outerwear",
+      "subcategory": "coat",
+      "brand": null,
+      "primaryColor": "Beige",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "classic"
+      ],
+      "formality": "elevated",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "heavy",
+      "summary": "A beige overcoat.",
+      "imageFilename": "E934EC3C-01D4-4451-8B97-BFF0090496DF_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 87
+    },
+    {
+      "id": "bea1a776-4104-5102-8367-cf60fb64ee0c",
+      "name": "Grey patterned trousers",
+      "category": "bottoms",
+      "subcategory": "trousers",
+      "brand": null,
+      "primaryColor": "Grey",
+      "secondaryColors": [],
+      "pattern": "check",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "textured"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "Grey micro-check trousers.",
+      "imageFilename": "ECFB8290-C865-4F47-81F2-4BF9C9D9D2E9_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 88
+    },
+    {
+      "id": "d05f46ee-eef6-53c8-b999-42f5ce0d7d34",
+      "name": "Brown button-down",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "mild",
+      "summary": "A brown long-sleeve button-down.",
+      "imageFilename": "EEF722F8-D901-4149-B93A-97CBAAF06ED3_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 89
+    },
+    {
+      "id": "651387eb-c5ee-5002-8b4f-e0a0e0aa7824",
+      "name": "Brown shearling-collar jacket",
+      "category": "outerwear",
+      "subcategory": "jacket",
+      "brand": null,
+      "primaryColor": "Brown",
+      "secondaryColors": [
+        "Cream"
+      ],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "textured",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "warmth": "warm",
+      "summary": "A brown jacket with a shearling collar.",
+      "imageFilename": "F35D336B-C48D-4F60-BC24-B8E679639249_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 90
+    },
+    {
+      "id": "a90231f8-051d-51f6-9a0c-de2cf21f9f20",
+      "name": "Blue pinstripe shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Blue",
+      "secondaryColors": [
+        "White"
+      ],
+      "pattern": "stripe",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "office"
+      ],
+      "formality": "office",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "light",
+      "summary": "A blue pinstripe button-down.",
+      "imageFilename": "F523524B-D78E-4534-9EE4-6BCAC08C34F6_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 91
+    },
+    {
+      "id": "d98d43db-0c15-5b7a-aa13-9328390e51c8",
+      "name": "Blue knit sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Blue",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "tonal"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A blue crewneck knit.",
+      "imageFilename": "F6504971-DD61-4273-BC6D-E920B9FA451F_1_201_a.jpeg",
+      "wearCount": 0,
+      "sortIndex": 92
+    },
+    {
+      "id": "b1408568-59c2-56b9-8e25-7f143dfdba6a",
+      "name": "Navy sweater",
+      "category": "tops",
+      "subcategory": "sweater",
+      "brand": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Knit",
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "tonal"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "autumn",
+        "winter",
+        "spring"
+      ],
+      "warmth": "warm",
+      "summary": "A navy crewneck sweater.",
+      "imageFilename": "F699C4E6-85AC-4B1E-85DA-9BA0DA7A72B2_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 93
+    },
+    {
+      "id": "58aa1039-2c6b-5b52-8065-dac92221ee8b",
+      "name": "Cream jacket",
+      "category": "outerwear",
+      "subcategory": "jacket",
+      "brand": null,
+      "primaryColor": "Cream",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "tonal",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "A cream zip jacket.",
+      "imageFilename": "F853AD11-37EC-4904-B71B-27DE13BAB94E_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 94
+    },
+    {
+      "id": "df79b3e3-34dd-5fa6-a08b-3cb2132bb5e6",
+      "name": "Navy blazer",
+      "category": "outerwear",
+      "subcategory": "blazer",
+      "brand": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "classic",
+        "office"
+      ],
+      "formality": "office",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "A navy blazer.",
+      "imageFilename": "FB587830-9B7A-41F9-88D6-AB9BF70CE70C_1_201_a.jpeg",
+      "wearCount": 2,
+      "sortIndex": 95
+    },
+    {
+      "id": "32cf0040-911f-56fc-a18a-85da9ca59398",
+      "name": "Grey sweatshirt",
+      "category": "tops",
+      "subcategory": "sweatshirt",
+      "brand": "Columbia",
+      "primaryColor": "Grey",
+      "secondaryColors": [],
+      "pattern": "graphic",
+      "material": null,
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "weekend"
+      ],
+      "formality": "casual",
+      "seasons": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "warmth": "mild",
+      "summary": "A grey sweatshirt with a chest graphic.",
+      "imageFilename": "FE63B363-B398-460A-B09B-45592B4BF30F_1_201_a.jpeg",
+      "wearCount": 5,
+      "sortIndex": 96
+    },
+    {
+      "id": "091c8405-6c30-529c-9602-25a86d875f89",
+      "name": "Light blue denim shirt",
+      "category": "tops",
+      "subcategory": "button-down",
+      "brand": null,
+      "primaryColor": "Light blue",
+      "secondaryColors": [],
+      "pattern": "solid",
+      "material": "Denim",
+      "fit": null,
+      "styleTags": [
+        "relaxed",
+        "smart"
+      ],
+      "formality": "smartCasual",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "warmth": "mild",
+      "summary": "A light blue denim button-down.",
+      "imageFilename": "FE8EFA2E-9472-486D-B905-8245F44D3BF4_1_201_a.jpeg",
+      "wearCount": 1,
+      "sortIndex": 97
+    }
+  ],
+  "outfits": [
+    {
+      "id": "a200268c-3128-5051-8f90-5e6c03d9a6c8",
+      "name": "Saturday, simplified",
+      "occasion": "weekend",
+      "style": "Relaxed",
+      "explanation": "The white T-shirt and mid-blue jeans stay in a simple contrast. The shirt has no pattern, so the denim is the only texture.",
+      "layering": "No extra layer. The T-shirt is the whole top.",
+      "adjustments": "Footwear is not in this wardrobe yet.",
+      "pieces": [
+        {
+          "id": "8a68bf81-0dd7-520e-896e-710015e5de8f",
+          "itemID": "c4f902cd-d77f-5a38-a419-c7b7d82eaaa2",
+          "role": "top",
+          "order": 0
+        },
+        {
+          "id": "5a3dbb05-5b26-586a-a896-37f73fc3db23",
+          "itemID": "b1af92fe-7c5e-5755-8f55-a8560f982a86",
+          "role": "bottom",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "3efcaa45-cc20-5747-a418-52c70f8980bb",
+      "name": "Green rugby, black trousers",
+      "occasion": "everyday",
+      "style": "Tonal",
+      "explanation": "The green rugby shirt uses a white collar to separate it from the black trousers. One strong color sits on a neutral base.",
+      "layering": "Wear the rugby on its own. A jacket is optional, not required.",
+      "adjustments": "Footwear is not in this wardrobe yet.",
+      "pieces": [
+        {
+          "id": "211df218-be6e-5193-b0da-b9d056f8d2db",
+          "itemID": "fb455615-b1ba-508b-8857-ecdca01e0757",
+          "role": "top",
+          "order": 0
+        },
+        {
+          "id": "f2ff3586-78fb-548f-88b8-23641c4531da",
+          "itemID": "addf973f-2a23-5253-96d2-71b74ab72bd7",
+          "role": "bottom",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "dc6c76fd-bebd-554b-89cc-3c639689a6b0",
+      "name": "Navy blazer, light blue",
+      "occasion": "office",
+      "style": "Tailored",
+      "explanation": "The light blue oxford sits cleanly under the navy blazer, and the charcoal pleated trousers hold the formality at an office level. Tuck the shirt so the pleat line stays visible.",
+      "layering": "Blazer over the oxford. No extra midlayer.",
+      "adjustments": "Footwear is not in this wardrobe yet. A dark or brown shoe would hold this formality.",
+      "pieces": [
+        {
+          "id": "c70a6bfc-2cbd-5486-be8f-168b6d6046d3",
+          "itemID": "df79b3e3-34dd-5fa6-a08b-3cb2132bb5e6",
+          "role": "outerwear",
+          "order": 0
+        },
+        {
+          "id": "bba4d91d-aebb-55be-85f1-63f6d948a7fd",
+          "itemID": "faddb519-ee2e-520e-8ee0-ecc9af3258fe",
+          "role": "top",
+          "order": 1
+        },
+        {
+          "id": "aae916e2-de9d-5b3c-ad15-e450bdad2f95",
+          "itemID": "909e82e4-614f-5fc3-94a9-f60be9d8b7eb",
+          "role": "bottom",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "c22df9e8-c17c-5a32-a8ab-5c339c3e9b94",
+      "name": "Cream and beige",
+      "occasion": "dinner",
+      "style": "Tonal",
+      "explanation": "The cream knit and beige chinos share a warm neutral range. The beige overcoat lengthens the line without introducing a new color.",
+      "layering": "Overcoat over the knit. Leave the coat open.",
+      "adjustments": "Footwear is not in this wardrobe yet.",
+      "pieces": [
+        {
+          "id": "ffe9a66b-e734-54d6-8169-1010207e32ed",
+          "itemID": "52077329-70c1-50c6-a536-998e8e38d087",
+          "role": "outerwear",
+          "order": 0
+        },
+        {
+          "id": "5dfb95b6-ead8-5572-ace3-2eccd27a0e86",
+          "itemID": "abaca446-be7d-56cf-97b3-bdee0151f719",
+          "role": "top",
+          "order": 1
+        },
+        {
+          "id": "2bf35511-3865-51b7-a7e0-9272bea0a485",
+          "itemID": "e6f17bb3-5f74-545a-9bec-69df35d34404",
+          "role": "bottom",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "7300d509-e167-5b71-b1bf-b9fdd2b53527",
+      "name": "Cream jacket, grey sweatshirt",
+      "occasion": "weekend",
+      "style": "Layered",
+      "explanation": "The grey sweatshirt keeps the cream jacket from feeling formal. Light blue jeans bring the outfit back to a weekend register.",
+      "layering": "Jacket over the sweatshirt. No second knit.",
+      "adjustments": "Footwear is not in this wardrobe yet.",
+      "pieces": [
+        {
+          "id": "2669e867-1c80-5725-9894-1b217be43fe6",
+          "itemID": "58aa1039-2c6b-5b52-8065-dac92221ee8b",
+          "role": "outerwear",
+          "order": 0
+        },
+        {
+          "id": "67b9d209-5196-5a93-9aef-a2a57e72875d",
+          "itemID": "32cf0040-911f-56fc-a18a-85da9ca59398",
+          "role": "top",
+          "order": 1
+        },
+        {
+          "id": "97ffe9d8-0955-556f-a42f-30022ece5856",
+          "itemID": "f5aab162-081d-5925-8290-e48959c72c8b",
+          "role": "bottom",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "f922a086-f4cd-5b02-a1b4-dfa3014191fa",
+      "name": "Brown corduroy",
+      "occasion": "smartCasual",
+      "style": "Textured",
+      "explanation": "The brown knit and the corduroy jacket repeat a warm brown at two textures. Beige chinos open the combination so the jacket does not dominate.",
+      "layering": "Jacket over the sweater. The sweater is the only midlayer.",
+      "adjustments": "Footwear is not in this wardrobe yet.",
+      "pieces": [
+        {
+          "id": "e276cb26-2312-5d67-b9ac-54c59638b44a",
+          "itemID": "b9322484-eda2-5074-ba18-11171c56198f",
+          "role": "outerwear",
+          "order": 0
+        },
+        {
+          "id": "90f77808-dd98-5fc6-9460-3dd6c543538d",
+          "itemID": "486c8933-ec3f-5c66-b7b9-d6be68c40b95",
+          "role": "top",
+          "order": 1
+        },
+        {
+          "id": "6a96d16f-6f22-5b88-88b2-62257df961e0",
+          "itemID": "e6f17bb3-5f74-545a-9bec-69df35d34404",
+          "role": "bottom",
+          "order": 2
+        }
+      ]
+    }
+  ]
+}

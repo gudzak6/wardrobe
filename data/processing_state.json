@@ -1,0 +1,789 @@
+{
+  "version": 1,
+  "items": {
+    "closet/03AB57ED-3271-4C31-B9A9-C2EDD1478937_1_201_a.jpeg": {
+      "id": "89443d4f-d3e9-5a92-8438-b64bc089cd1d",
+      "hash": "68d3df49b933f183234376bf1669e7a089a94013f97ca723f86c11b0fa81c79b",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.8-flash",
+      "updatedAt": "2026-11-29T21:45:40Z"
+    },
+    "closet/03EE3D37-109D-42F9-A5C7-A94692578144_1_201_a.jpeg": {
+      "id": "a2299d15-6e8f-5539-996d-4cde7724be36",
+      "hash": "8145b96f073426cf7c6b4eb814cac6c662a2995ea6527eb53638814867df94f0",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.8-flash",
+      "updatedAt": "2026-11-29T21:45:40Z"
+    },
+    "closet/05CED0E1-6C95-4D00-BF44-EF145588A858_1_201_a.jpeg": {
+      "id": "f198102c-cbe6-57dc-ab48-0f9e22694998",
+      "hash": "58bc79eb2dc83ecd7079348d3f13b6401f169bfcf09ec160e42b38955f6e7858",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.8-flash",
+      "updatedAt": "2026-11-29T21:46:15Z"
+    },
+    "closet/09BBD819-16A4-4A4A-9753-98431187AB54_1_201_a.jpeg": {
+      "id": "062accd0-aaad-5b68-bfd7-d4ed7c523ade",
+      "hash": "3b7514d9129164379f67e14e258d69ddf1316ba8523cbef1600983fbfcf5bdac",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.8-flash",
+      "updatedAt": "2026-11-29T21:46:26Z"
+    },
+    "closet/0C859CFA-1777-41E8-AE04-4808B3A56BB4_1_201_a.jpeg": {
+      "id": "350e756f-f234-5e2f-9c11-4ec90be266f5",
+      "hash": "2587d8da2d4c99479454073a8b8299bfe078ba9047d2770c859f966e6c4272d8",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.8-flash",
+      "updatedAt": "2026-11-29T21:48:24Z"
+    },
+    "closet/0DCCC526-68D8-45D9-B893-87FA6B494DBD_1_201_a.jpeg": {
+      "id": "eb07fa4f-467a-5de8-99f9-bbfd9962feb0",
+      "hash": "d6a8bb0ee557ce5165bf6fa6c4c3510db25419fdca7ec33c06e4dcf0c2e71b94",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.8-flash",
+      "updatedAt": "2026-11-29T21:51:44Z"
+    },
+    "closet/0F79305F-1AA3-4871-A067-20CC60C85826_1_201_a.jpeg": {
+      "id": "443d6d12-7561-5fec-98c7-6053cb20915d",
+      "hash": "9850a96c55a0beb84ccdfe0c2e262c344f4691a2c52701fcdd0e8e3c51802a2f",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.8-flash",
+      "updatedAt": "2026-11-29T21:53:37Z"
+    },
+    "closet/0FCDA89E-1698-49C1-A12C-668CB816E159_1_201_a.jpeg": {
+      "id": "1b82f31f-4fda-55aa-9dc3-1e684b8a1e9b",
+      "hash": "6239087428a2a9cd5fe22fd49b7a981b9b0b7e2abd0d119bf65dfb158644eec4",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:00:55Z"
+    },
+    "closet/1411ED3F-F31A-45B0-A455-F3E1562DD25B_1_201_a.jpeg": {
+      "id": "56feebdb-3726-5e91-9ccb-376d54970b1f",
+      "hash": "e260577211b389e3c718e551982ad7ccb4dcb0611f7d35e76ecd3506b8b12258",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:00:50Z"
+    },
+    "closet/14A47038-BB11-4E3E-A13A-3A3F1FF53351_1_201_a.jpeg": {
+      "id": "531754a9-ccce-5c34-9c3f-b44efb1c62a2",
+      "hash": "a850043dc32688046e043494eda0fbee8c44994e39ce91cedfefbfed73947697",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:43Z"
+    },
+    "closet/19088984-8734-46B2-B09E-044D4EC70123_1_201_a.jpeg": {
+      "id": "fe5f3f32-ff3b-5015-b579-d33b0ad9da75",
+      "hash": "495c4113d81651a5a111f8a3835bdd0d5dcacb4c20477d9af54be433f1f4221e",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:00:51Z"
+    },
+    "closet/1AB2C1E0-FB98-4D69-8261-7925BA363CFF_1_201_a.jpeg": {
+      "id": "a358ede2-ff63-5b5f-afa9-8acbd78c1dab",
+      "hash": "9a460ed82573d45e4efcd8f75a39a77eb5f8457c11e699d46380c94b6594a2ea",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:00:58Z"
+    },
+    "closet/1BDD5D03-B167-46FA-87CB-74F0E3E8A01E_1_201_a.jpeg": {
+      "id": "d9b110ba-8721-518e-9ccf-4eca48ec2fa9",
+      "hash": "6ba2ffeb8aba46f564c69fa2cf65b81322a75d3f9072a98ec63f0c1dd3b0104f",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:00:53Z"
+    },
+    "closet/1CEF0B68-7B14-400A-9620-C523D7F5E19D_1_201_a.jpeg": {
+      "id": "ab3dafcf-b616-56d4-acd1-6ee4cebd61bd",
+      "hash": "b332f3c45df579fbffae9d53dbaff2d196a82a9111df63c3a0946eff6f3a36bf",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:00:56Z"
+    },
+    "closet/216DEE08-785D-4CF6-9890-9C75067434F5_1_201_a.jpeg": {
+      "id": "bd723f8e-f884-539f-b680-d1f588120bc3",
+      "hash": "faef29a9e318aa4df53d84f1a93b8ce9839ea8a5bad3a5fed78d21ea5f6a79f5",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:00:57Z"
+    },
+    "closet/2D171C7A-433B-4480-BE83-C871B9AB0F4F_1_201_a.jpeg": {
+      "id": "46e9d896-1138-5943-9cd3-99e4cc35cf5e",
+      "hash": "0f36a6fa69884650d71361ce3a29a5c8ea2d9023e4a227d091127ee941d8967c",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:55Z"
+    },
+    "closet/2E9AC04F-6493-45EB-B09B-3F2B730ECAF6_1_201_a.jpeg": {
+      "id": "7c782cf4-52a3-507e-b3d4-dea421535a8b",
+      "hash": "d385f80647471136164d8895077219f3fc2d2592e6be6dec5214e668ca922e6a",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:00Z"
+    },
+    "closet/2F6812FF-0EBE-403A-9603-3DF2D394D77B_1_201_a.jpeg": {
+      "id": "ea7d67d0-5f0f-5205-a56e-dcdce332f2e7",
+      "hash": "a1b886c1e8475dd288963039e7e4ea53d8af1d3a0a549a3ead305b1b0979e6a3",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:00Z"
+    },
+    "closet/31274404-BD37-4862-B2F4-BE534C69D5F3_1_201_a.jpeg": {
+      "id": "4b9b6c92-94a8-5b60-b6d5-36f0b3f029b6",
+      "hash": "bc1f8ed6616cb476b2218d428fe3cb21a9d9874642b3923d10ac1fbd6ae3273c",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:03Z"
+    },
+    "closet/365AF1E0-913E-4382-99F8-1D11DF592341_1_201_a.jpeg": {
+      "id": "7ca74cf1-9ced-5fd8-b8d2-1c0ecdec746d",
+      "hash": "7be4622c4112de5d9faa5d3729d83183fae1e202aa4783d97296710f09190c1e",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:06Z"
+    },
+    "closet/39BF02D4-7228-403D-8DB2-3313F8446DA2_1_201_a.jpeg": {
+      "id": "f41ea478-e443-5034-ab6d-72076a24df1b",
+      "hash": "524f773f9bd33af8be7234dc24f407635811abcfc735d072754e5b8531c6e0da",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:11Z"
+    },
+    "closet/3A951C4C-507C-4E86-939A-E9060A04A8A3_1_201_a.jpeg": {
+      "id": "b84296c1-d0be-5154-81a9-fd2d834d9f08",
+      "hash": "e09a7eab011c4cd24719fae3a91c351b808ec6bc23d50658a976e221c36819d6",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:08Z"
+    },
+    "closet/3FDDB066-2783-48EB-A8EC-2A669AA7BFD9_1_201_a.jpeg": {
+      "id": "9f50afe3-e7bf-54cb-b41e-fb57567dd5de",
+      "hash": "0eb1200956b1d22c185cacac51b70f58f064d408aefba09458164828af0ce54d",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:11Z"
+    },
+    "closet/481DA4EC-A91F-43A5-9AC4-02A37C2A0D84_1_201_a.jpeg": {
+      "id": "7b9fd322-8425-51be-9b90-17e93f5a7cda",
+      "hash": "baf3e17f5431be92b15d96e32c6cf68309d801cea43e968da7e9ec585b5699d5",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:43Z"
+    },
+    "closet/4CA17625-F307-441D-AA9F-C12BAFB21583_1_201_a.jpeg": {
+      "id": "d921db86-9c20-5005-934f-20ba9be25f3e",
+      "hash": "bd5774f2421f474d8cbc57e1294d32b22a595c6fe42985a51080384390af7bcf",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:14Z"
+    },
+    "closet/4EA54BEC-2958-438E-8D91-6B248AA4EDF2_1_201_a.jpeg": {
+      "id": "62af07a9-85d3-5cf0-b50f-a9eeca2fc5f7",
+      "hash": "a13ed3a8bf0df75d3876832e64070b6a3a8f782913d4bced134ecc11f4fd3614",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:17Z"
+    },
+    "closet/56BB3A24-196C-42C1-9C3F-B6E7771BBA7C_1_201_a.jpeg": {
+      "id": "6cdb34c9-e3f4-5d5a-ac54-058d13ec73c2",
+      "hash": "8979a2181d8e29026000323bb84fb88e52d9a389d679d658998f843d1ef63a96",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:24Z"
+    },
+    "closet/5777BD9A-0EAC-4E9F-9B47-FB6696B1B93C_1_201_a.jpeg": {
+      "id": "c4732f38-18f0-58e8-bb43-f174f7ac6885",
+      "hash": "3c32db2c2f6272afbded166d795ebe874ed2a88d5462a8a3e07bdec52354e38c",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:06:20Z"
+    },
+    "closet/58CC7C85-387E-4D70-82CE-3B3F46549600_1_201_a.jpeg": {
+      "id": "bd75ab80-4add-5913-a17e-c65efafceaf6",
+      "hash": "891a8ca715fc96adf7dfd03d5bd256d3aa49aef4241c4fcb100e8d11b6cd4971",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:49Z"
+    },
+    "closet/5A8187D0-5057-4393-AF2D-158B4BEC45FA_1_201_a.jpeg": {
+      "id": "18026327-7d17-5346-a220-4d5c799944b8",
+      "hash": "88d58f102042dd6bc7fbda6e848cf48e7f7da5a11c199ece2c89138ec44168b4",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:46Z"
+    },
+    "closet/5D3C3599-A110-4EDA-A864-A5F7887787B3_1_201_a.jpeg": {
+      "id": "6f512a5a-d2e5-5581-89da-d7cbb625b67c",
+      "hash": "438d65e4cfbbbe091a2d5f58e59e5ca5aff2f399669b76f0b4de8770289ca4d1",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:00Z"
+    },
+    "closet/5E6F9786-F50D-47CD-A2C9-3841B2E90B5D_1_201_a.jpeg": {
+      "id": "83f9b5bd-2ae2-5b18-bce3-40fa8bd80e05",
+      "hash": "5057e9711012cde271c35b0dfda14a6a0cd536ba1c569437500a38645b95691f",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:54Z"
+    },
+    "closet/66D3F325-1C1C-452E-BA7C-54B9037ABAE7_1_201_a.jpeg": {
+      "id": "235c081d-c811-5c18-9670-493ee09ad33f",
+      "hash": "8910f0da8de8be9f90bc19b9e51b45ce3aa38e934e8367c3a0bf22329f00bd92",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:56Z"
+    },
+    "closet/6C0CE110-1EA7-45FA-A2B3-7D3C65B1DFF0_1_201_a.jpeg": {
+      "id": "7aaa1ec8-ef28-5c23-ba0f-5e3be00d7583",
+      "hash": "0e6291ef0ebacdefa4549d5bd8359639dece48e94017d0b05623040d820ceeb4",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:57Z"
+    },
+    "closet/6C15FDEF-1A91-4EA7-957B-2D91130C23DB_1_201_a.jpeg": {
+      "id": "bace9a86-a40d-5ac4-9607-e7686c9f0af2",
+      "hash": "712c3a32749829a9d3eb5289f2676cde462f21192e236063e5b5f6de02b73d13",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:01:59Z"
+    },
+    "closet/6C410A8A-E892-408D-A74F-0D744F556DC3_1_201_a.jpeg": {
+      "id": "394e4271-f423-5c24-884d-4e9c2fa5af15",
+      "hash": "38ccf7de4fd87c765bd1aac87e24da5521e49fa9c38fff6cbee7e522128a0dc4",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:01Z"
+    },
+    "closet/6C46B8EC-1828-4468-A30E-370EB86E66C9_1_201_a.jpeg": {
+      "id": "ae647b5a-37b5-5af4-bfad-f62fe9f87ea5",
+      "hash": "49d64f797229c6a427fc328be758de8c48ae64e833e0c65cbed0d6ff84997cfe",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:01Z"
+    },
+    "closet/6E1CB8EF-E319-4B10-B35F-079E4B1D5A1A_1_201_a.jpeg": {
+      "id": "d87c9cf2-beef-53f7-883c-52ccd8a3aaed",
+      "hash": "c850b60a1b3f41ad88dfea8ad5e2eea5bb6e6dc226ff5c46c532596f732abfd5",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:02Z"
+    },
+    "closet/6E9B1CF0-A2FF-4EC6-A69E-D8173EBCF278_1_201_a.jpeg": {
+      "id": "7e8be756-b0c4-5370-bba6-b6b0591a8c78",
+      "hash": "139a9f15deeb94344b28bf9df086eb828c881764a56207e11ff9350e08977606",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:47Z"
+    },
+    "closet/70259097-3EB8-43B0-943D-79F538CD82ED_1_201_a.jpeg": {
+      "id": "49029a9c-3f3a-561d-a47c-c65f6d3163e6",
+      "hash": "f3c52c4c2a7ef30a067596eca4ac703a54b30dcef7c02f8f08df5c7c3882b30c",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:18Z"
+    },
+    "closet/738446C2-1D3A-43B2-9458-97834E1EFB0C_1_201_a.jpeg": {
+      "id": "1c276ff9-c03f-51c7-aee7-fd5eed9acab2",
+      "hash": "cb40f7f5f01e418fb903d860d6c32d38675ffed489cad0c8f81f9068a1fa197b",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:04:58Z"
+    },
+    "closet/73C5C64F-ACD8-4604-9D45-4368404B110F_1_201_a.jpeg": {
+      "id": "daed2372-2954-5a89-8803-6e857cfbb82e",
+      "hash": "14920cf29ac3997a5ab10dafd169992d1d6745ffcb540e3598a7bd6d7ec0d018",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:21Z"
+    },
+    "closet/743B8A83-D507-4BDB-9633-30700EB194A9_1_201_a.jpeg": {
+      "id": "08eeafbd-2cc8-547a-ac51-c00c23d7d055",
+      "hash": "c5db8f07396a3115a3a63ddceba253a0d6c9a6049cc2b2f9dd081967849a05c7",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:29Z"
+    },
+    "closet/7525F5BF-EB7A-4C2C-A4A7-F54BF76F0687_1_201_a.jpeg": {
+      "id": "6f9871d5-3d4f-5478-aaf4-d58be41d81b6",
+      "hash": "84693509df3eed3e112f8a306368e8c8de55a25a2b1a3d9476a6c9ea21d1fac2",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:44Z"
+    },
+    "closet/77411230-D9D5-478C-9018-F26F86056D93_1_201_a.jpeg": {
+      "id": "c15565fd-1b05-5baa-8512-fad1e24afbe3",
+      "hash": "9df929813d2ecfbdd8ba68ac2ca972a2e8cd6abfaf36bf60ce6b061851ad827d",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:46Z"
+    },
+    "closet/7C63A716-1513-4FDA-BCFF-4CA3C362168D_1_201_a.jpeg": {
+      "id": "c3ba1be8-c2c5-5aa0-b642-5849c3aeb1a1",
+      "hash": "53106f2cdfbd4c209dc475e94c02c406f6214a1d1e29769578850f01ae840599",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:49Z"
+    },
+    "closet/7DBF1D96-F4B7-4C44-8A52-12B11969367F_1_201_a.jpeg": {
+      "id": "3b5769c0-c64f-58cf-a5d5-ca8492f8ffd7",
+      "hash": "4293cd2071032da878e8bd43a937e1d512b3c220c32563815376654cca62d4d6",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:49Z"
+    },
+    "closet/81008311-E3DF-4BB7-89C6-F688325B7648_1_201_a.jpeg": {
+      "id": "ca651c78-a68a-550b-a66e-807e10459926",
+      "hash": "538958e9631eb57a5589c5a47b1e0dc5636683f6129491a105422f109790d5c1",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:34Z"
+    },
+    "closet/82B4531D-75DD-4550-8C87-C839ACF9A764_1_201_a.jpeg": {
+      "id": "b60f7181-eb43-5762-b52b-0e989a82e214",
+      "hash": "f514768e8e2c0a422972ca26459e25570d42ee946acbe2d32bf14d7e3fce133e",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:53Z"
+    },
+    "closet/82EB83C2-CB17-498E-AA61-2216D0212C7E_1_201_a.jpeg": {
+      "id": "b5861264-3186-5980-9211-1564cddac75a",
+      "hash": "4a7acfa084208295ef26412d1d90408c27f5a8928f5591e3fc0ca122a2bfeb45",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:55Z"
+    },
+    "closet/86789943-4C2E-4F57-BE76-E00F40B1D514_1_201_a.jpeg": {
+      "id": "786bd969-6098-5f7c-9c14-999ed8af673a",
+      "hash": "edba867c77a295f784148da5c0151d544e6461f553f2ebd1539c79d5a29d88be",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:02:58Z"
+    },
+    "closet/86E7A39B-DB36-48BF-A8CA-B29026898E8D_1_201_a.jpeg": {
+      "id": "647bf5b7-ec6e-5d66-800a-3edb20fe77b7",
+      "hash": "221e2bd75fae72a6ea261b35819a1852547fff02ccf1a797ed280337212c7d17",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:00Z"
+    },
+    "closet/8B4CF0EF-FBC5-4BF0-B9AF-415019CFACC6_1_201_a.jpeg": {
+      "id": "4e5900e7-af1a-52ec-ad58-d1e1f7fb997e",
+      "hash": "6f1c47739d26f4dddbe9f44e3aac89ad9436d4ee9929facfe4a61c9f75ea0fc2",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:03Z"
+    },
+    "closet/97FCE2D4-3E93-4A43-AB66-C617B48FE424_1_201_a.jpeg": {
+      "id": "882783ba-8484-5849-a7db-bfcf2a20005e",
+      "hash": "92b5e107a6d9950a6831434ae843a4a4a895c0124571a783f8f16fc570d32a0e",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:06Z"
+    },
+    "closet/9E47E8EE-E922-4F83-8974-29902BEECA01_1_201_a.jpeg": {
+      "id": "a47db7ce-5641-5480-8edc-fee11bd1c061",
+      "hash": "9ffdf4dd875ec88b2e71ff1917a63b40ea2cef4809563b84285060267adb70cb",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:08Z"
+    },
+    "closet/A392777D-A9FA-42A0-87F4-FF0A70BA982E_1_201_a.jpeg": {
+      "id": "f0982adc-34a8-5ef7-bfa2-9f6bb17509fc",
+      "hash": "88b30e794b8fa059caf7ea634a4bfbc530e4a6a7dce163f7c41dc2e3c53e28e8",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:54Z"
+    },
+    "closet/A7F4D9AF-1BAE-40CD-B317-4EDF26851C80_1_201_a.jpeg": {
+      "id": "df123e26-71d0-5412-8b01-2376c4597884",
+      "hash": "6ac464b9b3f3fd55ba4221dbefc197faab8e7be081fe29538727e7edbd663673",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:31Z"
+    },
+    "closet/A921ECBC-6190-440E-9A6A-FDB6DFF7F48D_1_201_a.jpeg": {
+      "id": "1509b443-697d-5006-be4d-fb0a6944bb72",
+      "hash": "b1f958a6a3fbac87048b1ec80ac63891840679c816570c5f2d047d4a382e96ed",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:39Z"
+    },
+    "closet/ABD4B765-8484-4892-B1F6-4D12313927E3_1_201_a.jpeg": {
+      "id": "84a0bed3-3852-55e6-904f-1216c2330a9d",
+      "hash": "7a1b6a99fabadccacd445fad731c91fef478102617cb0f64acd4b668a1591bdd",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:41Z"
+    },
+    "closet/AE4A54DD-CC0E-444E-8AD4-E47754E32CA9_1_201_a.jpeg": {
+      "id": "2be26666-af9d-526e-8c19-0479bc5a6e87",
+      "hash": "77b0f0c4f605fc9ba74efa47a12e157ece7dc6de70902c799907d70f83c860ab",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:41Z"
+    },
+    "closet/B076538A-7520-4BDF-8455-295BFDA148C2_1_201_a.jpeg": {
+      "id": "025087c9-81c4-58e7-a7db-7404073abc80",
+      "hash": "6192fd623c2f0056deff48bf93af0a2a96c690f88cc989dab41a5babd17ad06f",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:43Z"
+    },
+    "closet/B30E765D-7843-4767-9374-2AF70964BE3A_1_201_a.jpeg": {
+      "id": "9e579643-e6f5-5b71-afef-dadd022f82be",
+      "hash": "0b11b74d26ef4cfc0abcfd2e5e57b9ef2d7ab62df854e30666107b25789aa3c3",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:44Z"
+    },
+    "closet/B39DB5D3-B866-494B-BB15-966045CF105C_1_201_a.jpeg": {
+      "id": "fa97e295-44ba-5bc1-a5fa-72f2f49a1133",
+      "hash": "93e82c6db8f59eb73c56f8f7abac680058b0fa9eb3e023ceb58e4d952449d0f3",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:46Z"
+    },
+    "closet/BBF0EEB2-DC85-4C76-A09B-C5E1EF965B34_1_201_a.jpeg": {
+      "id": "be183c53-47ff-54f0-8b5e-9b372323458a",
+      "hash": "a0afd48204230186a260a12786cd9fb1ab48d2022fd84a5ded7c87be8d8b970a",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:47Z"
+    },
+    "closet/C3B42518-93BE-4BCE-BD5F-4D5E926DF05E_1_201_a.jpeg": {
+      "id": "e54f26e1-7c5e-5dbb-bcb7-48c36a92fe2b",
+      "hash": "05eaff4d21526af37f67b9b194a4530d6e16f82e1a802c9eca6ffdef23161350",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:48Z"
+    },
+    "closet/C3BAB8E2-23C4-4C0B-A197-F7A003BFA611_1_201_a.jpeg": {
+      "id": "f0e0dcf7-39ff-5b30-a65c-53b7d2681035",
+      "hash": "3c5ae498f14bd743b48c5bf114b7f9446de9da7e0919c441cb1acabd5162f65d",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:50Z"
+    },
+    "closet/C4C97F2B-0F88-4286-ACF4-E4DF0F4D3105_1_201_a.jpeg": {
+      "id": "1e98e757-0ac4-5ea3-9084-bb4bc108ed0b",
+      "hash": "f35b964936b9991499a8c327ca2572e2e13b3e935a0f1fe6c3fa8926019d2fa8",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:51Z"
+    },
+    "closet/C717FD93-65FE-4EBD-BDCC-50283002E6B3_1_201_a.jpeg": {
+      "id": "d6990645-ace1-5d2d-9625-a7e8b130c406",
+      "hash": "0db866264811d4c9ddf9b1ddbfc42d35967df3d43be23f06e0f7d874b49a7e73",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:55Z"
+    },
+    "closet/C7AAE6C2-EB15-4D33-B07B-08A72E01C196_1_201_a.jpeg": {
+      "id": "c8b84182-33dd-5b72-aba0-acdfa44351c7",
+      "hash": "f22b4db7a8f02d9103f981e292ed1c67d528da8e55c47d052aa032320e37c8e5",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:53Z"
+    },
+    "closet/C812BF0A-8D30-46C8-80FD-5D7C037DFCA2_1_201_a.jpeg": {
+      "id": "3f82e058-4edb-51f6-a068-9619541f93fc",
+      "hash": "86154553ef9a9add45cf0ce5aacf087cd0255f43643929cc163f5d0543205ce2",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:56Z"
+    },
+    "closet/C8C32167-1B00-480B-AE5A-BAD594992290_1_201_a.jpeg": {
+      "id": "b2c734c2-6b37-57a2-970f-1a4f8a5bd658",
+      "hash": "b83e409220170802be5694efd846ba75c1e47b17d76ce45f29b18fb76eaba854",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:57Z"
+    },
+    "closet/CD0A74F2-2936-4511-8CB5-DF5C2AECBB9E_1_201_a.jpeg": {
+      "id": "b251cfb5-52b3-5dd3-9156-2c75c5081682",
+      "hash": "cc0e7047c8aafe7b8e6b9d69a378e9f9984b298844b132c483d458b402a71932",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:58Z"
+    },
+    "closet/CDCD8BD2-5129-4BB5-A06F-108E056314B7_1_201_a.jpeg": {
+      "id": "c6b2ef21-1290-5de3-bf8f-4a4f7a3e5d5b",
+      "hash": "c455570acf1c0bf063e9c7ccf311761c5a6c8ae80b813c6bf7c8783fe9f8391b",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:03:59Z"
+    },
+    "closet/D0FD45EC-1CB3-4DB0-B73E-C5788889D461_1_201_a.jpeg": {
+      "id": "aadc4b38-5596-5fca-b83a-918f58501e85",
+      "hash": "4da6ff10c8eaf75bfab0b90c9f8b8abf1d24a68e5f4ec15c0740be4423bc38fa",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:04:00Z"
+    },
+    "closet/D12F71D3-6045-4BF3-B125-4370CD5F9AED_1_201_a.jpeg": {
+      "id": "973a4e60-fd04-5e3c-b392-6fb0b0b2eecb",
+      "hash": "be240b9a038406c38ed4bea8743e7099f34ccf210e6a3476248d80ed4fb0c142",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:04:00Z"
+    },
+    "closet/D313B46F-C5FF-4DBD-BADD-81BA42951B58_1_201_a.jpeg": {
+      "id": "0bb5dbf7-342c-59bc-a00f-83f4a360fba3",
+      "hash": "e243c7d3772dbf884e015af8207b9cf55c1a1a805092f498cab6b7a437bb3100",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:04:02Z"
+    },
+    "closet/D50614C6-CECC-4258-90BB-E75468781FB3_1_201_a.jpeg": {
+      "id": "df1f4894-4155-5516-a6d6-ff00c4e785ae",
+      "hash": "3163f4c056ed768d4dc0793d228cd091295610d6c05defa1a7eac3f16bb419bf",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:04:03Z"
+    },
+    "closet/D611655B-7992-4CC9-AA07-078F2291D084_1_201_a.jpeg": {
+      "id": "6cb153e9-a0d1-59bb-abad-437d28da766f",
+      "hash": "40d97178a9a6d91809a4ba2e7f6802c357546d8f45fa90c2e5e342dbb4bd7dd8",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:04:15Z"
+    },
+    "closet/D7EB64FF-0D7D-4334-B0BB-3126DF3E70A4_1_201_a.jpeg": {
+      "id": "bb1adfa1-999d-5ac2-b07e-1fa05a750ac6",
+      "hash": "64a6c58f5e3d97cfecd72d5e93b49986064c6040d80a7a9d8c6b377efe419a2b",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:04:56Z"
+    },
+    "closet/D8EF1BAB-23FD-45DC-A3E7-85084C4539BB_1_201_a.jpeg": {
+      "id": "2bbbba9f-5336-5308-818b-3a0dcba790ce",
+      "hash": "c96b51586e2c75b8f8ff7362ed063f5733b7c2890b2472ab9e9c8a7ae36b7778",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:08Z"
+    },
+    "closet/DA0DB37E-87CA-4694-8677-FCEDF0DF83EF_1_201_a.jpeg": {
+      "id": "5ba6171a-dafc-5d97-8803-2c5d599ceed8",
+      "hash": "f6130f1b886c0b30c7717541e157ce3b307d7cf87ea8d21507cdd58d566f5313",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:04:46Z"
+    },
+    "closet/E146D315-F1C1-4082-B9EF-47D3BBFC743B_1_201_a.jpeg": {
+      "id": "a4c8fcb4-e321-5a06-9485-115a457e22a6",
+      "hash": "189f36653a4216b986daf2038b81fc020ccd5f592d87ce4a05f4d83d35102fc1",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:04:50Z"
+    },
+    "closet/E4646CC0-C6DB-488C-924E-848086853976_1_201_a.jpeg": {
+      "id": "60011831-30f9-5f6a-865c-2992797b87f8",
+      "hash": "4cc1b5c233eead745d59ea36782494804bce59ebf7941665a8c91b0e5e2bf07e",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:21Z"
+    },
+    "closet/E81FD3E1-05F4-48CD-BA52-8DE8DB7DBED4_1_201_a.jpeg": {
+      "id": "a8736d4d-9f4f-5fdb-b059-822c06c59d0a",
+      "hash": "2174db377ecb5384179fb45a7807a708e5a207397463389bc0eb2ae70094414e",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:04:59Z"
+    },
+    "closet/E86B1824-0B43-41F7-A47F-D4E8C33CA3F1_1_201_a.jpeg": {
+      "id": "f19556f8-c4e9-514f-bdf1-7bf83194797b",
+      "hash": "74059a53878f50d2b7c3d09caab4663ee1a8b3324984a0fc4026c342d764ca01",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:00Z"
+    },
+    "closet/E8933E9F-F8DA-4ECB-B125-285F880B4BD6_1_201_a.jpeg": {
+      "id": "5b6c5148-e275-5b4f-93ea-ed22783d2030",
+      "hash": "c6123419da175dc26539bc9b76137d844844df90477dc6c7f3f171eb3f6b7324",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:01Z"
+    },
+    "closet/E8FD3E67-FE63-477B-B8A4-17228059707D_1_201_a.jpeg": {
+      "id": "fdaa1b51-f789-52f5-ab78-0096ac5e8cf4",
+      "hash": "112a0e934cf1312d9eacc615fc80a2f1b4c56e85da05fd8ed1ea785c9d090209",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:23Z"
+    },
+    "closet/E934EC3C-01D4-4451-8B97-BFF0090496DF_1_201_a.jpeg": {
+      "id": "9771cfb1-47df-565a-9a2b-1184df2192e1",
+      "hash": "f82031406d773271bd38a0286b666f27c9c9ee1fc2087293e7f167aa74656c90",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:30Z"
+    },
+    "closet/ECFB8290-C865-4F47-81F2-4BF9C9D9D2E9_1_201_a.jpeg": {
+      "id": "031648c3-cd64-55b9-a86e-34d796dacca5",
+      "hash": "f02de1436ef0a833ea938687b30fb2be167ada74df2547d6f44bbb542ac0e086",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:10Z"
+    },
+    "closet/EEF722F8-D901-4149-B93A-97CBAAF06ED3_1_201_a.jpeg": {
+      "id": "3a513cd8-33ff-5bdc-ad4f-1de646aba34f",
+      "hash": "48e194752162b77a56382bfc7523d99afcbcde6118618b796552b71970a669b6",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:14Z"
+    },
+    "closet/F35D336B-C48D-4F60-BC24-B8E679639249_1_201_a.jpeg": {
+      "id": "90854a29-bd12-5653-8894-e8a8b65ba30f",
+      "hash": "49807024e9b60c34cf9fe101ef4120eef6e00b9ce2f67fcc4b5199c2ca79a0cb",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:20Z"
+    },
+    "closet/F523524B-D78E-4534-9EE4-6BCAC08C34F6_1_201_a.jpeg": {
+      "id": "f591358d-c622-542c-832c-6d5232642b8f",
+      "hash": "99dc294f957b42747bcba7b493bff46b7a18f8d0e4004ab3490661256286ccee",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:23Z"
+    },
+    "closet/F6504971-DD61-4273-BC6D-E920B9FA451F_1_201_a.jpeg": {
+      "id": "cf3b4314-b350-5a63-9a15-a32072273c49",
+      "hash": "57a80704b65aa20c4d5c4898f22ffa11d5b1dbeaae3e6efeaebce386df0512ce",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:24Z"
+    },
+    "closet/F699C4E6-85AC-4B1E-85DA-9BA0DA7A72B2_1_201_a.jpeg": {
+      "id": "880ebdc4-c5aa-5076-be7d-e05bc18c25d7",
+      "hash": "004ef32d088e1b0d6971849e8322a5d6f8c915466329cf5261bc6ff8ff369a8f",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:26Z"
+    },
+    "closet/F853AD11-37EC-4904-B71B-27DE13BAB94E_1_201_a.jpeg": {
+      "id": "591b56db-92c1-59c4-b2e1-252847cc2530",
+      "hash": "96581ba70e6799f88c18383618046ea97d9b2daf518527be11f2705416cfa135",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:38Z"
+    },
+    "closet/FB587830-9B7A-41F9-88D6-AB9BF70CE70C_1_201_a.jpeg": {
+      "id": "af9f7351-220c-5db3-a17e-29c12bbf1341",
+      "hash": "32ef89aa896d4ec28de354d19d4470225b55e32c869709b79dd8995d0edfef6f",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:26Z"
+    },
+    "closet/FE63B363-B398-460A-B09B-45592B4BF30F_1_201_a.jpeg": {
+      "id": "ad41029a-565e-5222-92f5-0de1fa985a78",
+      "hash": "22b686fc144aaf77cd1993fade9ead26b096b9cd97268e97fd7a8ac544256a0a",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:41Z"
+    },
+    "closet/FE8EFA2E-9472-486D-B905-8245F44D3BF4_1_201_a.jpeg": {
+      "id": "141866fe-6b8c-5e84-9b44-57d7f7da55d9",
+      "hash": "8bc379a1ca25e34605d7ff4c3ce02c2ee120fd6667d8b612c995f27d443cf44f",
+      "imageStatus": "ok",
+      "analysisStatus": "ok",
+      "analysisModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-11-29T22:05:41Z"
+    }
+  }
+}

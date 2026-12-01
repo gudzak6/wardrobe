@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="vertical" data-stripe-width="0.9" data-stripe-gap="9">
+  <style>
+    .body,.trim{fill:#c7b48e;stroke:#4d4430;stroke-width:1.1;stroke-linejoin:round}
+    .shade{fill:#000;opacity:.08}
+    .seam{fill:none;stroke:#4d4430;stroke-width:.8;opacity:.55}
+    .crease{fill:none;stroke:#4d4430;stroke-width:.7;opacity:.25}
+    .stitch{fill:none;stroke:#4d4430;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.5}
+    .button{fill:#5b5346;stroke:#4d4430;stroke-width:.6}
+  </style>
+
+  <!-- Legs -->
+  <path class="body" d="M62,90 L178,90 C181,120 184,160 188,214 L127,222 L121,172 C120.8,169.4 120.4,168 120,168 C119.6,168 119.2,169.4 119,172 L113,222 L52,214 C56,160 59,120 62,90 Z"/>
+  <path id="outer-shade" class="shade" d="M62,91 C59,120 56,160 52,214 L59,215 C62,164 65,124 68.6,91 Z"/>
+  <use href="#outer-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="inner-shade" class="shade" d="M119,174 L113,222 L118,222.6 L121,186 Z"/>
+  <use href="#inner-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="hem" class="stitch" d="M53,206 L113.6,213.8"/>
+  <use href="#hem" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="hip" class="crease" d="M96,140 C101,152 105,162 110,170"/>
+  <use href="#hip" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="leg-fold" class="crease" d="M74,188 C84,190 96,192 108,196"/>
+  <use href="#leg-fold" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Fly -->
+  <path class="seam" d="M120,91 L120,168"/>
+  <path class="stitch" d="M127,91.5 L127,152 C127,159 124.4,163.6 120.6,165.6"/>
+
+  <!-- Slant pockets -->
+  <path id="pocket" class="seam" d="M86,91 L64,140"/>
+  <use href="#pocket" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="pocket-stitch" class="stitch" d="M89.4,91.5 L67.4,141.6"/>
+  <use href="#pocket-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Waistband and belt loops -->
+  <path class="trim" d="M61,72 L179,72 L179,91 L61,91 Z"/>
+  <path class="stitch" d="M62,74.4 L178,74.4 M62,88.6 L178,88.6"/>
+  <circle class="button" cx="120" cy="81.5" r="3"/>
+  <path id="loop-outer" class="trim" d="M74,69.5 L80,69.5 L80,95 L74,95 Z"/>
+  <use href="#loop-outer" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="loop-inner" class="trim" d="M100,69.5 L106,69.5 L106,95 L100,95 Z"/>
+  <use href="#loop-inner" transform="matrix(-1 0 0 1 240 0)"/>
+</svg>

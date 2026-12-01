@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="vertical" data-stripe-width="1.2" data-stripe-gap="10">
+  <style>
+    .body,.trim{fill:#b9a57c;stroke:#463b27;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#7a6a4c;stroke:#463b27;stroke-width:1.1}
+    .shade{fill:#000;opacity:.09}
+    .seam{fill:none;stroke:#463b27;stroke-width:.8;opacity:.55}
+    .crease{fill:none;stroke:#463b27;stroke-width:.7;opacity:.22}
+    .stitch{fill:none;stroke:#463b27;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.5}
+    .button{fill:#3a2f22;stroke:#463b27;stroke-width:.6}
+    [data-when*="breasted=double"]{display:none}
+  </style>
+
+  <!-- Sleeves -->
+  <path id="sleeve" class="body" d="M58,60 C46,64 39,76 36,94 L25,238 L54,242 L64,140 C66,132 66,126 66,120 C66,102 64,82 58,60 Z"/>
+  <use href="#sleeve" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-hem" class="stitch" d="M25.8,232 L54.6,236"/>
+  <use href="#sleeve-hem" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-shade" class="shade" d="M36,98 C41,124 43,158 41,196 L46.5,198 C49,158 46,124 41,100 Z"/>
+  <use href="#sleeve-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="elbow" class="crease" d="M32,156 C39,153 48,155 56,160"/>
+  <use href="#elbow" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Long body -->
+  <path class="body" d="M100,46 L140,46 L182,60 C177,82 175,102 175,120 L179,292 L61,292 L65,120 C65,102 63,82 58,60 Z"/>
+  <path id="side-shade" class="shade" d="M65,122 C72,146 75,190 72,260 L66,266 C68,210 68,160 65,122 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="crease" d="M94,170 C95,210 93,250 90,288 M146,170 C145,210 147,250 150,288"/>
+  <path class="stitch" d="M62,286.6 L178,286.6"/>
+  <path class="seam" d="M120,142 L120,292"/>
+
+  <!-- Hip flap pockets and breast welt -->
+  <path id="flap" class="trim" d="M72,206 L102,204 L102.4,217 L72.4,219 Z"/>
+  <use href="#flap" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="trim" d="M136,108 L158,104 L158.8,109.4 L136.8,113.4 Z"/>
+
+  <!-- Notch lapels -->
+  <path class="inner" d="M102,48 C110,44 130,44 138,48 L136,58 L120,142 L104,58 Z"/>
+  <path class="trim" d="M96,44 C104,34 136,34 144,44 L138,48 C130,43 110,43 102,48 Z"/>
+  <path id="collar" class="trim" d="M102,48 L104,58 L95,76 L85,72 C87,60 91,50 96,44 Z"/>
+  <use href="#collar" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="lapel" class="trim" d="M104,58 L120,142 C106,124 92,102 83,80 L95,76 Z"/>
+  <use href="#lapel" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="lapel-stitch" class="stitch" d="M86,81.4 C94.4,101 105.4,120 116.4,136"/>
+  <use href="#lapel-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Buttons -->
+  <circle class="button" data-when="breasted=single" cx="120" cy="160" r="3.4"/>
+  <circle class="button" data-when="breasted=single" cx="120" cy="198" r="3.4"/>
+  <circle class="button" data-when="breasted=single" cx="120" cy="236" r="3.4"/>
+  <circle id="db-button-1" class="button" data-when="breasted=double" cx="104" cy="152" r="3.4"/>
+  <use href="#db-button-1" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="db-button-2" class="button" data-when="breasted=double" cx="104" cy="186" r="3.4"/>
+  <use href="#db-button-2" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="db-button-3" class="button" data-when="breasted=double" cx="104" cy="220" r="3.4"/>
+  <use href="#db-button-3" transform="matrix(-1 0 0 1 240 0)"/>
+</svg>

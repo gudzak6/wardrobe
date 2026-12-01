@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="vertical" data-stripe-width="2.6" data-stripe-gap="7">
+  <style>
+    .body,.trim{fill:#c9d6e3;stroke:#38424d;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#7f8c99;stroke:#38424d;stroke-width:1.1}
+    .shade{fill:#000;opacity:.08}
+    .seam{fill:none;stroke:#38424d;stroke-width:.8;opacity:.55}
+    .crease{fill:none;stroke:#38424d;stroke-width:.7;opacity:.25}
+    .stitch{fill:none;stroke:#38424d;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.5}
+    .button{fill:#f4f2ec;stroke:#38424d;stroke-width:.6}
+    [data-when*="sleeve=short"],[data-when*="collar=camp"],[data-when*="collar=spread"],[data-when*="collar=buttondown"]{display:none}
+  </style>
+
+  <!-- Sleeves -->
+  <path id="sleeve-long" class="body" data-when="sleeve=long" d="M62,60 C50,63 43,72 40,88 L24,214 L50,220 L65,136 C67,128 70,122 70,118 C70,100 68,80 62,60 Z"/>
+  <use href="#sleeve-long" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff" class="trim" data-when="sleeve=long" d="M24,214 L50,220 L46.5,242 L20.5,236 Z"/>
+  <use href="#cuff" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff-stitch" class="stitch" data-when="sleeve=long" d="M23.6,218 L49.4,223.8"/>
+  <use href="#cuff-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="cuff-button" class="button" data-when="sleeve=long" cx="41" cy="232" r="1.9"/>
+  <use href="#cuff-button" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-placket" class="seam" data-when="sleeve=long" d="M44.5,196 L42.4,215.6"/>
+  <use href="#sleeve-placket" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="elbow" class="crease" data-when="sleeve=long" d="M35,152 C41,149 50,151 57,155 M33,168 C39,166 46,167 52,170"/>
+  <use href="#elbow" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-short" class="body" data-when="sleeve=short" d="M62,60 C50,63 43,72 40,88 L32,134 L66,141 L70,118 C70,100 68,80 62,60 Z"/>
+  <use href="#sleeve-short" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-hem" class="stitch" data-when="sleeve=short" d="M33,129 L66.8,136"/>
+  <use href="#sleeve-hem" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Body -->
+  <path class="inner" d="M101,47 C108,41 132,41 139,47 C132,55 108,55 101,47 Z"/>
+  <path class="body" d="M101,47 C108,55 132,55 139,47 L178,60 C172,80 170,100 170,118 L170,258 C170,263 168,266 164,267 C150,276 136,282 120,282 C104,282 90,276 76,267 C72,266 70,263 70,258 L70,118 C70,100 68,80 62,60 Z"/>
+  <path id="side-shade" class="shade" d="M70,120 C77,140 80,170 79,212 L74,216 C75,182 73,146 70,120 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="drape" class="crease" d="M96,150 C98,180 97,220 94,262 M144,150 C142,180 143,220 146,262"/>
+  <path class="stitch" d="M73.4,261 C74,264 76,265.4 78.4,266.4 C91.4,274 104.6,278.2 120,278.2 C135.4,278.2 148.6,274 161.6,266.4 C164,265.4 166,264 166.6,261"/>
+
+  <!-- Placket and buttons -->
+  <path class="trim" data-when="collar=spread|point|buttondown" d="M115,55 L125,55 L125,281.6 L115,281.6 Z"/>
+  <path class="trim" data-when="collar=camp" d="M115,86 L125,86 L125,281.6 L115,281.6 Z"/>
+  <path class="stitch" data-when="collar=spread|point|buttondown" d="M116.3,58 L116.3,279.6 M123.7,58 L123.7,279.6"/>
+  <path class="stitch" data-when="collar=camp" d="M116.3,89 L116.3,279.6 M123.7,89 L123.7,279.6"/>
+  <circle class="button" data-when="collar=spread|point|buttondown" cx="120" cy="78" r="2.3"/>
+  <circle class="button" cx="120" cy="106" r="2.3"/>
+  <circle class="button" cx="120" cy="134" r="2.3"/>
+  <circle class="button" cx="120" cy="162" r="2.3"/>
+  <circle class="button" cx="120" cy="190" r="2.3"/>
+  <circle class="button" cx="120" cy="218" r="2.3"/>
+  <circle class="button" cx="120" cy="246" r="2.3"/>
+
+  <!-- Collar: band, then leaves by collar type -->
+  <path class="trim" data-when="collar=spread|point|buttondown" d="M101,47 C108,55 132,55 139,47 L140,54 C133,62 107,62 100,54 Z"/>
+  <circle class="button" data-when="collar=spread|point|buttondown" cx="120" cy="58.5" r="1.9"/>
+
+  <path id="leaf-spread" class="trim" data-when="collar=spread" d="M119,61 L101,45 C96,46 92,49 89,53 L94,72 C103,71 112,67 119,61 Z"/>
+  <use href="#leaf-spread" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="leaf-spread-stitch" class="stitch" data-when="collar=spread" d="M91.6,55 L95.8,69.2 C103,68.4 110.6,65 116,60.6"/>
+  <use href="#leaf-spread-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <path id="leaf-point" class="trim" data-when="collar=point|buttondown" d="M119,61 L101,45 C96,46 93,49 91,53 L103,80 C109,74 115,67 119,61 Z"/>
+  <use href="#leaf-point" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="leaf-point-stitch" class="stitch" data-when="collar=point|buttondown" d="M93.6,55 L104,77 C109,71.4 113.6,66 116.6,61.4"/>
+  <use href="#leaf-point-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="collar-button" class="button" data-when="collar=buttondown" cx="104.4" cy="74.6" r="1.6"/>
+  <use href="#collar-button" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <path class="inner" data-when="collar=camp" d="M103,49 L120,90 L137,49 C130,53 110,53 103,49 Z"/>
+  <path id="leaf-camp" class="trim" data-when="collar=camp" d="M120,90 L101,45 C95,46 90,50 86,55 L95,82 L106,80 C111,84 116,88 120,90 Z"/>
+  <use href="#leaf-camp" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="leaf-camp-stitch" class="stitch" data-when="collar=camp" d="M88.6,57 L96.6,79.6 L106.4,77.8"/>
+  <use href="#leaf-camp-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+</svg>

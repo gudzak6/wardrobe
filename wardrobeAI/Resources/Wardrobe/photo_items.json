@@ -1,0 +1,286 @@
+{
+  "source": "rotation-complete-wardrobe/wardrobe.json",
+  "note": "Pieces shown as their real photo everywhere instead of an illustration. Matched by photo; the folder's JPEGs are re-encoded copies of the bundled originals.",
+  "items": [
+    {
+      "sourceId": "wardrobe-01",
+      "itemId": "FE5F3F32-FF3B-5015-B579-D33B0AD9DA75",
+      "name": "Light Blue Polo Shirt"
+    },
+    {
+      "sourceId": "wardrobe-02",
+      "itemId": "DF1F4894-4155-5516-A6D6-FF00C4E785AE",
+      "name": "Black Long Sleeve T-Shirt"
+    },
+    {
+      "sourceId": "wardrobe-03",
+      "itemId": "B2C734C2-6B37-57A2-970F-1A4F8A5BD658",
+      "name": "Dark Brown Uniqlo U T-Shirt"
+    },
+    {
+      "sourceId": "wardrobe-04",
+      "itemId": "CA651C78-A68A-550B-A66E-807E10459926",
+      "name": "Black Calvin Klein Polo Shirt"
+    },
+    {
+      "sourceId": "wardrobe-05",
+      "itemId": "56FEEBDB-3726-5E91-9CCB-376D54970B1F",
+      "name": "Grey Pleated Trousers"
+    },
+    {
+      "sourceId": "wardrobe-06",
+      "itemId": "D87C9CF2-BEEF-53F7-883C-52CCD8A3AAED",
+      "name": "Charcoal Striped Trousers"
+    },
+    {
+      "sourceId": "wardrobe-07",
+      "itemId": "031648C3-CD64-55B9-A86E-34D796DACCA5",
+      "name": "Grey Plaid Trousers"
+    },
+    {
+      "sourceId": "wardrobe-08",
+      "itemId": "A8736D4D-9F4F-5FDB-B059-822C06C59D0A",
+      "name": "Brown Corduroy Trousers"
+    },
+    {
+      "sourceId": "wardrobe-09",
+      "itemId": "83F9B5BD-2AE2-5B18-BCE3-40FA8BD80E05",
+      "name": "Beige Chino Trousers"
+    },
+    {
+      "sourceId": "wardrobe-10",
+      "itemId": "84A0BED3-3852-55E6-904F-1216C2330A9D",
+      "name": "Navy Blue Trousers"
+    },
+    {
+      "sourceId": "wardrobe-11",
+      "itemId": "E54F26E1-7C5E-5DBB-BCB7-48C36A92FE2B",
+      "name": "Navy Windowpane Trousers"
+    },
+    {
+      "sourceId": "wardrobe-12",
+      "itemId": "2BE26666-AF9D-526E-8C19-0479BC5A6E87",
+      "name": "Black Trousers"
+    },
+    {
+      "sourceId": "wardrobe-13",
+      "itemId": "5BA6171A-DAFC-5D97-8803-2C5D599CEED8",
+      "name": "Beige Linen Trousers"
+    },
+    {
+      "sourceId": "wardrobe-14",
+      "itemId": "89443D4F-D3E9-5A92-8438-B64BC089CD1D",
+      "name": "Grey Chinos"
+    },
+    {
+      "sourceId": "wardrobe-15",
+      "itemId": "A4C8FCB4-E321-5A06-9485-115A457E22A6",
+      "name": "Dark Grey Chinos"
+    },
+    {
+      "sourceId": "wardrobe-16",
+      "itemId": "B60F7181-EB43-5762-B52B-0E989A82E214",
+      "name": "Tan Jeans"
+    },
+    {
+      "sourceId": "wardrobe-17",
+      "itemId": "BACE9A86-A40D-5AC4-9607-E7686C9F0AF2",
+      "name": "Off-White Jeans"
+    },
+    {
+      "sourceId": "wardrobe-18",
+      "itemId": "A47DB7CE-5641-5480-8EDC-FEE11BD1C061",
+      "name": "Navy Chino Pants"
+    },
+    {
+      "sourceId": "wardrobe-19",
+      "itemId": "973A4E60-FD04-5E3C-B392-6FB0B0B2EECB",
+      "name": "Tan Chinos"
+    },
+    {
+      "sourceId": "wardrobe-20",
+      "itemId": "6F9871D5-3D4F-5478-AAF4-D58BE41D81B6",
+      "name": "Olive Chinos"
+    },
+    {
+      "sourceId": "wardrobe-21",
+      "itemId": "AB3DAFCF-B616-56D4-ACD1-6EE4CEBD61BD",
+      "name": "Navy Chinos"
+    },
+    {
+      "sourceId": "wardrobe-22",
+      "itemId": "7B9FD322-8425-51BE-9B90-17E93F5A7CDA",
+      "name": "Navy Chinos"
+    },
+    {
+      "sourceId": "wardrobe-23",
+      "itemId": "BD723F8E-F884-539F-B680-D1F588120BC3",
+      "name": "Blue Denim Jeans"
+    },
+    {
+      "sourceId": "wardrobe-24",
+      "itemId": "235C081D-C811-5C18-9670-493EE09AD33F",
+      "name": "Light Wash Jeans"
+    },
+    {
+      "sourceId": "wardrobe-25",
+      "itemId": "C15565FD-1B05-5BAA-8512-FAD1E24AFBE3",
+      "name": "Blue Denim Jeans"
+    },
+    {
+      "sourceId": "wardrobe-26",
+      "itemId": "394E4271-F423-5C24-884D-4E9C2FA5AF15",
+      "name": "Light Wash Jeans"
+    },
+    {
+      "sourceId": "wardrobe-27",
+      "itemId": "882783BA-8484-5849-A7DB-BFCF2A20005E",
+      "name": "Grey Jeans"
+    },
+    {
+      "sourceId": "wardrobe-28",
+      "itemId": "7E8BE756-B0C4-5370-BBA6-B6B0591A8C78",
+      "name": "Olive Zip-Up Jacket"
+    },
+    {
+      "sourceId": "wardrobe-29",
+      "itemId": "9771CFB1-47DF-565A-9A2B-1184DF2192E1",
+      "name": "Beige Wool-Blend Overcoat"
+    },
+    {
+      "sourceId": "wardrobe-30",
+      "itemId": "591B56DB-92C1-59C4-B2E1-252847CC2530",
+      "name": "Beige Zip-Up Jacket"
+    },
+    {
+      "sourceId": "wardrobe-31",
+      "itemId": "3B5769C0-C64F-58CF-A5D5-CA8492F8FFD7",
+      "name": "Brown Herringbone Double-Breasted Coat"
+    },
+    {
+      "sourceId": "wardrobe-32",
+      "itemId": "9F50AFE3-E7BF-54CB-B41E-FB57567DD5DE",
+      "name": "Heather Grey Polo Ralph Lauren Sweatshirt"
+    },
+    {
+      "sourceId": "wardrobe-33",
+      "itemId": "F0982ADC-34A8-5EF7-BFA2-9F6BB17509FC",
+      "name": "Brown Denim Jacket"
+    },
+    {
+      "sourceId": "wardrobe-34",
+      "itemId": "AF9F7351-220C-5DB3-A17E-29C12BBF1341",
+      "name": "Navy Blazer"
+    },
+    {
+      "sourceId": "wardrobe-35",
+      "itemId": "90854A29-BD12-5653-8894-E8A8B65BA30F",
+      "name": "Brown Corduroy Sherpa-Lined Jacket"
+    },
+    {
+      "sourceId": "wardrobe-36",
+      "itemId": "18026327-7D17-5346-A220-4D5C799944B8",
+      "name": "Tan Zip-Up Jacket"
+    },
+    {
+      "sourceId": "wardrobe-37",
+      "itemId": "AE647B5A-37B5-5AF4-BFAD-F62FE9F87EA5",
+      "name": "Tan Heathered Crewneck Sweater"
+    },
+    {
+      "sourceId": "wardrobe-38",
+      "itemId": "DF123E26-71D0-5412-8B01-2376C4597884",
+      "name": "Navy Cable Knit Sweater"
+    },
+    {
+      "sourceId": "wardrobe-39",
+      "itemId": "CF3B4314-B350-5A63-9A15-A32072273C49",
+      "name": "Blue Ribbed Knit Sweater"
+    },
+    {
+      "sourceId": "wardrobe-40",
+      "itemId": "C4732F38-18F0-58E8-BB43-F174F7AC6885",
+      "name": "Olive Green Crewneck Sweater"
+    },
+    {
+      "sourceId": "wardrobe-41",
+      "itemId": "1C276FF9-C03F-51C7-AEE7-FD5EED9ACAB2",
+      "name": "Cream Crewneck Sweater"
+    },
+    {
+      "sourceId": "wardrobe-42",
+      "itemId": "141866FE-6B8C-5E84-9B44-57D7F7DA55D9",
+      "name": "Blue Denim Button-Down Shirt"
+    },
+    {
+      "sourceId": "wardrobe-43",
+      "itemId": "A358EDE2-FF63-5B5F-AFA9-8ACBD78C1DAB",
+      "name": "Blue Striped Button-Down Shirt"
+    },
+    {
+      "sourceId": "wardrobe-44",
+      "itemId": "F198102C-CBE6-57DC-AB48-0F9E22694998",
+      "name": "White Patterned Dress Shirt"
+    },
+    {
+      "sourceId": "wardrobe-45",
+      "itemId": "BE183C53-47FF-54F0-8B5E-9B372323458A",
+      "name": "Brown Corduroy Button-Down Shirt"
+    },
+    {
+      "sourceId": "wardrobe-46",
+      "itemId": "C3BA1BE8-C2C5-5AA0-B642-5849C3AEB1A1",
+      "name": "Dark Olive Textured Polo Shirt"
+    },
+    {
+      "sourceId": "wardrobe-47",
+      "itemId": "2BBBBA9F-5336-5308-818B-3A0DCBA790CE",
+      "name": "Navy American Flag Sweater"
+    },
+    {
+      "sourceId": "wardrobe-48",
+      "itemId": "FA97E295-44BA-5BC1-A5FA-72F2F49A1133",
+      "name": "Yellow Oxford Shirt"
+    },
+    {
+      "sourceId": "wardrobe-49",
+      "itemId": "6F512A5A-D2E5-5581-89DA-D7CBB625B67C",
+      "name": "Burgundy and Black Gingham Button-Down Shirt"
+    },
+    {
+      "sourceId": "wardrobe-50",
+      "itemId": "880EBDC4-C5AA-5076-BE7D-E05BC18C25D7",
+      "name": "Navy Crewneck Sweater"
+    },
+    {
+      "sourceId": "wardrobe-51",
+      "itemId": "C6B2EF21-1290-5DE3-BF8F-4A4F7A3E5D5B",
+      "name": "Multi-Color Gingham Button-Down Shirt"
+    },
+    {
+      "sourceId": "wardrobe-52",
+      "itemId": "531754A9-CCCE-5C34-9C3F-B44EFB1C62A2",
+      "name": "Olive Long Sleeve T-Shirt"
+    },
+    {
+      "sourceId": "wardrobe-53",
+      "itemId": "D9B110BA-8721-518E-9CCF-4ECA48EC2FA9",
+      "name": "Multi-Color Plaid Button-Down Shirt"
+    },
+    {
+      "sourceId": "wardrobe-54",
+      "itemId": "EB07FA4F-467A-5DE8-99F9-BBFD9962FEB0",
+      "name": "Light Blue Long Sleeve Button-Down Shirt"
+    },
+    {
+      "sourceId": "wardrobe-55",
+      "itemId": "60011831-30F9-5F6A-865C-2992797B87F8",
+      "name": "Black Blazer"
+    },
+    {
+      "sourceId": "wardrobe-56",
+      "itemId": "0BB5DBF7-342C-59BC-A00F-83F4A360FBA3",
+      "name": "Blue Linen Button-Down Shirt"
+    }
+  ]
+}

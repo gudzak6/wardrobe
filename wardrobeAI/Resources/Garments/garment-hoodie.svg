@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="horizontal" data-stripe-width="7" data-stripe-gap="11">
+  <style>
+    .body,.trim,.rib{fill:#7d8590;stroke:#2e3238;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#4c525a;stroke:#2e3238;stroke-width:1.1}
+    .shade{fill:#000;opacity:.1}
+    .seam{fill:none;stroke:#2e3238;stroke-width:.8;opacity:.5}
+    .crease{fill:none;stroke:#2e3238;stroke-width:.7;opacity:.22}
+    .stitch{fill:none;stroke:#2e3238;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.5}
+    .hardware{fill:#b9b4aa;stroke:#2e3238;stroke-width:.6}
+    [data-when*="closure=zip"]{display:none}
+  </style>
+
+  <!-- Hood behind the shoulders -->
+  <path class="body" d="M84,62 C76,34 94,10 120,10 C146,10 164,34 156,62 Z"/>
+
+  <!-- Raglan sleeves -->
+  <path id="sleeve" class="body" d="M96,50 C78,56 56,66 46,86 C40,100 37,118 34,142 L26,222 L54,226 L64,150 C66,138 68,130 69,124 L70,122 Z"/>
+  <use href="#sleeve" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff" class="rib" d="M26,222 L54,226 L52,248 L24,244 Z"/>
+  <use href="#cuff" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-shade" class="shade" d="M38,112 C42,132 44,162 42,194 L47,196 C50,162 47,132 42,114 Z"/>
+  <use href="#sleeve-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="elbow" class="crease" d="M32,158 C39,155 48,157 56,162 M30,176 C36,174 43,175 50,178"/>
+  <use href="#elbow" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Body and hem band -->
+  <path class="body" d="M96,50 L144,50 L170,122 L170,256 L70,256 L70,122 Z"/>
+  <path id="raglan" class="stitch" d="M95,53 L72,120"/>
+  <use href="#raglan" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="side-shade" class="shade" d="M70,126 C77,146 80,178 79,222 L74,226 C75,190 73,152 70,126 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="rib" d="M70,256 L170,256 L168,282 L72,282 Z"/>
+
+  <!-- Hood opening, crossing at the neck -->
+  <path class="inner" d="M98,58 C94,36 104,20 120,20 C136,20 146,36 142,58 C134,64 106,64 98,58 Z"/>
+  <path id="hood-edge" class="trim" d="M120,72 C104,70 90,64 88,56 C84,34 98,14 120,14 L120,20 C104,20 94,36 98,58 C102,63 110,66 120,66 Z"/>
+  <use href="#hood-edge" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="hood-stitch" class="stitch" d="M91.4,56 C88,36 100,17.4 120,17.4"/>
+  <use href="#hood-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Drawcords -->
+  <path id="cord" class="trim" d="M108,66 L111,66 L109.4,116 L106.4,116 Z"/>
+  <use href="#cord" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="eyelet" class="hardware" cx="109.5" cy="66" r="2"/>
+  <use href="#eyelet" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Pullover: kangaroo pocket -->
+  <path class="seam" data-when="closure=none" d="M80,252 L92,196 L148,196 L160,252"/>
+  <path class="stitch" data-when="closure=none" d="M83.4,252 L94.6,199 L145.4,199 L156.6,252"/>
+  <path class="crease" data-when="closure=none" d="M100,154 C102,176 101,190 100,196 M140,154 C138,176 139,190 140,196"/>
+
+  <!-- Zip front: zipper and split pockets -->
+  <path class="inner" data-when="closure=zip" d="M118,64 L122,64 L122,282 L118,282 Z"/>
+  <path class="hardware" data-when="closure=zip" d="M119.2,66 L120.8,66 L120.8,280 L119.2,280 Z"/>
+  <path class="hardware" data-when="closure=zip" d="M118,70 L122,70 L123,76 L121.4,86 L118.6,86 L117,76 Z"/>
+  <path id="zip-pocket" class="seam" data-when="closure=zip" d="M82,250 L92,198 L114,198"/>
+  <use href="#zip-pocket" transform="matrix(-1 0 0 1 240 0)"/>
+</svg>

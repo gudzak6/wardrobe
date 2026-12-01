@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="vertical" data-stripe-width="2" data-stripe-gap="8">
+  <style>
+    .body,.trim{fill:#5a3a26;stroke:#21150d;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#c9b79c;stroke:#21150d;stroke-width:1.1}
+    .sole{fill:#2a1d14;stroke:#21150d;stroke-width:1.1}
+    .seam{fill:none;stroke:#fff;stroke-width:.8;opacity:.25}
+    .crease{fill:none;stroke:#fff;stroke-width:.7;opacity:.14}
+    .stitch{fill:none;stroke:#fff;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.3}
+  </style>
+
+  <!-- Upper, toe to the left -->
+  <path class="body" d="M24,186 C20,176 26,168 42,164 L104,150 C126,146 150,142 172,138 L196,134 C206,134 212,142 214,156 L216,186 Z"/>
+  <path class="inner" d="M104,150 C130,142 168,134 196,134 C200,136 202,140 200,142 C176,142 140,148 116,156 C110,156 106,154 104,150 Z"/>
+  <path class="crease" d="M60,170 C80,166 100,166 118,170 M150,150 C158,160 162,172 162,184"/>
+
+  <!-- Moc-toe seam and saddle strap -->
+  <path class="seam" d="M40,166 C58,152 88,147 108,151"/>
+  <path class="stitch" d="M42,169.6 C59,156.6 87,151.4 106,154.6"/>
+  <path class="trim" d="M94,152 L128,146 L134,168 L100,176 Z"/>
+  <path class="stitch" d="M96.6,154.6 L126,149.4 L131,166 L101.6,173"/>
+  <circle class="inner" cx="114.5" cy="161" r="3"/>
+
+  <!-- Heel counter -->
+  <path class="seam" d="M190,136 C194,152 194,170 192,186"/>
+  <path class="stitch" d="M193.4,136 C197.4,152 197.4,170 195.4,186"/>
+
+  <!-- Leather sole and stacked heel -->
+  <path class="sole" d="M20,186 L218,186 L218,194 L26,194 C21,194 19,190 20,186 Z"/>
+  <path class="stitch" d="M24,189.8 L215,189.8"/>
+  <path class="sole" d="M178,194 L216,194 L216,205 L180,205 Z"/>
+  <path class="seam" d="M179,199.6 L216,199.6"/>
+</svg>

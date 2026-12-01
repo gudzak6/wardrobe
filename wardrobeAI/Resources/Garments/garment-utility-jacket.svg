@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="vertical" data-stripe-width="2" data-stripe-gap="8">
+  <style>
+    .body,.trim{fill:#6b7350;stroke:#262a1c;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#3c412c;stroke:#262a1c;stroke-width:1.1}
+    .shade{fill:#000;opacity:.1}
+    .seam{fill:none;stroke:#262a1c;stroke-width:.8;opacity:.55}
+    .crease{fill:none;stroke:#262a1c;stroke-width:.7;opacity:.22}
+    .stitch{fill:none;stroke:#262a1c;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.5}
+    .button{fill:#3c412c;stroke:#262a1c;stroke-width:.6}
+    .hardware{fill:#b9b4aa;stroke:#262a1c;stroke-width:.6}
+    [data-when*="closure=button"]{display:none}
+  </style>
+
+  <!-- Set-in sleeves with banded cuffs -->
+  <path id="sleeve" class="body" d="M60,60 C48,64 41,76 38,94 L25,222 L54,226 L64,140 C66,132 66,126 66,120 C66,102 65,82 60,60 Z"/>
+  <use href="#sleeve" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff" class="trim" d="M25,222 L54,226 L52,242 L23,238 Z"/>
+  <use href="#cuff" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff-stitch" class="stitch" d="M24.8,225.4 L53.4,229.4 M23.4,235 L52,239"/>
+  <use href="#cuff-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-shade" class="shade" d="M38,98 C43,120 45,150 43,184 L48.5,186 C51,150 48,120 43,100 Z"/>
+  <use href="#sleeve-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="elbow" class="crease" d="M33,150 C40,147 49,149 57,154 M31,168 C37,166 44,167 51,170"/>
+  <use href="#elbow" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Body -->
+  <path class="inner" d="M100,46 C108,40 132,40 140,46 C132,55 108,55 100,46 Z"/>
+  <path class="body" d="M100,46 C108,55 132,55 140,46 L180,60 C175,82 174,102 174,120 L174,264 L66,264 L66,120 C66,102 65,82 60,60 Z"/>
+  <path id="side-shade" class="shade" d="M66,122 C73,142 76,174 75,220 L70,224 C71,188 69,148 66,122 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="shoulder" class="seam" d="M100,46 L60,60"/>
+  <use href="#shoulder" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="crease" d="M94,150 C96,184 95,218 93,246 M146,150 C144,184 145,218 147,246"/>
+
+  <!-- Hem band and hand pockets -->
+  <path class="trim" d="M66,248 L174,248 L174,264 L66,264 Z"/>
+  <path class="stitch" d="M67,251.4 L173,251.4"/>
+  <path id="pocket" class="seam" d="M80,184 L88,232"/>
+  <use href="#pocket" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="pocket-welt" class="stitch" d="M83.6,184 L91.6,232"/>
+  <use href="#pocket-welt" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Zip front -->
+  <path class="inner" data-when="closure=zip" d="M118.2,54 L121.8,54 L121.8,264 L118.2,264 Z"/>
+  <path class="hardware" data-when="closure=zip" d="M119.3,56 L120.7,56 L120.7,262 L119.3,262 Z"/>
+  <path class="hardware" data-when="closure=zip" d="M118,60 L122,60 L123,66 L121.4,76 L118.6,76 L117,66 Z"/>
+  <path class="stitch" data-when="closure=zip" d="M115.6,56 L115.6,248 M124.4,56 L124.4,248"/>
+
+  <!-- Button front -->
+  <path class="trim" data-when="closure=button" d="M114,54 L126,54 L126,264 L114,264 Z"/>
+  <path class="stitch" data-when="closure=button" d="M115.6,56 L115.6,262 M124.4,56 L124.4,262"/>
+  <circle class="button" data-when="closure=button" cx="120" cy="84" r="2.8"/>
+  <circle class="button" data-when="closure=button" cx="120" cy="124" r="2.8"/>
+  <circle class="button" data-when="closure=button" cx="120" cy="164" r="2.8"/>
+  <circle class="button" data-when="closure=button" cx="120" cy="204" r="2.8"/>
+  <circle class="button" data-when="closure=button" cx="120" cy="244" r="2.8"/>
+
+  <!-- Collar -->
+  <path class="trim" d="M100,46 C108,55 132,55 140,46 L142,36 C133,31 107,31 98,36 Z"/>
+  <path id="leaf" class="trim" d="M120,58 L99,40 C92,42 86,48 82,56 L92,84 C104,80 114,70 120,58 Z"/>
+  <use href="#leaf" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="leaf-stitch" class="stitch" d="M84.8,58 L94,81 C104,77.6 112,69.6 117,59.4"/>
+  <use href="#leaf-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+</svg>

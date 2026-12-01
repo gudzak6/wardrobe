@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="horizontal" data-stripe-width="7" data-stripe-gap="11" data-texture="knit">
+  <style>
+    .body,.trim,.rib{fill:#8d8a80;stroke:#34322d;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#5a5850;stroke:#34322d;stroke-width:1.1}
+    .shade{fill:#000;opacity:.09}
+    .seam{fill:none;stroke:#34322d;stroke-width:.8;opacity:.5}
+    .crease{fill:none;stroke:#34322d;stroke-width:.7;opacity:.22}
+    .button{fill:#d8d2c4;stroke:#34322d;stroke-width:.6}
+    [data-when*="neck=shawl"]{display:none}
+  </style>
+
+  <!-- Sleeves with dropped shoulders -->
+  <path id="sleeve" class="body" d="M60,62 C48,66 40,78 36,98 L22,224 L50,229 L64,140 C66,132 68,126 68,122 C68,106 66,84 60,62 Z"/>
+  <use href="#sleeve" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff" class="rib" d="M22,224 L50,229 L47.5,251 L19.5,246 Z"/>
+  <use href="#cuff" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-shade" class="shade" d="M36,100 C41,122 43,152 41,186 L46.5,188 C49,152 46,122 41,102 Z"/>
+  <use href="#sleeve-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="elbow" class="crease" d="M33,154 C40,151 49,153 57,158 M31,172 C37,170 44,171 51,174"/>
+  <use href="#elbow" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Body and hem rib -->
+  <path class="body" d="M98,46 C106,58 134,58 142,46 L180,62 C174,84 172,106 172,122 L172,262 L68,262 L68,122 C68,106 66,84 60,62 Z"/>
+  <path id="side-shade" class="shade" d="M68,124 C75,144 78,176 77,222 L72,226 C73,190 71,150 68,124 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="crease" d="M94,156 C96,190 95,226 93,258 M146,156 C144,190 145,226 147,258"/>
+  <path class="rib" d="M68,262 L172,262 L171,283 L69,283 Z"/>
+
+  <!-- V neck: back neck, front bands, buttons -->
+  <path class="inner" data-when="neck=v" d="M100,46 C108,40 132,40 140,46 L120,122 Z"/>
+  <path class="rib" data-when="neck=v" d="M94,44 C102,36 138,36 146,44 L140,46 C132,40 108,40 100,46 Z"/>
+  <path class="rib" data-when="neck=v" d="M94,44 L114,118 L114,283 L126,283 L126,118 L146,44 L140,46 L120,122 L100,46 Z"/>
+  <path class="seam" data-when="neck=v" d="M120,122 L120,283"/>
+  <circle class="button" data-when="neck=v" cx="120" cy="134" r="2.4"/>
+  <circle class="button" data-when="neck=v" cx="120" cy="160" r="2.4"/>
+  <circle class="button" data-when="neck=v" cx="120" cy="186" r="2.4"/>
+  <circle class="button" data-when="neck=v" cx="120" cy="212" r="2.4"/>
+  <circle class="button" data-when="neck=v" cx="120" cy="238" r="2.4"/>
+  <circle class="button" data-when="neck=v" cx="120" cy="264" r="2.4"/>
+
+  <!-- Shawl collar -->
+  <path class="inner" data-when="neck=shawl" d="M102,48 C110,44 130,44 138,48 L120,132 Z"/>
+  <path class="rib" data-when="neck=shawl" d="M92,42 C102,33 138,33 148,42 L138,48 C130,43 110,43 102,48 Z"/>
+  <path id="shawl" class="rib" data-when="neck=shawl" d="M92,42 C86,64 94,100 114,140 L114,283 L120,283 L120,132 C108,104 102,76 102,48 Z"/>
+  <use href="#shawl" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="shawl-roll" class="crease" data-when="neck=shawl" d="M95,50 C93,74 100,104 115,134"/>
+  <use href="#shawl-roll" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle class="button" data-when="neck=shawl" cx="120" cy="150" r="2.6"/>
+  <circle class="button" data-when="neck=shawl" cx="120" cy="178" r="2.6"/>
+  <circle class="button" data-when="neck=shawl" cx="120" cy="206" r="2.6"/>
+  <circle class="button" data-when="neck=shawl" cx="120" cy="234" r="2.6"/>
+</svg>

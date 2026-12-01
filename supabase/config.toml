@@ -1,0 +1,16 @@
+project_id = "wihonyosxzueuagjghsr"
+
+[functions.analyze-clothing]
+verify_jwt = true
+
+[functions.generate-outfits]
+verify_jwt = true
+
+[functions.import-product]
+verify_jwt = true
+
+[functions.extract-product]
+verify_jwt = true
+
+[functions.analyze-purchase]
+verify_jwt = true

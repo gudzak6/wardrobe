@@ -1,0 +1,595 @@
+{
+  "discoveredAt": "2026-11-29T22:09:57Z",
+  "source": "wardrobeAI/closet",
+  "count": 98,
+  "images": [
+    {
+      "path": "closet/03AB57ED-3271-4C31-B9A9-C2EDD1478937_1_201_a.jpeg",
+      "filename": "03AB57ED-3271-4C31-B9A9-C2EDD1478937_1_201_a.jpeg",
+      "bytes": 3414815,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/03EE3D37-109D-42F9-A5C7-A94692578144_1_201_a.jpeg",
+      "filename": "03EE3D37-109D-42F9-A5C7-A94692578144_1_201_a.jpeg",
+      "bytes": 2736394,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/05CED0E1-6C95-4D00-BF44-EF145588A858_1_201_a.jpeg",
+      "filename": "05CED0E1-6C95-4D00-BF44-EF145588A858_1_201_a.jpeg",
+      "bytes": 3748129,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/09BBD819-16A4-4A4A-9753-98431187AB54_1_201_a.jpeg",
+      "filename": "09BBD819-16A4-4A4A-9753-98431187AB54_1_201_a.jpeg",
+      "bytes": 2677296,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/0C859CFA-1777-41E8-AE04-4808B3A56BB4_1_201_a.jpeg",
+      "filename": "0C859CFA-1777-41E8-AE04-4808B3A56BB4_1_201_a.jpeg",
+      "bytes": 3715769,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/0DCCC526-68D8-45D9-B893-87FA6B494DBD_1_201_a.jpeg",
+      "filename": "0DCCC526-68D8-45D9-B893-87FA6B494DBD_1_201_a.jpeg",
+      "bytes": 2259421,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/0F79305F-1AA3-4871-A067-20CC60C85826_1_201_a.jpeg",
+      "filename": "0F79305F-1AA3-4871-A067-20CC60C85826_1_201_a.jpeg",
+      "bytes": 3528931,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/0FCDA89E-1698-49C1-A12C-668CB816E159_1_201_a.jpeg",
+      "filename": "0FCDA89E-1698-49C1-A12C-668CB816E159_1_201_a.jpeg",
+      "bytes": 2078645,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/1411ED3F-F31A-45B0-A455-F3E1562DD25B_1_201_a.jpeg",
+      "filename": "1411ED3F-F31A-45B0-A455-F3E1562DD25B_1_201_a.jpeg",
+      "bytes": 4219695,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/14A47038-BB11-4E3E-A13A-3A3F1FF53351_1_201_a.jpeg",
+      "filename": "14A47038-BB11-4E3E-A13A-3A3F1FF53351_1_201_a.jpeg",
+      "bytes": 2204854,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/19088984-8734-46B2-B09E-044D4EC70123_1_201_a.jpeg",
+      "filename": "19088984-8734-46B2-B09E-044D4EC70123_1_201_a.jpeg",
+      "bytes": 2768805,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/1AB2C1E0-FB98-4D69-8261-7925BA363CFF_1_201_a.jpeg",
+      "filename": "1AB2C1E0-FB98-4D69-8261-7925BA363CFF_1_201_a.jpeg",
+      "bytes": 3066142,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/1BDD5D03-B167-46FA-87CB-74F0E3E8A01E_1_201_a.jpeg",
+      "filename": "1BDD5D03-B167-46FA-87CB-74F0E3E8A01E_1_201_a.jpeg",
+      "bytes": 3856095,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/1CEF0B68-7B14-400A-9620-C523D7F5E19D_1_201_a.jpeg",
+      "filename": "1CEF0B68-7B14-400A-9620-C523D7F5E19D_1_201_a.jpeg",
+      "bytes": 3890330,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/216DEE08-785D-4CF6-9890-9C75067434F5_1_201_a.jpeg",
+      "filename": "216DEE08-785D-4CF6-9890-9C75067434F5_1_201_a.jpeg",
+      "bytes": 4922524,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/2D171C7A-433B-4480-BE83-C871B9AB0F4F_1_201_a.jpeg",
+      "filename": "2D171C7A-433B-4480-BE83-C871B9AB0F4F_1_201_a.jpeg",
+      "bytes": 3322735,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/2E9AC04F-6493-45EB-B09B-3F2B730ECAF6_1_201_a.jpeg",
+      "filename": "2E9AC04F-6493-45EB-B09B-3F2B730ECAF6_1_201_a.jpeg",
+      "bytes": 2101914,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/2F6812FF-0EBE-403A-9603-3DF2D394D77B_1_201_a.jpeg",
+      "filename": "2F6812FF-0EBE-403A-9603-3DF2D394D77B_1_201_a.jpeg",
+      "bytes": 2693926,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/31274404-BD37-4862-B2F4-BE534C69D5F3_1_201_a.jpeg",
+      "filename": "31274404-BD37-4862-B2F4-BE534C69D5F3_1_201_a.jpeg",
+      "bytes": 3184116,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/365AF1E0-913E-4382-99F8-1D11DF592341_1_201_a.jpeg",
+      "filename": "365AF1E0-913E-4382-99F8-1D11DF592341_1_201_a.jpeg",
+      "bytes": 2227907,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/39BF02D4-7228-403D-8DB2-3313F8446DA2_1_201_a.jpeg",
+      "filename": "39BF02D4-7228-403D-8DB2-3313F8446DA2_1_201_a.jpeg",
+      "bytes": 2331157,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/3A951C4C-507C-4E86-939A-E9060A04A8A3_1_201_a.jpeg",
+      "filename": "3A951C4C-507C-4E86-939A-E9060A04A8A3_1_201_a.jpeg",
+      "bytes": 1803482,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/3FDDB066-2783-48EB-A8EC-2A669AA7BFD9_1_201_a.jpeg",
+      "filename": "3FDDB066-2783-48EB-A8EC-2A669AA7BFD9_1_201_a.jpeg",
+      "bytes": 2773969,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/481DA4EC-A91F-43A5-9AC4-02A37C2A0D84_1_201_a.jpeg",
+      "filename": "481DA4EC-A91F-43A5-9AC4-02A37C2A0D84_1_201_a.jpeg",
+      "bytes": 3490335,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/4CA17625-F307-441D-AA9F-C12BAFB21583_1_201_a.jpeg",
+      "filename": "4CA17625-F307-441D-AA9F-C12BAFB21583_1_201_a.jpeg",
+      "bytes": 1995794,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/4EA54BEC-2958-438E-8D91-6B248AA4EDF2_1_201_a.jpeg",
+      "filename": "4EA54BEC-2958-438E-8D91-6B248AA4EDF2_1_201_a.jpeg",
+      "bytes": 2548262,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/56BB3A24-196C-42C1-9C3F-B6E7771BBA7C_1_201_a.jpeg",
+      "filename": "56BB3A24-196C-42C1-9C3F-B6E7771BBA7C_1_201_a.jpeg",
+      "bytes": 1917938,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/5777BD9A-0EAC-4E9F-9B47-FB6696B1B93C_1_201_a.jpeg",
+      "filename": "5777BD9A-0EAC-4E9F-9B47-FB6696B1B93C_1_201_a.jpeg",
+      "bytes": 3412157,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/58CC7C85-387E-4D70-82CE-3B3F46549600_1_201_a.jpeg",
+      "filename": "58CC7C85-387E-4D70-82CE-3B3F46549600_1_201_a.jpeg",
+      "bytes": 4262944,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/5A8187D0-5057-4393-AF2D-158B4BEC45FA_1_201_a.jpeg",
+      "filename": "5A8187D0-5057-4393-AF2D-158B4BEC45FA_1_201_a.jpeg",
+      "bytes": 2471685,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/5D3C3599-A110-4EDA-A864-A5F7887787B3_1_201_a.jpeg",
+      "filename": "5D3C3599-A110-4EDA-A864-A5F7887787B3_1_201_a.jpeg",
+      "bytes": 3262048,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/5E6F9786-F50D-47CD-A2C9-3841B2E90B5D_1_201_a.jpeg",
+      "filename": "5E6F9786-F50D-47CD-A2C9-3841B2E90B5D_1_201_a.jpeg",
+      "bytes": 3201330,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/66D3F325-1C1C-452E-BA7C-54B9037ABAE7_1_201_a.jpeg",
+      "filename": "66D3F325-1C1C-452E-BA7C-54B9037ABAE7_1_201_a.jpeg",
+      "bytes": 4811427,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/6C0CE110-1EA7-45FA-A2B3-7D3C65B1DFF0_1_201_a.jpeg",
+      "filename": "6C0CE110-1EA7-45FA-A2B3-7D3C65B1DFF0_1_201_a.jpeg",
+      "bytes": 2171183,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/6C15FDEF-1A91-4EA7-957B-2D91130C23DB_1_201_a.jpeg",
+      "filename": "6C15FDEF-1A91-4EA7-957B-2D91130C23DB_1_201_a.jpeg",
+      "bytes": 3463143,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/6C410A8A-E892-408D-A74F-0D744F556DC3_1_201_a.jpeg",
+      "filename": "6C410A8A-E892-408D-A74F-0D744F556DC3_1_201_a.jpeg",
+      "bytes": 4758724,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/6C46B8EC-1828-4468-A30E-370EB86E66C9_1_201_a.jpeg",
+      "filename": "6C46B8EC-1828-4468-A30E-370EB86E66C9_1_201_a.jpeg",
+      "bytes": 3618604,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/6E1CB8EF-E319-4B10-B35F-079E4B1D5A1A_1_201_a.jpeg",
+      "filename": "6E1CB8EF-E319-4B10-B35F-079E4B1D5A1A_1_201_a.jpeg",
+      "bytes": 5796412,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/6E9B1CF0-A2FF-4EC6-A69E-D8173EBCF278_1_201_a.jpeg",
+      "filename": "6E9B1CF0-A2FF-4EC6-A69E-D8173EBCF278_1_201_a.jpeg",
+      "bytes": 2059893,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/70259097-3EB8-43B0-943D-79F538CD82ED_1_201_a.jpeg",
+      "filename": "70259097-3EB8-43B0-943D-79F538CD82ED_1_201_a.jpeg",
+      "bytes": 2500573,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/738446C2-1D3A-43B2-9458-97834E1EFB0C_1_201_a.jpeg",
+      "filename": "738446C2-1D3A-43B2-9458-97834E1EFB0C_1_201_a.jpeg",
+      "bytes": 2638990,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/73C5C64F-ACD8-4604-9D45-4368404B110F_1_201_a.jpeg",
+      "filename": "73C5C64F-ACD8-4604-9D45-4368404B110F_1_201_a.jpeg",
+      "bytes": 2918876,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/743B8A83-D507-4BDB-9633-30700EB194A9_1_201_a.jpeg",
+      "filename": "743B8A83-D507-4BDB-9633-30700EB194A9_1_201_a.jpeg",
+      "bytes": 1852612,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/7525F5BF-EB7A-4C2C-A4A7-F54BF76F0687_1_201_a.jpeg",
+      "filename": "7525F5BF-EB7A-4C2C-A4A7-F54BF76F0687_1_201_a.jpeg",
+      "bytes": 3481476,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/77411230-D9D5-478C-9018-F26F86056D93_1_201_a.jpeg",
+      "filename": "77411230-D9D5-478C-9018-F26F86056D93_1_201_a.jpeg",
+      "bytes": 4792883,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/7C63A716-1513-4FDA-BCFF-4CA3C362168D_1_201_a.jpeg",
+      "filename": "7C63A716-1513-4FDA-BCFF-4CA3C362168D_1_201_a.jpeg",
+      "bytes": 2511434,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/7DBF1D96-F4B7-4C44-8A52-12B11969367F_1_201_a.jpeg",
+      "filename": "7DBF1D96-F4B7-4C44-8A52-12B11969367F_1_201_a.jpeg",
+      "bytes": 3271213,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/81008311-E3DF-4BB7-89C6-F688325B7648_1_201_a.jpeg",
+      "filename": "81008311-E3DF-4BB7-89C6-F688325B7648_1_201_a.jpeg",
+      "bytes": 1853655,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/82B4531D-75DD-4550-8C87-C839ACF9A764_1_201_a.jpeg",
+      "filename": "82B4531D-75DD-4550-8C87-C839ACF9A764_1_201_a.jpeg",
+      "bytes": 4573624,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/82EB83C2-CB17-498E-AA61-2216D0212C7E_1_201_a.jpeg",
+      "filename": "82EB83C2-CB17-498E-AA61-2216D0212C7E_1_201_a.jpeg",
+      "bytes": 1973174,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/86789943-4C2E-4F57-BE76-E00F40B1D514_1_201_a.jpeg",
+      "filename": "86789943-4C2E-4F57-BE76-E00F40B1D514_1_201_a.jpeg",
+      "bytes": 1898624,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/86E7A39B-DB36-48BF-A8CA-B29026898E8D_1_201_a.jpeg",
+      "filename": "86E7A39B-DB36-48BF-A8CA-B29026898E8D_1_201_a.jpeg",
+      "bytes": 2903214,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/8B4CF0EF-FBC5-4BF0-B9AF-415019CFACC6_1_201_a.jpeg",
+      "filename": "8B4CF0EF-FBC5-4BF0-B9AF-415019CFACC6_1_201_a.jpeg",
+      "bytes": 1952051,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/97FCE2D4-3E93-4A43-AB66-C617B48FE424_1_201_a.jpeg",
+      "filename": "97FCE2D4-3E93-4A43-AB66-C617B48FE424_1_201_a.jpeg",
+      "bytes": 4295308,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/9E47E8EE-E922-4F83-8974-29902BEECA01_1_201_a.jpeg",
+      "filename": "9E47E8EE-E922-4F83-8974-29902BEECA01_1_201_a.jpeg",
+      "bytes": 3431255,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/A392777D-A9FA-42A0-87F4-FF0A70BA982E_1_201_a.jpeg",
+      "filename": "A392777D-A9FA-42A0-87F4-FF0A70BA982E_1_201_a.jpeg",
+      "bytes": 2642577,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/A7F4D9AF-1BAE-40CD-B317-4EDF26851C80_1_201_a.jpeg",
+      "filename": "A7F4D9AF-1BAE-40CD-B317-4EDF26851C80_1_201_a.jpeg",
+      "bytes": 2110402,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/A921ECBC-6190-440E-9A6A-FDB6DFF7F48D_1_201_a.jpeg",
+      "filename": "A921ECBC-6190-440E-9A6A-FDB6DFF7F48D_1_201_a.jpeg",
+      "bytes": 3721422,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/ABD4B765-8484-4892-B1F6-4D12313927E3_1_201_a.jpeg",
+      "filename": "ABD4B765-8484-4892-B1F6-4D12313927E3_1_201_a.jpeg",
+      "bytes": 3205503,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/AE4A54DD-CC0E-444E-8AD4-E47754E32CA9_1_201_a.jpeg",
+      "filename": "AE4A54DD-CC0E-444E-8AD4-E47754E32CA9_1_201_a.jpeg",
+      "bytes": 3387217,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/B076538A-7520-4BDF-8455-295BFDA148C2_1_201_a.jpeg",
+      "filename": "B076538A-7520-4BDF-8455-295BFDA148C2_1_201_a.jpeg",
+      "bytes": 2861353,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/B30E765D-7843-4767-9374-2AF70964BE3A_1_201_a.jpeg",
+      "filename": "B30E765D-7843-4767-9374-2AF70964BE3A_1_201_a.jpeg",
+      "bytes": 3688306,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/B39DB5D3-B866-494B-BB15-966045CF105C_1_201_a.jpeg",
+      "filename": "B39DB5D3-B866-494B-BB15-966045CF105C_1_201_a.jpeg",
+      "bytes": 2552646,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/BBF0EEB2-DC85-4C76-A09B-C5E1EF965B34_1_201_a.jpeg",
+      "filename": "BBF0EEB2-DC85-4C76-A09B-C5E1EF965B34_1_201_a.jpeg",
+      "bytes": 2106070,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/C3B42518-93BE-4BCE-BD5F-4D5E926DF05E_1_201_a.jpeg",
+      "filename": "C3B42518-93BE-4BCE-BD5F-4D5E926DF05E_1_201_a.jpeg",
+      "bytes": 3455462,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/C3BAB8E2-23C4-4C0B-A197-F7A003BFA611_1_201_a.jpeg",
+      "filename": "C3BAB8E2-23C4-4C0B-A197-F7A003BFA611_1_201_a.jpeg",
+      "bytes": 3072265,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/C4C97F2B-0F88-4286-ACF4-E4DF0F4D3105_1_201_a.jpeg",
+      "filename": "C4C97F2B-0F88-4286-ACF4-E4DF0F4D3105_1_201_a.jpeg",
+      "bytes": 2209364,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/C717FD93-65FE-4EBD-BDCC-50283002E6B3_1_201_a.jpeg",
+      "filename": "C717FD93-65FE-4EBD-BDCC-50283002E6B3_1_201_a.jpeg",
+      "bytes": 2193574,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/C7AAE6C2-EB15-4D33-B07B-08A72E01C196_1_201_a.jpeg",
+      "filename": "C7AAE6C2-EB15-4D33-B07B-08A72E01C196_1_201_a.jpeg",
+      "bytes": 2404999,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/C812BF0A-8D30-46C8-80FD-5D7C037DFCA2_1_201_a.jpeg",
+      "filename": "C812BF0A-8D30-46C8-80FD-5D7C037DFCA2_1_201_a.jpeg",
+      "bytes": 1962107,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/C8C32167-1B00-480B-AE5A-BAD594992290_1_201_a.jpeg",
+      "filename": "C8C32167-1B00-480B-AE5A-BAD594992290_1_201_a.jpeg",
+      "bytes": 2501522,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/CD0A74F2-2936-4511-8CB5-DF5C2AECBB9E_1_201_a.jpeg",
+      "filename": "CD0A74F2-2936-4511-8CB5-DF5C2AECBB9E_1_201_a.jpeg",
+      "bytes": 1976530,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/CDCD8BD2-5129-4BB5-A06F-108E056314B7_1_201_a.jpeg",
+      "filename": "CDCD8BD2-5129-4BB5-A06F-108E056314B7_1_201_a.jpeg",
+      "bytes": 3788285,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/D0FD45EC-1CB3-4DB0-B73E-C5788889D461_1_201_a.jpeg",
+      "filename": "D0FD45EC-1CB3-4DB0-B73E-C5788889D461_1_201_a.jpeg",
+      "bytes": 2143328,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/D12F71D3-6045-4BF3-B125-4370CD5F9AED_1_201_a.jpeg",
+      "filename": "D12F71D3-6045-4BF3-B125-4370CD5F9AED_1_201_a.jpeg",
+      "bytes": 3550049,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/D313B46F-C5FF-4DBD-BADD-81BA42951B58_1_201_a.jpeg",
+      "filename": "D313B46F-C5FF-4DBD-BADD-81BA42951B58_1_201_a.jpeg",
+      "bytes": 3158382,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/D50614C6-CECC-4258-90BB-E75468781FB3_1_201_a.jpeg",
+      "filename": "D50614C6-CECC-4258-90BB-E75468781FB3_1_201_a.jpeg",
+      "bytes": 2082125,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/D611655B-7992-4CC9-AA07-078F2291D084_1_201_a.jpeg",
+      "filename": "D611655B-7992-4CC9-AA07-078F2291D084_1_201_a.jpeg",
+      "bytes": 2738465,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/D7EB64FF-0D7D-4334-B0BB-3126DF3E70A4_1_201_a.jpeg",
+      "filename": "D7EB64FF-0D7D-4334-B0BB-3126DF3E70A4_1_201_a.jpeg",
+      "bytes": 3456086,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/D8EF1BAB-23FD-45DC-A3E7-85084C4539BB_1_201_a.jpeg",
+      "filename": "D8EF1BAB-23FD-45DC-A3E7-85084C4539BB_1_201_a.jpeg",
+      "bytes": 2236170,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/DA0DB37E-87CA-4694-8677-FCEDF0DF83EF_1_201_a.jpeg",
+      "filename": "DA0DB37E-87CA-4694-8677-FCEDF0DF83EF_1_201_a.jpeg",
+      "bytes": 4471594,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/E146D315-F1C1-4082-B9EF-47D3BBFC743B_1_201_a.jpeg",
+      "filename": "E146D315-F1C1-4082-B9EF-47D3BBFC743B_1_201_a.jpeg",
+      "bytes": 3317216,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/E4646CC0-C6DB-488C-924E-848086853976_1_201_a.jpeg",
+      "filename": "E4646CC0-C6DB-488C-924E-848086853976_1_201_a.jpeg",
+      "bytes": 1838898,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/E81FD3E1-05F4-48CD-BA52-8DE8DB7DBED4_1_201_a.jpeg",
+      "filename": "E81FD3E1-05F4-48CD-BA52-8DE8DB7DBED4_1_201_a.jpeg",
+      "bytes": 3693771,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/E86B1824-0B43-41F7-A47F-D4E8C33CA3F1_1_201_a.jpeg",
+      "filename": "E86B1824-0B43-41F7-A47F-D4E8C33CA3F1_1_201_a.jpeg",
+      "bytes": 1985349,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/E8933E9F-F8DA-4ECB-B125-285F880B4BD6_1_201_a.jpeg",
+      "filename": "E8933E9F-F8DA-4ECB-B125-285F880B4BD6_1_201_a.jpeg",
+      "bytes": 3002405,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/E8FD3E67-FE63-477B-B8A4-17228059707D_1_201_a.jpeg",
+      "filename": "E8FD3E67-FE63-477B-B8A4-17228059707D_1_201_a.jpeg",
+      "bytes": 2745742,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/E934EC3C-01D4-4451-8B97-BFF0090496DF_1_201_a.jpeg",
+      "filename": "E934EC3C-01D4-4451-8B97-BFF0090496DF_1_201_a.jpeg",
+      "bytes": 2824947,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/ECFB8290-C865-4F47-81F2-4BF9C9D9D2E9_1_201_a.jpeg",
+      "filename": "ECFB8290-C865-4F47-81F2-4BF9C9D9D2E9_1_201_a.jpeg",
+      "bytes": 4562038,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/EEF722F8-D901-4149-B93A-97CBAAF06ED3_1_201_a.jpeg",
+      "filename": "EEF722F8-D901-4149-B93A-97CBAAF06ED3_1_201_a.jpeg",
+      "bytes": 2038162,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/F35D336B-C48D-4F60-BC24-B8E679639249_1_201_a.jpeg",
+      "filename": "F35D336B-C48D-4F60-BC24-B8E679639249_1_201_a.jpeg",
+      "bytes": 3254849,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/F523524B-D78E-4534-9EE4-6BCAC08C34F6_1_201_a.jpeg",
+      "filename": "F523524B-D78E-4534-9EE4-6BCAC08C34F6_1_201_a.jpeg",
+      "bytes": 2863573,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/F6504971-DD61-4273-BC6D-E920B9FA451F_1_201_a.jpeg",
+      "filename": "F6504971-DD61-4273-BC6D-E920B9FA451F_1_201_a.jpeg",
+      "bytes": 3566109,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/F699C4E6-85AC-4B1E-85DA-9BA0DA7A72B2_1_201_a.jpeg",
+      "filename": "F699C4E6-85AC-4B1E-85DA-9BA0DA7A72B2_1_201_a.jpeg",
+      "bytes": 1913362,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/F853AD11-37EC-4904-B71B-27DE13BAB94E_1_201_a.jpeg",
+      "filename": "F853AD11-37EC-4904-B71B-27DE13BAB94E_1_201_a.jpeg",
+      "bytes": 2612444,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/FB587830-9B7A-41F9-88D6-AB9BF70CE70C_1_201_a.jpeg",
+      "filename": "FB587830-9B7A-41F9-88D6-AB9BF70CE70C_1_201_a.jpeg",
+      "bytes": 2001123,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/FE63B363-B398-460A-B09B-45592B4BF30F_1_201_a.jpeg",
+      "filename": "FE63B363-B398-460A-B09B-45592B4BF30F_1_201_a.jpeg",
+      "bytes": 2852682,
+      "extension": ".jpeg"
+    },
+    {
+      "path": "closet/FE8EFA2E-9472-486D-B905-8245F44D3BF4_1_201_a.jpeg",
+      "filename": "FE8EFA2E-9472-486D-B905-8245F44D3BF4_1_201_a.jpeg",
+      "bytes": 2709886,
+      "extension": ".jpeg"
+    }
+  ]
+}

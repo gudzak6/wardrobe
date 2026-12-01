@@ -1,0 +1,1397 @@
+[
+  {
+    "filename": "D313B46F-C5FF-4DBD-BADD-81BA42951B58_1_201_a.jpeg",
+    "name": "Blue Linen Shirt",
+    "brand": null,
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Blue",
+    "secondaryColors": [],
+    "colorFamily": "Blue",
+    "colorHex": "#5C738C",
+    "pattern": "Solid",
+    "texture": "Slubby, wrinkled weave",
+    "material": "Linen",
+    "sleeveLength": "Long sleeve",
+    "collarType": "Spread collar",
+    "neckline": "Collared",
+    "silhouette": "Relaxed",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "White",
+      "Navy",
+      "Beige",
+      "Cream",
+      "Grey",
+      "Tan"
+    ],
+    "stylingDescription": "Wear it open over a white tee with beige trousers, or buttoned with the sleeves rolled.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.86,
+    "reviewReasons": [
+      "The neck label clearly says linen, but the brand line is not readable."
+    ]
+  },
+  {
+    "filename": "D50614C6-CECC-4258-90BB-E75468781FB3_1_201_a.jpeg",
+    "name": "Black Long-Sleeve T-Shirt",
+    "brand": "Van Heusen",
+    "category": "Tops",
+    "subcategory": "T-Shirt",
+    "size": "M",
+    "fit": null,
+    "primaryColor": "Black",
+    "secondaryColors": [],
+    "colorFamily": "Black",
+    "colorHex": "#1A1A1A",
+    "pattern": "Solid",
+    "texture": "Smooth jersey",
+    "material": "Knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Straight",
+    "visibleBranding": "Van Heusen neck label",
+    "styleClassifications": [
+      "Minimal",
+      "Classic"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend"
+    ],
+    "compatibleColors": [
+      "Grey",
+      "White",
+      "Navy",
+      "Blue",
+      "Olive",
+      "Tan"
+    ],
+    "stylingDescription": "Layer it under a blazer or wear it on its own with charcoal trousers.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.92,
+    "reviewReasons": []
+  },
+  {
+    "filename": "D611655B-7992-4CC9-AA07-078F2291D084_1_201_a.jpeg",
+    "name": "Olive Henley",
+    "brand": "Banana Republic",
+    "category": "Tops",
+    "subcategory": "Henley",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Olive",
+    "secondaryColors": [],
+    "colorFamily": "Green",
+    "colorHex": "#5E5830",
+    "pattern": "Textured",
+    "texture": "Waffle knit",
+    "material": "Waffle knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "Henley",
+    "silhouette": "Relaxed",
+    "visibleBranding": "Banana Republic neck label",
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Fall"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend"
+    ],
+    "compatibleColors": [
+      "Beige",
+      "Cream",
+      "Brown",
+      "White",
+      "Navy",
+      "Tan"
+    ],
+    "stylingDescription": "Leave the placket open and wear it with beige or brown trousers.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.8,
+    "reviewReasons": [
+      "The neck label is partly tucked, so the size is not readable."
+    ]
+  },
+  {
+    "filename": "D7EB64FF-0D7D-4334-B0BB-3126DF3E70A4_1_201_a.jpeg",
+    "name": "White Striped Shirt",
+    "brand": "Tommy Hilfiger",
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": "L",
+    "fit": null,
+    "primaryColor": "White",
+    "secondaryColors": [
+      "Blue"
+    ],
+    "colorFamily": "White",
+    "colorHex": "#F3F4F5",
+    "pattern": "Stripe",
+    "texture": "Smooth shirting",
+    "material": null,
+    "sleeveLength": "Short sleeve",
+    "collarType": "Button-down",
+    "neckline": "Collared",
+    "silhouette": "Straight",
+    "visibleBranding": "Tommy Hilfiger neck label and flag logo on the chest pocket",
+    "styleClassifications": [
+      "Preppy",
+      "Classic"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "Blue",
+      "Beige",
+      "Grey",
+      "Light Blue",
+      "White"
+    ],
+    "stylingDescription": "Tuck it into grey or navy trousers for a warm-weather office or weekend look.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.9,
+    "reviewReasons": []
+  },
+  {
+    "filename": "D8EF1BAB-23FD-45DC-A3E7-85084C4539BB_1_201_a.jpeg",
+    "name": "Black Flag Sweater",
+    "brand": "Polo Ralph Lauren",
+    "category": "Tops",
+    "subcategory": "Sweater",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Black",
+    "secondaryColors": [
+      "Navy",
+      "Red",
+      "White"
+    ],
+    "colorFamily": "Black",
+    "colorHex": "#1A1A1A",
+    "pattern": "Graphic",
+    "texture": "Knit",
+    "material": "Knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Relaxed",
+    "visibleBranding": "Polo Ralph Lauren neck label and a knitted flag on the chest",
+    "styleClassifications": [
+      "Preppy",
+      "Classic"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Warm",
+    "layeringRole": "Mid layer",
+    "occasions": [
+      "Weekend",
+      "Everyday"
+    ],
+    "compatibleColors": [
+      "White",
+      "Navy",
+      "Grey",
+      "Cream",
+      "Blue",
+      "Beige"
+    ],
+    "stylingDescription": "Wear it with light jeans or chinos on weekends, keeping the rest of the outfit plain.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.88,
+    "reviewReasons": []
+  },
+  {
+    "filename": "DA0DB37E-87CA-4694-8677-FCEDF0DF83EF_1_201_a.jpeg",
+    "name": "Beige Trousers",
+    "brand": null,
+    "category": "Bottoms",
+    "subcategory": "Trousers",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Beige",
+    "secondaryColors": [],
+    "colorFamily": "Beige",
+    "colorHex": "#C9BEA8",
+    "pattern": "Solid",
+    "texture": "Slubby weave",
+    "material": null,
+    "sleeveLength": null,
+    "collarType": null,
+    "neckline": null,
+    "silhouette": "Straight",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Bottom",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "White",
+      "Navy",
+      "Blue",
+      "Olive",
+      "Brown",
+      "Light Blue"
+    ],
+    "stylingDescription": "Pair them with a white or light blue shirt and loafers for warm weather.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.8,
+    "reviewReasons": [
+      "The cloth looks like linen, but no fiber label is readable."
+    ]
+  },
+  {
+    "filename": "E146D315-F1C1-4082-B9EF-47D3BBFC743B_1_201_a.jpeg",
+    "name": "Charcoal Trousers",
+    "brand": "Abercrombie & Fitch",
+    "category": "Bottoms",
+    "subcategory": "Trousers",
+    "size": "32x30",
+    "fit": null,
+    "primaryColor": "Charcoal",
+    "secondaryColors": [],
+    "colorFamily": "Grey",
+    "colorHex": "#4A4744",
+    "pattern": "Solid",
+    "texture": "Smooth woven",
+    "material": null,
+    "sleeveLength": null,
+    "collarType": null,
+    "neckline": null,
+    "silhouette": "Straight",
+    "visibleBranding": "Abercrombie & Fitch waistband label",
+    "styleClassifications": [
+      "Classic",
+      "Smart"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Bottom",
+    "occasions": [
+      "Everyday",
+      "Office",
+      "Dinner"
+    ],
+    "compatibleColors": [
+      "White",
+      "Light Blue",
+      "Navy",
+      "Blue",
+      "Cream",
+      "Grey"
+    ],
+    "stylingDescription": "Wear them with a light button-down and a blazer when the day needs to look sharper.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.84,
+    "reviewReasons": [
+      "These flat-front pants could also be read as chinos, and the fit line on the label is not readable."
+    ]
+  },
+  {
+    "filename": "E4646CC0-C6DB-488C-924E-848086853976_1_201_a.jpeg",
+    "name": "Black Blazer",
+    "brand": null,
+    "category": "Outerwear",
+    "subcategory": "Blazer",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Black",
+    "secondaryColors": [],
+    "colorFamily": "Black",
+    "colorHex": "#141414",
+    "pattern": "Solid",
+    "texture": "Smooth woven",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Notch lapel",
+    "neckline": "Lapel",
+    "silhouette": "Tailored",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Tailored",
+      "Classic",
+      "Smart"
+    ],
+    "formality": "Business Casual",
+    "seasons": [
+      "Spring",
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Outer layer",
+    "occasions": [
+      "Office",
+      "Dinner"
+    ],
+    "compatibleColors": [
+      "White",
+      "Light Blue",
+      "Grey",
+      "Navy",
+      "Charcoal",
+      "Blue"
+    ],
+    "stylingDescription": "Wear it with a light shirt and charcoal trousers for the office or dinner.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.9,
+    "reviewReasons": []
+  },
+  {
+    "filename": "E81FD3E1-05F4-48CD-BA52-8DE8DB7DBED4_1_201_a.jpeg",
+    "name": "Brown Corduroy Trousers",
+    "brand": null,
+    "category": "Bottoms",
+    "subcategory": "Trousers",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Brown",
+    "secondaryColors": [],
+    "colorFamily": "Brown",
+    "colorHex": "#8A6844",
+    "pattern": "Textured",
+    "texture": "Corduroy wales",
+    "material": "Corduroy",
+    "sleeveLength": null,
+    "collarType": null,
+    "neckline": null,
+    "silhouette": "Straight",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Rugged",
+      "Relaxed"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Warm",
+    "layeringRole": "Bottom",
+    "occasions": [
+      "Everyday",
+      "Weekend"
+    ],
+    "compatibleColors": [
+      "Cream",
+      "White",
+      "Olive",
+      "Navy",
+      "Tan",
+      "Blue"
+    ],
+    "stylingDescription": "Wear them with a cream shirt or a plain sweater and boots.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.86,
+    "reviewReasons": [
+      "Five-pocket corduroy pants, listed as trousers rather than jeans."
+    ]
+  },
+  {
+    "filename": "E86B1824-0B43-41F7-A47F-D4E8C33CA3F1_1_201_a.jpeg",
+    "name": "Green Polo",
+    "brand": "J.Crew",
+    "category": "Tops",
+    "subcategory": "Polo",
+    "size": "M",
+    "fit": null,
+    "primaryColor": "Green",
+    "secondaryColors": [
+      "White",
+      "Blue"
+    ],
+    "colorFamily": "Green",
+    "colorHex": "#1E3A32",
+    "pattern": "Solid",
+    "texture": "Smooth knit",
+    "material": "Knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": "Polo collar",
+    "neckline": "Collared",
+    "silhouette": "Relaxed",
+    "visibleBranding": "J.Crew neck label",
+    "styleClassifications": [
+      "Preppy",
+      "Classic"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Fall"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend"
+    ],
+    "compatibleColors": [
+      "White",
+      "Beige",
+      "Navy",
+      "Tan",
+      "Cream",
+      "Grey"
+    ],
+    "stylingDescription": "Wear the white collar open with beige chinos or light jeans.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.86,
+    "reviewReasons": [
+      "The green is deep enough that it looks nearly black in this light."
+    ]
+  },
+  {
+    "filename": "E8933E9F-F8DA-4ECB-B125-285F880B4BD6_1_201_a.jpeg",
+    "name": "Green Striped T-Shirt",
+    "brand": null,
+    "category": "Tops",
+    "subcategory": "T-Shirt",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Green",
+    "secondaryColors": [
+      "White"
+    ],
+    "colorFamily": "Green",
+    "colorHex": "#2E4A38",
+    "pattern": "Stripe",
+    "texture": "Jersey",
+    "material": "Knit",
+    "sleeveLength": "Short sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Relaxed",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend"
+    ],
+    "compatibleColors": [
+      "White",
+      "Beige",
+      "Navy",
+      "Cream",
+      "Tan",
+      "Blue"
+    ],
+    "stylingDescription": "Wear it untucked with light chinos or jeans on warm days.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.86,
+    "reviewReasons": [
+      "The inner neck label is present but not readable."
+    ]
+  },
+  {
+    "filename": "E8FD3E67-FE63-477B-B8A4-17228059707D_1_201_a.jpeg",
+    "name": "Charcoal Cardigan",
+    "brand": null,
+    "category": "Tops",
+    "subcategory": "Sweater",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Charcoal",
+    "secondaryColors": [],
+    "colorFamily": "Grey",
+    "colorHex": "#2C2A27",
+    "pattern": "Textured",
+    "texture": "Ribbed knit",
+    "material": "Knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": "Shawl collar",
+    "neckline": "Shawl",
+    "silhouette": "Relaxed",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Warm",
+    "layeringRole": "Mid layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Office"
+    ],
+    "compatibleColors": [
+      "White",
+      "Light Blue",
+      "Navy",
+      "Cream",
+      "Grey",
+      "Blue"
+    ],
+    "stylingDescription": "Layer it over a shirt with the front open, or button it over a tee.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.8,
+    "reviewReasons": [
+      "The ribbed cardigan is dark enough that it could read as black."
+    ]
+  },
+  {
+    "filename": "E934EC3C-01D4-4451-8B97-BFF0090496DF_1_201_a.jpeg",
+    "name": "Tan Coat",
+    "brand": null,
+    "category": "Outerwear",
+    "subcategory": "Coat",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Tan",
+    "secondaryColors": [],
+    "colorFamily": "Brown",
+    "colorHex": "#A07C56",
+    "pattern": "Solid",
+    "texture": "Felted",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Notch lapel",
+    "neckline": "Lapel",
+    "silhouette": "Straight",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Classic",
+      "Smart"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Heavy",
+    "layeringRole": "Outer layer",
+    "occasions": [
+      "Everyday",
+      "Office",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "White",
+      "Cream",
+      "Brown",
+      "Blue",
+      "Charcoal"
+    ],
+    "stylingDescription": "Wear it over a sweater and trousers when the weather turns cold.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.84,
+    "reviewReasons": [
+      "No fiber label is visible on the felted cloth."
+    ]
+  },
+  {
+    "filename": "ECFB8290-C865-4F47-81F2-4BF9C9D9D2E9_1_201_a.jpeg",
+    "name": "Grey Check Trousers",
+    "brand": null,
+    "category": "Bottoms",
+    "subcategory": "Trousers",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Grey",
+    "secondaryColors": [
+      "Light Blue"
+    ],
+    "colorFamily": "Grey",
+    "colorHex": "#B5B1A8",
+    "pattern": "Check",
+    "texture": "Woven",
+    "material": null,
+    "sleeveLength": null,
+    "collarType": null,
+    "neckline": null,
+    "silhouette": "Straight",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Classic",
+      "Smart"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Fall"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Bottom",
+    "occasions": [
+      "Office",
+      "Everyday",
+      "Dinner"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "White",
+      "Light Blue",
+      "Blue",
+      "Cream",
+      "Charcoal"
+    ],
+    "stylingDescription": "Pair them with a solid white or navy shirt so the faint check stays quiet.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.82,
+    "reviewReasons": [
+      "The windowpane check is faint."
+    ]
+  },
+  {
+    "filename": "EEF722F8-D901-4149-B93A-97CBAAF06ED3_1_201_a.jpeg",
+    "name": "Brown Shirt",
+    "brand": "H&M",
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Brown",
+    "secondaryColors": [],
+    "colorFamily": "Brown",
+    "colorHex": "#3A2A20",
+    "pattern": "Solid",
+    "texture": "Wrinkled weave",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Point collar",
+    "neckline": "Collared",
+    "silhouette": "Relaxed",
+    "visibleBranding": "H&M neck label",
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Dinner"
+    ],
+    "compatibleColors": [
+      "Cream",
+      "Beige",
+      "White",
+      "Navy",
+      "Olive",
+      "Tan"
+    ],
+    "stylingDescription": "Wear it open at the collar with beige trousers or dark jeans.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.8,
+    "reviewReasons": [
+      "The H&M label is visible, but the size and fiber lines are not readable. The cloth looks like linen."
+    ]
+  },
+  {
+    "filename": "F35D336B-C48D-4F60-BC24-B8E679639249_1_201_a.jpeg",
+    "name": "Brown Corduroy Jacket",
+    "brand": "Gap",
+    "category": "Outerwear",
+    "subcategory": "Jacket",
+    "size": "L",
+    "fit": null,
+    "primaryColor": "Brown",
+    "secondaryColors": [
+      "Cream"
+    ],
+    "colorFamily": "Brown",
+    "colorHex": "#7A4A28",
+    "pattern": "Textured",
+    "texture": "Corduroy with sherpa collar",
+    "material": "Corduroy",
+    "sleeveLength": "Long sleeve",
+    "collarType": "Sherpa collar",
+    "neckline": "Collared",
+    "silhouette": "Straight",
+    "visibleBranding": "Gap Denim neck label",
+    "styleClassifications": [
+      "Rugged",
+      "Relaxed"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Warm",
+    "layeringRole": "Outer layer",
+    "occasions": [
+      "Weekend",
+      "Everyday",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Cream",
+      "White",
+      "Navy",
+      "Olive",
+      "Tan",
+      "Blue"
+    ],
+    "stylingDescription": "Wear it over a sweater with jeans or corduroy trousers.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.9,
+    "reviewReasons": []
+  },
+  {
+    "filename": "F523524B-D78E-4534-9EE4-6BCAC08C34F6_1_201_a.jpeg",
+    "name": "White Striped Shirt",
+    "brand": null,
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": "M",
+    "fit": null,
+    "primaryColor": "White",
+    "secondaryColors": [
+      "Light Blue"
+    ],
+    "colorFamily": "White",
+    "colorHex": "#F4F1EA",
+    "pattern": "Stripe",
+    "texture": "Slubby, wrinkled weave",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Button-down",
+    "neckline": "Collared",
+    "silhouette": "Relaxed",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "Blue",
+      "Beige",
+      "Grey",
+      "Tan",
+      "White"
+    ],
+    "stylingDescription": "Roll the sleeves and wear it with navy or beige trousers.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.78,
+    "reviewReasons": [
+      "The neck label shows size M, but the brand and fiber text are not fully readable. The cloth looks like linen."
+    ]
+  },
+  {
+    "filename": "F6504971-DD61-4273-BC6D-E920B9FA451F_1_201_a.jpeg",
+    "name": "Blue-Grey Sweater",
+    "brand": null,
+    "category": "Tops",
+    "subcategory": "Sweater",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Heather Blue-Grey",
+    "secondaryColors": [],
+    "colorFamily": "Blue",
+    "colorHex": "#6E7680",
+    "pattern": "Textured",
+    "texture": "Vertical rib knit",
+    "material": "Knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Relaxed",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Relaxed",
+      "Minimal"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Warm",
+    "layeringRole": "Mid layer",
+    "occasions": [
+      "Everyday",
+      "Weekend"
+    ],
+    "compatibleColors": [
+      "White",
+      "Navy",
+      "Charcoal",
+      "Cream",
+      "Black",
+      "Beige"
+    ],
+    "stylingDescription": "Wear it with dark trousers or jeans and a simple collared shirt underneath.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.78,
+    "reviewReasons": [
+      "The ribbed knit sits between blue and grey."
+    ]
+  },
+  {
+    "filename": "F699C4E6-85AC-4B1E-85DA-9BA0DA7A72B2_1_201_a.jpeg",
+    "name": "Navy Sweater",
+    "brand": null,
+    "category": "Tops",
+    "subcategory": "Sweater",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Navy",
+    "secondaryColors": [],
+    "colorFamily": "Navy",
+    "colorHex": "#1A1E28",
+    "pattern": "Solid",
+    "texture": "Fine knit",
+    "material": "Knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Straight",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Minimal",
+      "Classic"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Mid layer",
+    "occasions": [
+      "Everyday",
+      "Office",
+      "Weekend"
+    ],
+    "compatibleColors": [
+      "White",
+      "Grey",
+      "Beige",
+      "Light Blue",
+      "Cream",
+      "Charcoal"
+    ],
+    "stylingDescription": "Wear it over a collared shirt with grey or beige trousers.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.74,
+    "reviewReasons": [
+      "The neck label is not readable, and the sweater is dark enough that it could be black."
+    ]
+  },
+  {
+    "filename": "F853AD11-37EC-4904-B71B-27DE13BAB94E_1_201_a.jpeg",
+    "name": "Cream Jacket",
+    "brand": null,
+    "category": "Outerwear",
+    "subcategory": "Jacket",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Cream",
+    "secondaryColors": [],
+    "colorFamily": "Beige",
+    "colorHex": "#E4D5BE",
+    "pattern": "Solid",
+    "texture": "Woven canvas",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Point collar",
+    "neckline": "Collared",
+    "silhouette": "Straight",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Fall"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Outer layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "Blue",
+      "Olive",
+      "Brown",
+      "White",
+      "Black"
+    ],
+    "stylingDescription": "Throw it over a tee or polo with dark jeans.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.8,
+    "reviewReasons": [
+      "The interior label is only partly visible, so brand and size are not recorded."
+    ]
+  },
+  {
+    "filename": "FB587830-9B7A-41F9-88D6-AB9BF70CE70C_1_201_a.jpeg",
+    "name": "Navy Blazer",
+    "brand": null,
+    "category": "Outerwear",
+    "subcategory": "Blazer",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Navy",
+    "secondaryColors": [],
+    "colorFamily": "Navy",
+    "colorHex": "#1A2438",
+    "pattern": "Solid",
+    "texture": "Smooth woven",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Notch lapel",
+    "neckline": "Lapel",
+    "silhouette": "Tailored",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Tailored",
+      "Classic",
+      "Smart"
+    ],
+    "formality": "Business Casual",
+    "seasons": [
+      "Spring",
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Outer layer",
+    "occasions": [
+      "Office",
+      "Dinner"
+    ],
+    "compatibleColors": [
+      "White",
+      "Light Blue",
+      "Grey",
+      "Beige",
+      "Cream",
+      "Charcoal"
+    ],
+    "stylingDescription": "Wear it with a light shirt and grey or beige trousers.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.9,
+    "reviewReasons": []
+  },
+  {
+    "filename": "FE63B363-B398-460A-B09B-45592B4BF30F_1_201_a.jpeg",
+    "name": "Grey Sweatshirt",
+    "brand": "Columbia",
+    "category": "Tops",
+    "subcategory": "Sweatshirt",
+    "size": "L",
+    "fit": null,
+    "primaryColor": "Heather Grey",
+    "secondaryColors": [
+      "Charcoal"
+    ],
+    "colorFamily": "Grey",
+    "colorHex": "#C8C6C0",
+    "pattern": "Graphic",
+    "texture": "Heathered fleece",
+    "material": "Fleece",
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Relaxed",
+    "visibleBranding": "Columbia wordmark and logo on the chest, plus a Columbia neck label",
+    "styleClassifications": [
+      "Sporty",
+      "Relaxed"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Fall"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Mid layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "Black",
+      "White",
+      "Blue",
+      "Olive",
+      "Charcoal"
+    ],
+    "stylingDescription": "Wear it with jeans or joggers for weekends and travel.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.9,
+    "reviewReasons": []
+  },
+  {
+    "filename": "FE8EFA2E-9472-486D-B905-8245F44D3BF4_1_201_a.jpeg",
+    "name": "Light Blue Denim Shirt",
+    "brand": "Divided",
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": "XL",
+    "fit": null,
+    "primaryColor": "Light Blue",
+    "secondaryColors": [],
+    "colorFamily": "Blue",
+    "colorHex": "#A9C0CE",
+    "pattern": "Solid",
+    "texture": "Denim twill",
+    "material": "Denim",
+    "sleeveLength": "Long sleeve",
+    "collarType": "Point collar",
+    "neckline": "Collared",
+    "silhouette": "Relaxed",
+    "visibleBranding": "Divided neck label",
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend"
+    ],
+    "compatibleColors": [
+      "White",
+      "Navy",
+      "Beige",
+      "Cream",
+      "Brown",
+      "Grey"
+    ],
+    "stylingDescription": "Wear it open over a tee or buttoned with chinos.",
+    "inferredFields": [
+      "material",
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "layeringRole",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription"
+    ],
+    "analysisConfidence": 0.86,
+    "reviewReasons": [
+      "The Divided label is visible, but the size is not."
+    ]
+  }
+]

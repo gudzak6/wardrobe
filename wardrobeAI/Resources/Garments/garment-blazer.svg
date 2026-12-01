@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="vertical" data-stripe-width="1.2" data-stripe-gap="10">
+  <style>
+    .body,.trim{fill:#2b3550;stroke:#11151f;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#1a2032;stroke:#11151f;stroke-width:1.1}
+    .shade{fill:#000;opacity:.12}
+    .seam{fill:none;stroke:#fff;stroke-width:.8;opacity:.25}
+    .crease{fill:none;stroke:#fff;stroke-width:.7;opacity:.12}
+    .stitch{fill:none;stroke:#fff;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.3}
+    .button{fill:#1a1a1a;stroke:#11151f;stroke-width:.6}
+    [data-when*="breasted=double"]{display:none}
+  </style>
+
+  <!-- Sleeves with cuff buttons -->
+  <path id="sleeve" class="body" d="M60,60 C48,64 41,76 38,94 L27,230 L55,234 L64,140 C66,132 66,126 66,120 C66,102 65,82 60,60 Z"/>
+  <use href="#sleeve" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-hem" class="stitch" d="M27.6,225 L55.4,229"/>
+  <use href="#sleeve-hem" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="cuff-button-1" class="button" cx="45" cy="222" r="1.5"/>
+  <use href="#cuff-button-1" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="cuff-button-2" class="button" cx="49" cy="222.6" r="1.5"/>
+  <use href="#cuff-button-2" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="cuff-button-3" class="button" cx="53" cy="223.2" r="1.5"/>
+  <use href="#cuff-button-3" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-shade" class="shade" d="M38,98 C43,122 45,154 43,190 L48.5,192 C51,154 48,122 43,100 Z"/>
+  <use href="#sleeve-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="elbow" class="crease" d="M33,154 C40,151 49,153 57,158"/>
+  <use href="#elbow" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Tailored body with a cutaway front -->
+  <path class="body" data-when="breasted=single" d="M100,46 L140,46 L180,60 C175,82 172,104 172,122 C172,150 170,170 172,196 L174,264 L142,266 C130,260 122,246 120,222 C118,246 110,260 98,266 L66,264 L68,196 C70,170 68,150 68,122 C68,104 65,82 60,60 Z"/>
+  <path class="body" data-when="breasted=double" d="M100,46 L140,46 L180,60 C175,82 172,104 172,122 C172,150 170,170 172,196 L174,264 L66,264 L68,196 C70,170 68,150 68,122 C68,104 65,82 60,60 Z"/>
+  <path id="side-shade" class="shade" d="M68,124 C74,146 76,176 74,226 L69,230 C71,190 70,152 68,124 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="dart" class="crease" d="M94,128 C95,150 94,176 92,198"/>
+  <use href="#dart" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="seam" data-when="breasted=single" d="M120,148 L120,222"/>
+  <path class="seam" data-when="breasted=double" d="M120,138 L120,264"/>
+
+  <!-- Hip flap pockets and breast welt -->
+  <path id="flap" class="trim" d="M74,200 L102,198 L102.4,210 L74.4,212 Z"/>
+  <use href="#flap" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="trim" d="M136,104 L156,100 L156.8,105.4 L136.8,109.4 Z"/>
+
+  <!-- Notch lapels -->
+  <path class="inner" data-when="breasted=single" d="M102,48 C110,44 130,44 138,48 L136,58 L120,148 L104,58 Z"/>
+  <path class="inner" data-when="breasted=double" d="M102,48 C110,44 130,44 138,48 L136,58 L120,138 L104,58 Z"/>
+  <path class="trim" d="M96,44 C104,34 136,34 144,44 L138,48 C130,43 110,43 102,48 Z"/>
+  <path id="collar" class="trim" d="M102,48 L104,58 L96,74 L87,70 C89,60 92,50 96,44 Z"/>
+  <use href="#collar" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="lapel" class="trim" data-when="breasted=single" d="M104,58 L120,148 C108,128 94,104 85,78 L96,74 Z"/>
+  <use href="#lapel" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="lapel-db" class="trim" data-when="breasted=double" d="M104,58 L120,138 C106,122 92,100 83,78 L96,74 Z"/>
+  <use href="#lapel-db" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="lapel-stitch" class="stitch" data-when="breasted=single" d="M88,79.4 C96,102 106,124 116.4,142"/>
+  <use href="#lapel-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Buttons -->
+  <circle class="button" data-when="breasted=single" cx="120" cy="160" r="3.2"/>
+  <circle class="button" data-when="breasted=single" cx="120" cy="188" r="3.2"/>
+  <circle id="db-button-1" class="button" data-when="breasted=double" cx="106" cy="160" r="3.2"/>
+  <use href="#db-button-1" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="db-button-2" class="button" data-when="breasted=double" cx="106" cy="190" r="3.2"/>
+  <use href="#db-button-2" transform="matrix(-1 0 0 1 240 0)"/>
+</svg>

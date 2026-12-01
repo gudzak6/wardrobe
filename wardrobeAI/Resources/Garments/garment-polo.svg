@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="horizontal" data-stripe-width="5" data-stripe-gap="12">
+  <style>
+    .body,.trim,.rib{fill:#2f3d55;stroke:#121820;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#1c2433;stroke:#121820;stroke-width:1.1}
+    .shade{fill:#000;opacity:.12}
+    .seam{fill:none;stroke:#fff;stroke-width:.8;opacity:.25}
+    .crease{fill:none;stroke:#fff;stroke-width:.7;opacity:.12}
+    .stitch{fill:none;stroke:#fff;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.3}
+    .button{fill:#eeeae2;stroke:#121820;stroke-width:.6}
+    [data-when*="sleeve=long"]{display:none}
+  </style>
+
+  <!-- Sleeves -->
+  <path id="sleeve-short" class="body" data-when="sleeve=short" d="M64,60 C52,63 44,73 40,90 L34,124 L67,131 L72,120 C72,104 69,82 64,60 Z"/>
+  <use href="#sleeve-short" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="band-short" class="rib" data-when="sleeve=short" d="M34,124 L67,131 L65,141 L32,134 Z"/>
+  <use href="#band-short" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <path id="sleeve-long" class="body" data-when="sleeve=long" d="M64,60 C52,63 44,73 40,90 L25,212 L52,217 L67,134 C69,128 72,123 72,120 C72,104 69,82 64,60 Z"/>
+  <use href="#sleeve-long" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff-long" class="rib" data-when="sleeve=long" d="M25,212 L52,217 L49,238 L22,233 Z"/>
+  <use href="#cuff-long" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="elbow" class="crease" data-when="sleeve=long" d="M36,150 C42,147 51,149 58,153"/>
+  <use href="#elbow" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Body -->
+  <path class="inner" d="M98,48 C106,42 134,42 142,48 C134,58 106,58 98,48 Z"/>
+  <path class="body" d="M98,48 C106,58 134,58 142,48 L176,60 C171,82 168,104 168,120 L168,268 L72,268 L72,120 C72,104 69,82 64,60 Z"/>
+  <path id="side-shade" class="shade" d="M72,122 C78,140 81,170 80,214 L75,218 C76,184 75,148 72,122 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="crease" d="M98,150 C100,186 99,226 96,264 M142,150 C140,186 141,226 144,264"/>
+  <path class="stitch" d="M72.6,263.4 L167.4,263.4"/>
+  <path id="vent" class="seam" d="M72,252 L76.5,252 L76.5,268"/>
+  <use href="#vent" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Placket -->
+  <path class="trim" d="M114,60 L126,60 L126,112 C126,114.5 124,116 120,116 C116,116 114,114.5 114,112 Z"/>
+  <path class="stitch" d="M115.6,62 L115.6,111.4 C115.6,113 117,114.2 120,114.2 C123,114.2 124.4,113 124.4,111.4 L124.4,62"/>
+  <circle class="button" cx="120" cy="74" r="2.2"/>
+  <circle class="button" cx="120" cy="90" r="2.2"/>
+  <circle class="button" cx="120" cy="106" r="2.2"/>
+
+  <!-- Ribbed collar band and flat leaves -->
+  <path class="rib" d="M98,48 C106,58 134,58 142,48 L143,55 C135,66 105,66 97,55 Z"/>
+  <path id="leaf" class="trim" d="M119,63 L99,46 C94,47 90,50 88,54 L97,77 C106,75 113,70 119,63 Z"/>
+  <use href="#leaf" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="leaf-stitch" class="stitch" d="M90.6,56 L98.6,74.4 C105.6,72.8 111.4,69 116.4,63.6"/>
+  <use href="#leaf-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+</svg>

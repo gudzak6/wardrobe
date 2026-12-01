@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="vertical" data-stripe-width="2" data-stripe-gap="8">
+  <style>
+    .body,.trim{fill:#6b4a30;stroke:#241810;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#3a281a;stroke:#241810;stroke-width:1.1}
+    .sole{fill:#2a1d14;stroke:#241810;stroke-width:1.1}
+    .seam{fill:none;stroke:#fff;stroke-width:.8;opacity:.25}
+    .crease{fill:none;stroke:#fff;stroke-width:.7;opacity:.14}
+    .stitch{fill:none;stroke:#fff;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.3}
+    .lace{fill:none;stroke:#3a281a;stroke-width:1.8;stroke-linecap:round}
+    .hardware{fill:#b9b4aa;stroke:#241810;stroke-width:.6}
+  </style>
+
+  <!-- Heel pull tab and upper, toe to the left -->
+  <path class="trim" d="M182,60 L192,59 L193,76 L184,77 Z"/>
+  <path class="body" d="M28,186 C22,172 30,162 48,158 L100,146 C110,142 116,132 118,120 L120,70 L192,66 L196,120 C198,140 206,160 214,176 L216,186 Z"/>
+  <path class="inner" d="M120,70 C140,64 172,62 192,66 C176,72 140,74 120,70 Z"/>
+  <path class="trim" d="M120,70 C122,60 132,54 142,56 L144,70 Z"/>
+  <path class="crease" d="M64,170 C84,164 104,162 120,164 M150,96 C152,120 152,150 150,176 M126,150 C138,146 150,146 160,150"/>
+
+  <!-- Toe cap and heel counter -->
+  <path class="stitch" d="M64,154 C72,164 75,176 75,186"/>
+  <path class="trim" d="M188,120 C196,138 206,160 214,176 L216,186 L190,186 C194,164 194,140 188,120 Z"/>
+  <path class="stitch" d="M190.6,124 C197,142 197,164 193,184"/>
+
+  <!-- Eyestay, eyelets, laces -->
+  <path class="trim" d="M114,72 L138,70 L138,138 C132,148 122,154 110,154 L100,150 C112,140 116,126 116,110 Z"/>
+  <path class="stitch" d="M135.4,72.6 L135.4,137 C130,145.6 121,150.6 110.6,151"/>
+  <circle class="hardware" cx="128" cy="82" r="1.8"/>
+  <circle class="hardware" cx="128" cy="96" r="1.8"/>
+  <circle class="hardware" cx="128" cy="110" r="1.8"/>
+  <circle class="hardware" cx="126" cy="124" r="1.8"/>
+  <circle class="hardware" cx="121" cy="137" r="1.8"/>
+  <path class="lace" d="M118,80 L134,86 M118,94 L134,100 M118,108 L134,114 M116,122 L132,128 M112,136 L128,141"/>
+
+  <!-- Lug sole and heel -->
+  <path class="sole" d="M22,186 L218,186 L218,198 L30,198 C24,198 21,193 22,186 Z"/>
+  <path class="stitch" d="M26,190.6 L215,190.6"/>
+  <path class="sole" d="M176,198 L218,198 L218,210 L178,210 Z"/>
+  <path class="seam" d="M40,198 L40,203 M60,198 L60,203 M80,198 L80,203 M100,198 L100,203 M120,198 L120,203 M140,198 L140,203"/>
+</svg>

@@ -1,0 +1,17 @@
+.DS_Store
+build/
+build-phone/
+build-device/
+DerivedData/
+wardrobeAI/closet/
+xcuserdata/
+*.xcuserstate
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+supabase/.temp/
+wardrobeAI/Resources/Supabase.plist
+data/processing_log.jsonl
+data/gemini_cache/

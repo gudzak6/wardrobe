@@ -1,0 +1,1514 @@
+[
+  {
+    "filename": "03AB57ED-3271-4C31-B9A9-C2EDD1478937_1_201_a.jpeg",
+    "name": "Grey Chinos",
+    "brand": null,
+    "category": "Bottoms",
+    "subcategory": "Chinos",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Grey",
+    "secondaryColors": [],
+    "colorFamily": "Grey",
+    "colorHex": "#7A7D82",
+    "pattern": "Solid",
+    "texture": "Twill",
+    "material": null,
+    "sleeveLength": null,
+    "collarType": null,
+    "neckline": null,
+    "silhouette": "Straight",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Classic",
+      "Smart"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Bottom",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Office"
+    ],
+    "compatibleColors": [
+      "White",
+      "Navy",
+      "Light Blue",
+      "Black",
+      "Olive"
+    ],
+    "stylingDescription": "Wear these grey chinos with a polo or button-down and loafers or clean sneakers.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.82,
+    "reviewReasons": [
+      "The waistband tag is not clear enough to read, and the cut could also be called casual trousers."
+    ]
+  },
+  {
+    "filename": "03EE3D37-109D-42F9-A5C7-A94692578144_1_201_a.jpeg",
+    "name": "Brown Pinstripe Shirt",
+    "brand": null,
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": "M",
+    "fit": null,
+    "primaryColor": "Brown",
+    "secondaryColors": [
+      "Beige"
+    ],
+    "colorFamily": "Brown",
+    "colorHex": "#3E2C22",
+    "pattern": "Stripe",
+    "texture": "Crinkled",
+    "material": "Linen blend",
+    "sleeveLength": "Short sleeve",
+    "collarType": "Camp",
+    "neckline": "Camp collar",
+    "silhouette": "Relaxed",
+    "visibleBranding": "Collar label reads Summer Linen Blend and size M",
+    "styleClassifications": [
+      "Relaxed",
+      "Smart"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Weekend",
+      "Dinner",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Cream",
+      "White",
+      "Navy",
+      "Tan",
+      "Olive"
+    ],
+    "stylingDescription": "Wear this brown pinstripe shirt open over a tee or tucked into chinos for warm weather.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.86,
+    "reviewReasons": [
+      "The brand line on the collar label is too soft to read; size M and linen blend are clear."
+    ]
+  },
+  {
+    "filename": "05CED0E1-6C95-4D00-BF44-EF145588A858_1_201_a.jpeg",
+    "name": "White Micro-Pattern Shirt",
+    "brand": "Stafford",
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": null,
+    "fit": null,
+    "primaryColor": "White",
+    "secondaryColors": [
+      "Grey"
+    ],
+    "colorFamily": "White",
+    "colorHex": "#F3F1EC",
+    "pattern": "Textured",
+    "texture": "Micro geometric",
+    "material": "55% cotton, 41% polyester, 4% spandex",
+    "sleeveLength": "Long sleeve",
+    "collarType": "Point",
+    "neckline": "Point collar",
+    "silhouette": "Regular",
+    "visibleBranding": "Stafford collar label",
+    "styleClassifications": [
+      "Classic",
+      "Tailored"
+    ],
+    "formality": "Business Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Office",
+      "Everyday",
+      "Dinner"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "Charcoal",
+      "Grey",
+      "Black",
+      "Tan"
+    ],
+    "stylingDescription": "Wear this patterned dress shirt with charcoal or navy trousers for the office.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.84,
+    "reviewReasons": [
+      "The all-over motif is a fine micro geometric, and a small fit tag is partly hidden."
+    ]
+  },
+  {
+    "filename": "09BBD819-16A4-4A4A-9753-98431187AB54_1_201_a.jpeg",
+    "name": "Ivory Linen Shirt",
+    "brand": "Abercrombie & Fitch",
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": "L",
+    "fit": null,
+    "primaryColor": "Ivory",
+    "secondaryColors": [],
+    "colorFamily": "Beige",
+    "colorHex": "#F2EDE3",
+    "pattern": "Solid",
+    "texture": "Crinkled",
+    "material": "Linen blend",
+    "sleeveLength": "Short sleeve",
+    "collarType": "Camp",
+    "neckline": "Camp collar",
+    "silhouette": "Relaxed",
+    "visibleBranding": "Abercrombie & Fitch collar label",
+    "styleClassifications": [
+      "Relaxed",
+      "Minimal"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Weekend",
+      "Dinner",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "Olive",
+      "Tan",
+      "Brown",
+      "Light Blue"
+    ],
+    "stylingDescription": "Wear this ivory linen shirt untucked with chinos or shorts in warm weather.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.93,
+    "reviewReasons": []
+  },
+  {
+    "filename": "0C859CFA-1777-41E8-AE04-4808B3A56BB4_1_201_a.jpeg",
+    "name": "White Stripe Shirt",
+    "brand": "Zara",
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": null,
+    "fit": null,
+    "primaryColor": "White",
+    "secondaryColors": [
+      "Black"
+    ],
+    "colorFamily": "White",
+    "colorHex": "#F4F4F2",
+    "pattern": "Stripe",
+    "texture": "Woven",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Point",
+    "neckline": "Point collar",
+    "silhouette": "Relaxed",
+    "visibleBranding": "Zara Origins collar label",
+    "styleClassifications": [
+      "Classic",
+      "Smart"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Office",
+      "Weekend"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "Grey",
+      "Black",
+      "Tan",
+      "Light Blue"
+    ],
+    "stylingDescription": "Wear this white stripe shirt with navy or grey chinos and loafers.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.88,
+    "reviewReasons": [
+      "Black and white stripes are similar in width, so the ground color is a close call."
+    ]
+  },
+  {
+    "filename": "0DCCC526-68D8-45D9-B893-87FA6B494DBD_1_201_a.jpeg",
+    "name": "Light Blue Shirt",
+    "brand": "H&M",
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": "M",
+    "fit": "Slim Fit",
+    "primaryColor": "Light Blue",
+    "secondaryColors": [],
+    "colorFamily": "Blue",
+    "colorHex": "#B7D0E6",
+    "pattern": "Solid",
+    "texture": "Smooth",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Point",
+    "neckline": "Point collar",
+    "silhouette": "Slim",
+    "visibleBranding": "H&M collar label",
+    "styleClassifications": [
+      "Classic",
+      "Tailored"
+    ],
+    "formality": "Business Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Office",
+      "Everyday",
+      "Dinner"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "Grey",
+      "Charcoal",
+      "White",
+      "Tan"
+    ],
+    "stylingDescription": "Wear this light blue shirt tucked into navy chinos or grey trousers for work.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.94,
+    "reviewReasons": []
+  },
+  {
+    "filename": "0F79305F-1AA3-4871-A067-20CC60C85826_1_201_a.jpeg",
+    "name": "Olive Quarter-Zip Sweater",
+    "brand": "Zara",
+    "category": "Tops",
+    "subcategory": "Sweater",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Olive",
+    "secondaryColors": [],
+    "colorFamily": "Green",
+    "colorHex": "#4A501C",
+    "pattern": "Solid",
+    "texture": "Ribbed knit",
+    "material": "Rib knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": "Mock neck",
+    "neckline": "Quarter zip",
+    "silhouette": "Regular",
+    "visibleBranding": "Zara inner label",
+    "styleClassifications": [
+      "Classic",
+      "Smart"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "warmth": "Warm",
+    "layeringRole": "Mid layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Office",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Cream",
+      "Navy",
+      "Brown",
+      "White",
+      "Tan"
+    ],
+    "stylingDescription": "Layer this olive quarter-zip over a tee and with chinos or dark jeans.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole",
+      "material"
+    ],
+    "analysisConfidence": 0.9,
+    "reviewReasons": []
+  },
+  {
+    "filename": "0FCDA89E-1698-49C1-A12C-668CB816E159_1_201_a.jpeg",
+    "name": "Black Knit Polo",
+    "brand": null,
+    "category": "Tops",
+    "subcategory": "Polo",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Black",
+    "secondaryColors": [],
+    "colorFamily": "Black",
+    "colorHex": "#1A1A1A",
+    "pattern": "Solid",
+    "texture": "Fine knit",
+    "material": "Knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": "Polo",
+    "neckline": "Polo",
+    "silhouette": "Relaxed",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Minimal",
+      "Smart"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Dinner",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Grey",
+      "White",
+      "Navy",
+      "Tan",
+      "Olive"
+    ],
+    "stylingDescription": "Wear this black knit polo on its own with jeans or chinos, or under a jacket.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole",
+      "material"
+    ],
+    "analysisConfidence": 0.84,
+    "reviewReasons": [
+      "The neck label is washed out, and the black could read as charcoal in this light."
+    ]
+  },
+  {
+    "filename": "1411ED3F-F31A-45B0-A455-F3E1562DD25B_1_201_a.jpeg",
+    "name": "Charcoal Trousers",
+    "brand": null,
+    "category": "Bottoms",
+    "subcategory": "Trousers",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Charcoal",
+    "secondaryColors": [],
+    "colorFamily": "Grey",
+    "colorHex": "#5E6166",
+    "pattern": "Textured",
+    "texture": "Woven",
+    "material": null,
+    "sleeveLength": null,
+    "collarType": null,
+    "neckline": null,
+    "silhouette": "Straight",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Tailored",
+      "Classic"
+    ],
+    "formality": "Business Casual",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Bottom",
+    "occasions": [
+      "Office",
+      "Dinner",
+      "Everyday"
+    ],
+    "compatibleColors": [
+      "White",
+      "Light Blue",
+      "Navy",
+      "Burgundy",
+      "Cream"
+    ],
+    "stylingDescription": "Pair these pleated charcoal trousers with a tucked shirt or fine sweater for the office.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.84,
+    "reviewReasons": [
+      "The inner waist label shows only a partial number, so size was left blank."
+    ]
+  },
+  {
+    "filename": "14A47038-BB11-4E3E-A13A-3A3F1FF53351_1_201_a.jpeg",
+    "name": "Olive Long-Sleeve T-Shirt",
+    "brand": "J.Crew",
+    "category": "Tops",
+    "subcategory": "T-Shirt",
+    "size": "Large",
+    "fit": null,
+    "primaryColor": "Olive",
+    "secondaryColors": [],
+    "colorFamily": "Green",
+    "colorHex": "#6A6844",
+    "pattern": "Solid",
+    "texture": "Jersey",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Regular",
+    "visibleBranding": "J.Crew neck label",
+    "styleClassifications": [
+      "Minimal",
+      "Relaxed"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "Cream",
+      "Brown",
+      "White",
+      "Tan"
+    ],
+    "stylingDescription": "Wear this olive tee on its own or under an overshirt with jeans or chinos.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.93,
+    "reviewReasons": []
+  },
+  {
+    "filename": "19088984-8734-46B2-B09E-044D4EC70123_1_201_a.jpeg",
+    "name": "Light Blue Polo",
+    "brand": "Polo Ralph Lauren",
+    "category": "Tops",
+    "subcategory": "Polo",
+    "size": "M",
+    "fit": "Classic Fit",
+    "primaryColor": "Light Blue",
+    "secondaryColors": [
+      "Grey"
+    ],
+    "colorFamily": "Blue",
+    "colorHex": "#A3B8CC",
+    "pattern": "Heathered",
+    "texture": "Pique",
+    "material": null,
+    "sleeveLength": "Short sleeve",
+    "collarType": "Polo",
+    "neckline": "Polo",
+    "silhouette": "Regular",
+    "visibleBranding": "Polo player on the chest and Polo Ralph Lauren collar label",
+    "styleClassifications": [
+      "Preppy",
+      "Classic"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Office"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "White",
+      "Beige",
+      "Grey",
+      "Tan"
+    ],
+    "stylingDescription": "Wear this light blue polo with chinos or jeans for weekends and casual offices.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.92,
+    "reviewReasons": []
+  },
+  {
+    "filename": "1AB2C1E0-FB98-4D69-8261-7925BA363CFF_1_201_a.jpeg",
+    "name": "Blue Stripe Shirt",
+    "brand": "Coliseum",
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Blue",
+    "secondaryColors": [
+      "White",
+      "Tan"
+    ],
+    "colorFamily": "Blue",
+    "colorHex": "#3E5C78",
+    "pattern": "Stripe",
+    "texture": "Woven",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Point",
+    "neckline": "Point collar",
+    "silhouette": "Relaxed",
+    "visibleBranding": "Coliseum collar label",
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Weekend",
+      "Everyday",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "White",
+      "Navy",
+      "Tan",
+      "Grey",
+      "Olive"
+    ],
+    "stylingDescription": "Wear this blue stripe shirt with chinos or jeans, sleeves rolled, on the weekend.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.88,
+    "reviewReasons": [
+      "The lighter stripes look tan as well as white, and no size is visible.",
+      "Confirm the collar label spelling."
+    ]
+  },
+  {
+    "filename": "1BDD5D03-B167-46FA-87CB-74F0E3E8A01E_1_201_a.jpeg",
+    "name": "Beige Plaid Shirt",
+    "brand": "Tommy Hilfiger",
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": "XL",
+    "fit": "Slim Fit",
+    "primaryColor": "Beige",
+    "secondaryColors": [
+      "Navy",
+      "Red",
+      "White"
+    ],
+    "colorFamily": "Beige",
+    "colorHex": "#D9CBB5",
+    "pattern": "Plaid",
+    "texture": "Woven",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Button-down",
+    "neckline": "Button-down collar",
+    "silhouette": "Slim",
+    "visibleBranding": "Tommy Hilfiger collar label and chest flag",
+    "styleClassifications": [
+      "Preppy",
+      "Classic"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Weekend",
+      "Everyday",
+      "Office"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "White",
+      "Brown",
+      "Olive",
+      "Grey"
+    ],
+    "stylingDescription": "Wear this beige plaid shirt tucked into chinos or untucked with jeans.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.91,
+    "reviewReasons": []
+  },
+  {
+    "filename": "1CEF0B68-7B14-400A-9620-C523D7F5E19D_1_201_a.jpeg",
+    "name": "Navy Chinos",
+    "brand": "Tommy Hilfiger",
+    "category": "Bottoms",
+    "subcategory": "Chinos",
+    "size": null,
+    "fit": "Custom Fit",
+    "primaryColor": "Navy",
+    "secondaryColors": [],
+    "colorFamily": "Navy",
+    "colorHex": "#2A3A52",
+    "pattern": "Solid",
+    "texture": "Twill",
+    "material": null,
+    "sleeveLength": null,
+    "collarType": null,
+    "neckline": null,
+    "silhouette": "Straight",
+    "visibleBranding": "Tommy Hilfiger waistband label",
+    "styleClassifications": [
+      "Classic",
+      "Smart"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Bottom",
+    "occasions": [
+      "Everyday",
+      "Office",
+      "Weekend",
+      "Dinner"
+    ],
+    "compatibleColors": [
+      "White",
+      "Light Blue",
+      "Grey",
+      "Cream",
+      "Olive"
+    ],
+    "stylingDescription": "Wear these navy chinos with a polo or button-down and loafers.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.83,
+    "reviewReasons": [
+      "The waistband size tag is not legible, and the navy reads close to charcoal under this light."
+    ]
+  },
+  {
+    "filename": "216DEE08-785D-4CF6-9890-9C75067434F5_1_201_a.jpeg",
+    "name": "Blue Jeans",
+    "brand": "H&M",
+    "category": "Bottoms",
+    "subcategory": "Jeans",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Blue",
+    "secondaryColors": [],
+    "colorFamily": "Blue",
+    "colorHex": "#6E8EB0",
+    "pattern": "Solid",
+    "texture": "Denim",
+    "material": "Denim",
+    "sleeveLength": null,
+    "collarType": null,
+    "neckline": null,
+    "silhouette": "Straight",
+    "visibleBranding": "H&M waistband label",
+    "styleClassifications": [
+      "Classic",
+      "Relaxed"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Bottom",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "White",
+      "Navy",
+      "Grey",
+      "Black",
+      "Olive"
+    ],
+    "stylingDescription": "Wear these jeans with a tee, polo, or button-down for everyday outfits.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole",
+      "material"
+    ],
+    "analysisConfidence": 0.9,
+    "reviewReasons": [
+      "The waistband size print is too small to read."
+    ]
+  },
+  {
+    "filename": "2D171C7A-433B-4480-BE83-C871B9AB0F4F_1_201_a.jpeg",
+    "name": "Grey V-Neck Sweater",
+    "brand": "Old Navy",
+    "category": "Tops",
+    "subcategory": "Sweater",
+    "size": "L",
+    "fit": null,
+    "primaryColor": "Heather Grey",
+    "secondaryColors": [
+      "Black",
+      "Charcoal"
+    ],
+    "colorFamily": "Grey",
+    "colorHex": "#C8C6C0",
+    "pattern": "Textured",
+    "texture": "Boucle",
+    "material": "Knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "V-neck",
+    "silhouette": "Relaxed",
+    "visibleBranding": "Old Navy neck label",
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Warm",
+    "layeringRole": "Mid layer",
+    "occasions": [
+      "Weekend",
+      "Everyday",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Black",
+      "Navy",
+      "White",
+      "Burgundy",
+      "Olive"
+    ],
+    "stylingDescription": "Wear this grey v-neck over a collared shirt or tee with dark jeans or chinos.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole",
+      "material"
+    ],
+    "analysisConfidence": 0.9,
+    "reviewReasons": [
+      "Stripes are limited to the neck, cuffs, and hem; the body is a fuzzy heather."
+    ]
+  },
+  {
+    "filename": "2E9AC04F-6493-45EB-B09B-3F2B730ECAF6_1_201_a.jpeg",
+    "name": "Green Polo",
+    "brand": "Tommy Hilfiger",
+    "category": "Tops",
+    "subcategory": "Polo",
+    "size": null,
+    "fit": "Classic Fit",
+    "primaryColor": "Green",
+    "secondaryColors": [],
+    "colorFamily": "Green",
+    "colorHex": "#1B3A2C",
+    "pattern": "Solid",
+    "texture": "Pique",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Polo",
+    "neckline": "Polo",
+    "silhouette": "Regular",
+    "visibleBranding": "Tommy Hilfiger flag on the chest and collar label",
+    "styleClassifications": [
+      "Preppy",
+      "Classic"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Office"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "Tan",
+      "Grey",
+      "White",
+      "Cream"
+    ],
+    "stylingDescription": "Wear this green long-sleeve polo with khaki, grey, or navy chinos.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.9,
+    "reviewReasons": []
+  },
+  {
+    "filename": "2F6812FF-0EBE-403A-9603-3DF2D394D77B_1_201_a.jpeg",
+    "name": "Olive Crewneck Sweater",
+    "brand": "J.Crew",
+    "category": "Tops",
+    "subcategory": "Sweater",
+    "size": "L",
+    "fit": null,
+    "primaryColor": "Olive",
+    "secondaryColors": [],
+    "colorFamily": "Green",
+    "colorHex": "#5C5A34",
+    "pattern": "Solid",
+    "texture": "Fine knit",
+    "material": "Knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Regular",
+    "visibleBranding": "J.Crew neck label",
+    "styleClassifications": [
+      "Minimal",
+      "Classic"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Mid layer",
+    "occasions": [
+      "Everyday",
+      "Office",
+      "Weekend",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Cream",
+      "Navy",
+      "Brown",
+      "White",
+      "Tan"
+    ],
+    "stylingDescription": "Layer this olive crewneck over a tee or collared shirt when you want light warmth.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole",
+      "material"
+    ],
+    "analysisConfidence": 0.9,
+    "reviewReasons": []
+  },
+  {
+    "filename": "31274404-BD37-4862-B2F4-BE534C69D5F3_1_201_a.jpeg",
+    "name": "Green Stripe Shirt",
+    "brand": "H&M",
+    "category": "Tops",
+    "subcategory": "Button-Down",
+    "size": "M",
+    "fit": "Regular",
+    "primaryColor": "Green",
+    "secondaryColors": [
+      "White"
+    ],
+    "colorFamily": "Green",
+    "colorHex": "#C3D4C4",
+    "pattern": "Stripe",
+    "texture": "Woven",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Point",
+    "neckline": "Point collar",
+    "silhouette": "Regular",
+    "visibleBranding": "H&M collar label",
+    "styleClassifications": [
+      "Relaxed",
+      "Classic"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Weekend",
+      "Everyday",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "White",
+      "Navy",
+      "Tan",
+      "Grey",
+      "Cream"
+    ],
+    "stylingDescription": "Wear this green stripe shirt untucked with chinos or jeans in warm weather.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.88,
+    "reviewReasons": [
+      "The green stripes are a pale mint, mapped to Green."
+    ]
+  },
+  {
+    "filename": "365AF1E0-913E-4382-99F8-1D11DF592341_1_201_a.jpeg",
+    "name": "Burgundy Sweater",
+    "brand": "J.Crew",
+    "category": "Tops",
+    "subcategory": "Sweater",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Burgundy",
+    "secondaryColors": [],
+    "colorFamily": "Red",
+    "colorHex": "#6E2A40",
+    "pattern": "Solid",
+    "texture": "Fine knit",
+    "material": "Knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Regular",
+    "visibleBranding": "J.Crew neck label",
+    "styleClassifications": [
+      "Classic",
+      "Smart"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Warm",
+    "layeringRole": "Mid layer",
+    "occasions": [
+      "Everyday",
+      "Office",
+      "Dinner",
+      "Weekend"
+    ],
+    "compatibleColors": [
+      "Grey",
+      "Navy",
+      "Cream",
+      "White",
+      "Charcoal"
+    ],
+    "stylingDescription": "Wear this burgundy sweater over a collared shirt or tee with grey trousers or dark jeans.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole",
+      "material"
+    ],
+    "analysisConfidence": 0.9,
+    "reviewReasons": []
+  },
+  {
+    "filename": "39BF02D4-7228-403D-8DB2-3313F8446DA2_1_201_a.jpeg",
+    "name": "Navy Stripe Sweater",
+    "brand": "Uniqlo",
+    "category": "Tops",
+    "subcategory": "Sweater",
+    "size": "L",
+    "fit": null,
+    "primaryColor": "Navy",
+    "secondaryColors": [
+      "White"
+    ],
+    "colorFamily": "Navy",
+    "colorHex": "#161A24",
+    "pattern": "Stripe",
+    "texture": "Knit",
+    "material": "Knit",
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Regular",
+    "visibleBranding": "Uniqlo neck label",
+    "styleClassifications": [
+      "Classic",
+      "Minimal"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Mid layer",
+    "occasions": [
+      "Weekend",
+      "Everyday",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "White",
+      "Grey",
+      "Light Blue",
+      "Tan",
+      "Cream"
+    ],
+    "stylingDescription": "Wear this navy stripe sweater with jeans or chinos for weekends and travel.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole",
+      "material"
+    ],
+    "analysisConfidence": 0.92,
+    "reviewReasons": []
+  },
+  {
+    "filename": "3A951C4C-507C-4E86-939A-E9060A04A8A3_1_201_a.jpeg",
+    "name": "Black Ringer T-Shirt",
+    "brand": null,
+    "category": "Tops",
+    "subcategory": "T-Shirt",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Black",
+    "secondaryColors": [
+      "White"
+    ],
+    "colorFamily": "Black",
+    "colorHex": "#121214",
+    "pattern": "Solid",
+    "texture": "Jersey",
+    "material": null,
+    "sleeveLength": "Short sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Relaxed",
+    "visibleBranding": null,
+    "styleClassifications": [
+      "Classic",
+      "Minimal"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "warmth": "Lightweight",
+    "layeringRole": "Base layer",
+    "occasions": [
+      "Everyday",
+      "Weekend",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "White",
+      "Grey",
+      "Navy",
+      "Olive",
+      "Blue"
+    ],
+    "stylingDescription": "Wear this black ringer tee with jeans or chinos for an easy everyday outfit.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.86,
+    "reviewReasons": [
+      "The neck tag is not readable."
+    ]
+  },
+  {
+    "filename": "3FDDB066-2783-48EB-A8EC-2A669AA7BFD9_1_201_a.jpeg",
+    "name": "Grey Sweatshirt",
+    "brand": "Polo Ralph Lauren",
+    "category": "Tops",
+    "subcategory": "Sweatshirt",
+    "size": "L",
+    "fit": null,
+    "primaryColor": "Heather Grey",
+    "secondaryColors": [],
+    "colorFamily": "Grey",
+    "colorHex": "#C5C3BE",
+    "pattern": "Heathered",
+    "texture": "Fleece",
+    "material": "Fleece",
+    "sleeveLength": "Long sleeve",
+    "collarType": null,
+    "neckline": "Crew",
+    "silhouette": "Regular",
+    "visibleBranding": "Polo player on the chest and Polo Ralph Lauren neck label",
+    "styleClassifications": [
+      "Preppy",
+      "Sporty"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Mid layer",
+    "occasions": [
+      "Weekend",
+      "Everyday",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "Navy",
+      "White",
+      "Black",
+      "Blue",
+      "Olive"
+    ],
+    "stylingDescription": "Wear this grey sweatshirt with jeans or chinos on weekends and for travel.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole",
+      "material"
+    ],
+    "analysisConfidence": 0.92,
+    "reviewReasons": []
+  },
+  {
+    "filename": "481DA4EC-A91F-43A5-9AC4-02A37C2A0D84_1_201_a.jpeg",
+    "name": "Black Chinos",
+    "brand": "Tommy Hilfiger",
+    "category": "Bottoms",
+    "subcategory": "Chinos",
+    "size": null,
+    "fit": null,
+    "primaryColor": "Black",
+    "secondaryColors": [],
+    "colorFamily": "Black",
+    "colorHex": "#1C1C1C",
+    "pattern": "Solid",
+    "texture": "Twill",
+    "material": null,
+    "sleeveLength": null,
+    "collarType": null,
+    "neckline": null,
+    "silhouette": "Straight",
+    "visibleBranding": "Tommy Hilfiger waistband label",
+    "styleClassifications": [
+      "Classic",
+      "Smart"
+    ],
+    "formality": "Smart Casual",
+    "seasons": [
+      "Spring",
+      "Fall",
+      "Winter"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Bottom",
+    "occasions": [
+      "Office",
+      "Everyday",
+      "Dinner",
+      "Weekend"
+    ],
+    "compatibleColors": [
+      "White",
+      "Light Blue",
+      "Grey",
+      "Navy",
+      "Burgundy"
+    ],
+    "stylingDescription": "Wear these black chinos with a polo or button-down for work or dinner.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.86,
+    "reviewReasons": [
+      "A small size tag beside the brand label is not readable."
+    ]
+  },
+  {
+    "filename": "4CA17625-F307-441D-AA9F-C12BAFB21583_1_201_a.jpeg",
+    "name": "Black Shirt Jacket",
+    "brand": "Madewell",
+    "category": "Outerwear",
+    "subcategory": "Jacket",
+    "size": "M",
+    "fit": null,
+    "primaryColor": "Black",
+    "secondaryColors": [],
+    "colorFamily": "Black",
+    "colorHex": "#1A1816",
+    "pattern": "Solid",
+    "texture": "Woven",
+    "material": null,
+    "sleeveLength": "Long sleeve",
+    "collarType": "Point",
+    "neckline": "Point collar",
+    "silhouette": "Relaxed",
+    "visibleBranding": "Madewell collar label",
+    "styleClassifications": [
+      "Rugged",
+      "Relaxed"
+    ],
+    "formality": "Casual",
+    "seasons": [
+      "Spring",
+      "Fall"
+    ],
+    "warmth": "Mild",
+    "layeringRole": "Outer layer",
+    "occasions": [
+      "Weekend",
+      "Everyday",
+      "Travel"
+    ],
+    "compatibleColors": [
+      "White",
+      "Grey",
+      "Olive",
+      "Blue",
+      "Cream"
+    ],
+    "stylingDescription": "Wear this black shirt jacket open over a tee or polo with jeans or chinos.",
+    "inferredFields": [
+      "styleClassifications",
+      "formality",
+      "seasons",
+      "warmth",
+      "occasions",
+      "compatibleColors",
+      "stylingDescription",
+      "layeringRole"
+    ],
+    "analysisConfidence": 0.84,
+    "reviewReasons": [
+      "It is a shirt jacket and could also be worn as a button-down overshirt."
+    ]
+  }
+]

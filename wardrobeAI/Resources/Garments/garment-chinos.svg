@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="vertical" data-stripe-width="0.9" data-stripe-gap="9">
+  <style>
+    .body,.trim{fill:#d3c9b8;stroke:#4d463a;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#8f8676;stroke:#4d463a;stroke-width:1.1}
+    .shade{fill:#000;opacity:.08}
+    .seam{fill:none;stroke:#4d463a;stroke-width:.8;opacity:.55}
+    .crease{fill:none;stroke:#4d463a;stroke-width:.7;opacity:.25}
+    .stitch{fill:none;stroke:#4d463a;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.5}
+    .button{fill:#5b5346;stroke:#4d463a;stroke-width:.6}
+  </style>
+
+  <!-- Legs -->
+  <path class="body" d="M68,40 L172,40 C174,70 175,100 174,130 L166,290 L127,290 L121,122 C120.8,119.4 120.4,118 120,118 C119.6,118 119.2,119.4 119,122 L113,290 L74,290 L66,130 C65,100 66,70 68,40 Z"/>
+  <path id="outer-shade" class="shade" d="M68,41 C66,70 65,100 66,130 L74,290 L80,290 L72.5,130 C72,100 72.5,70 74.6,41 Z"/>
+  <use href="#outer-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="inner-shade" class="shade" d="M119,124 L113,290 L118,290 L121,140 Z"/>
+  <use href="#inner-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="knee" class="crease" d="M77,196 C86,193.4 97,194.2 108,198 M78,212 C85,210.4 93,211 100,213"/>
+  <use href="#knee" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="hip" class="crease" d="M98,92 C103,104 106,112 110,120"/>
+  <use href="#hip" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="hem-break" class="crease" d="M75,274 C86,271 100,271 111.6,274"/>
+  <use href="#hem-break" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="hem" class="stitch" d="M74.4,285.6 L113.2,285.6"/>
+  <use href="#hem" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Fly -->
+  <path class="seam" d="M120,41 L120,118"/>
+  <path class="stitch" d="M127,41.5 L127,103 C127,110 124.4,114.6 120.6,116.6"/>
+
+  <!-- Slant pockets -->
+  <path id="pocket" class="seam" d="M89,41 L66.4,94"/>
+  <use href="#pocket" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="pocket-stitch" class="stitch" d="M92.4,41.5 L70,95.6"/>
+  <use href="#pocket-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="pocket-tack" class="seam" d="M66.4,90 L69.8,91.4"/>
+  <use href="#pocket-tack" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Waistband and belt loops -->
+  <path class="trim" d="M67,22 L173,22 L173,41 L67,41 Z"/>
+  <path class="stitch" d="M68,24.4 L172,24.4 M68,38.6 L172,38.6"/>
+  <circle class="button" cx="120" cy="31.5" r="3"/>
+  <path id="loop-outer" class="trim" d="M78,19.5 L84,19.5 L84,45 L78,45 Z"/>
+  <use href="#loop-outer" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="loop-inner" class="trim" d="M102,19.5 L108,19.5 L108,45 L102,45 Z"/>
+  <use href="#loop-inner" transform="matrix(-1 0 0 1 240 0)"/>
+</svg>

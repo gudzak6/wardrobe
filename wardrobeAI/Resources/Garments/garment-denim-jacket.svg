@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="vertical" data-stripe-width="0.9" data-stripe-gap="9" data-texture="twill">
+  <style>
+    .body,.trim{fill:#5a7a9c;stroke:#1f2b38;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#34485e;stroke:#1f2b38;stroke-width:1.1}
+    .shade{fill:#000;opacity:.1}
+    .seam{fill:none;stroke:#1f2b38;stroke-width:.8;opacity:.55}
+    .crease{fill:none;stroke:#1f2b38;stroke-width:.7;opacity:.25}
+    .topstitch{fill:none;stroke:#c9a063;stroke-width:.75;stroke-dasharray:2.2 1.4;opacity:.9}
+    .hardware{fill:#a59a88;stroke:#1f2b38;stroke-width:.6}
+  </style>
+
+  <!-- Sleeves with buttoned cuffs -->
+  <path id="sleeve" class="body" d="M60,60 C48,64 41,76 38,94 L26,214 L54,218 L64,140 C66,132 66,126 66,120 C66,102 65,82 60,60 Z"/>
+  <use href="#sleeve" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff" class="trim" d="M26,214 L54,218 L52,238 L24,234 Z"/>
+  <use href="#cuff" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff-stitch" class="topstitch" d="M26,217.6 L53.6,221.6 M24.6,231 L52.4,235"/>
+  <use href="#cuff-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="cuff-button" class="hardware" cx="45" cy="227" r="2.2"/>
+  <use href="#cuff-button" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-shade" class="shade" d="M38,98 C43,120 45,150 43,184 L48.5,186 C51,150 48,120 43,100 Z"/>
+  <use href="#sleeve-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="elbow" class="crease" d="M33,150 C40,147 49,149 57,154"/>
+  <use href="#elbow" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Boxy cropped body -->
+  <path class="inner" d="M100,46 C108,40 132,40 140,46 C132,55 108,55 100,46 Z"/>
+  <path class="body" d="M100,46 C108,55 132,55 140,46 L180,60 C175,82 174,102 174,120 L174,232 L66,232 L66,120 C66,102 65,82 60,60 Z"/>
+  <path id="side-shade" class="shade" d="M66,122 C73,142 76,170 75,210 L70,214 C71,182 69,148 66,122 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="shoulder" class="seam" d="M100,46 L60,60"/>
+  <use href="#shoulder" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Pointed yoke and front panel seams -->
+  <path id="yoke" class="seam" d="M62,84 L92,84 L100,94 L116,92"/>
+  <use href="#yoke" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="yoke-stitch" class="topstitch" d="M62.6,87.4 L90.6,87.4 L98.6,97.4 L116,95.4"/>
+  <use href="#yoke-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="panel" class="seam" d="M90,132 L90,232"/>
+  <use href="#panel" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="panel-stitch" class="topstitch" d="M93,132 L93,218 M96,132 L96,218"/>
+  <use href="#panel-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Flap chest pockets -->
+  <path id="pocket" class="seam" d="M78,104 L104,104 L104,132 L91,138 L78,132 Z"/>
+  <use href="#pocket" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="flap" class="trim" d="M76,100 L106,100 L106,114 L91,121 L76,114 Z"/>
+  <use href="#flap" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="flap-stitch" class="topstitch" d="M78.4,102.4 L103.6,102.4 L103.6,112.4 L91,118.2 L78.4,112.4 Z"/>
+  <use href="#flap-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="flap-button" class="hardware" cx="91" cy="113" r="2.4"/>
+  <use href="#flap-button" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Button placket and waistband -->
+  <path class="seam" d="M120,52 L120,248"/>
+  <path class="topstitch" d="M124.6,54 L124.6,232"/>
+  <path class="trim" d="M66,232 L174,232 L174,250 L66,250 Z"/>
+  <path class="topstitch" d="M67,235.2 L173,235.2 M67,246.8 L173,246.8"/>
+  <path class="seam" d="M120,232 L120,250"/>
+  <circle class="hardware" cx="120" cy="72" r="2.8"/>
+  <circle class="hardware" cx="120" cy="114" r="2.8"/>
+  <circle class="hardware" cx="120" cy="156" r="2.8"/>
+  <circle class="hardware" cx="120" cy="198" r="2.8"/>
+  <circle class="hardware" cx="120" cy="241" r="2.8"/>
+  <circle id="tab-button" class="hardware" cx="80" cy="241" r="2.4"/>
+  <use href="#tab-button" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Point collar -->
+  <path class="trim" d="M100,46 C108,55 132,55 140,46 L142,36 C133,31 107,31 98,36 Z"/>
+  <path id="leaf" class="trim" d="M120,58 L99,40 C92,42 86,48 82,56 L94,86 C105,80 114,70 120,58 Z"/>
+  <use href="#leaf" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="leaf-stitch" class="topstitch" d="M84.8,58 L95.6,82.4 C104.6,77 111.8,69.6 117,59.4"/>
+  <use href="#leaf-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+</svg>

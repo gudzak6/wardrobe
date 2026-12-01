@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="vertical" data-stripe-width="2" data-stripe-gap="8">
+  <style>
+    .body,.trim,.rib{fill:#3e4a3a;stroke:#171c15;stroke-width:1.1;stroke-linejoin:round}
+    .inner{fill:#262e24;stroke:#171c15;stroke-width:1.1}
+    .shade{fill:#000;opacity:.12}
+    .seam{fill:none;stroke:#fff;stroke-width:.8;opacity:.25}
+    .crease{fill:none;stroke:#fff;stroke-width:.7;opacity:.12}
+    .stitch{fill:none;stroke:#fff;stroke-width:.6;stroke-dasharray:2 1.6;opacity:.3}
+    .hardware{fill:#b9b4aa;stroke:#171c15;stroke-width:.6}
+  </style>
+
+  <!-- Full sleeves gathered into rib cuffs -->
+  <path id="sleeve" class="body" d="M60,62 C46,66 38,80 34,100 L22,218 L56,222 L66,144 C68,134 68,126 68,120 C68,102 66,84 60,62 Z"/>
+  <use href="#sleeve" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="cuff" class="rib" d="M25,218 L53,222 L51,246 L23,242 Z"/>
+  <use href="#cuff" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="sleeve-shade" class="shade" d="M35,104 C41,128 43,160 41,196 L47,198 C50,160 46,128 40,106 Z"/>
+  <use href="#sleeve-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="puff" class="crease" d="M28,206 C35,203 45,205 55,210 M30,186 C38,183 48,185 58,190 M33,150 C40,147 50,149 60,154"/>
+  <use href="#puff" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Blousoned body -->
+  <path class="inner" d="M100,42 C108,36 132,36 140,42 C132,52 108,52 100,42 Z"/>
+  <path class="body" d="M100,42 C108,52 132,52 140,42 L180,62 C176,84 174,104 174,122 L176,232 C176,240 172,244 166,246 L74,246 C68,244 64,240 64,232 L66,122 C66,104 64,84 60,62 Z"/>
+  <path id="side-shade" class="shade" d="M66,124 C73,144 76,176 75,220 L70,224 C71,188 69,150 66,124 Z"/>
+  <use href="#side-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="shoulder" class="seam" d="M100,42 L60,62"/>
+  <use href="#shoulder" transform="matrix(-1 0 0 1 240 0)"/>
+  <path class="crease" d="M90,206 C98,214 104,228 106,244 M150,206 C142,214 136,228 134,244 M96,150 C98,176 97,198 94,214 M144,150 C142,176 143,198 146,214"/>
+  <path class="rib" d="M70,244 L170,244 L168,270 L72,270 Z"/>
+
+  <!-- Slanted welt pockets -->
+  <path id="welt" class="trim" d="M80,168 L86,166 L96,210 L90,212 Z"/>
+  <use href="#welt" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Zip front -->
+  <path class="inner" d="M118.2,48 L121.8,48 L121.8,270 L118.2,270 Z"/>
+  <path class="hardware" d="M119.3,50 L120.7,50 L120.7,268 L119.3,268 Z"/>
+  <path class="hardware" d="M118,52 L122,52 L123,58 L121.4,68 L118.6,68 L117,58 Z"/>
+  <path class="stitch" d="M115.6,50 L115.6,244 M124.4,50 L124.4,244"/>
+
+  <!-- Rib collar -->
+  <path class="rib" d="M100,42 C108,52 132,52 140,42 L144,28 C134,22 106,22 96,28 Z"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 300" data-stripe="vertical" data-stripe-width="0.9" data-stripe-gap="9" data-texture="twill">
+  <style>
+    .body,.trim{fill:#5a7a9c;stroke:#1f2b38;stroke-width:1.1;stroke-linejoin:round}
+    .shade{fill:#000;opacity:.1}
+    .highlight{fill:#fff;opacity:.08}
+    .seam{fill:none;stroke:#1f2b38;stroke-width:.8;opacity:.55}
+    .crease{fill:none;stroke:#1f2b38;stroke-width:.7;opacity:.25}
+    .topstitch{fill:none;stroke:#c9a063;stroke-width:.75;stroke-dasharray:2.2 1.4;opacity:.9}
+    .hardware{fill:#a59a88;stroke:#1f2b38;stroke-width:.6}
+  </style>
+
+  <!-- Legs -->
+  <path class="body" d="M67,40 L173,40 C175,70 176,100 175,132 L167,290 L127,290 L121,124 C120.8,120.4 120.4,119 120,119 C119.6,119 119.2,120.4 119,124 L113,290 L73,290 L65,132 C64,100 65,70 67,40 Z"/>
+  <path id="outer-shade" class="shade" d="M67,41 C65,70 64,100 65,132 L73,290 L79,290 L71.5,132 C71,100 71.5,70 73.6,41 Z"/>
+  <use href="#outer-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="inner-shade" class="shade" d="M119,126 L113,290 L118,290 L121,142 Z"/>
+  <use href="#inner-shade" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="knee" class="crease" d="M77,198 C86,195.6 97,196.2 108,200"/>
+  <use href="#knee" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="hem-break" class="crease" d="M75,272 C86,269 100,269 111.6,272"/>
+  <use href="#hem-break" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="hem" class="topstitch" d="M73.4,284 L112.6,284 M73.6,286.8 L112.4,286.8"/>
+  <use href="#hem" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Fly with double J stitch -->
+  <path class="seam" d="M120,41 L120,119"/>
+  <path class="topstitch" d="M127.4,41.5 L127.4,101 C127.4,110 124.6,115 120.8,117.4 M130.4,41.5 L130.4,101 C130.4,112 126,118.6 121,121"/>
+
+  <!-- Scoop pockets with rivets -->
+  <path id="scoop" class="seam" d="M85,41 C87,60 79,74 65.4,80"/>
+  <use href="#scoop" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="scoop-stitch" class="topstitch" d="M88.2,41.5 C90.4,62.4 81.6,77.4 65.8,83.6"/>
+  <use href="#scoop-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="rivet-top" class="hardware" cx="86.6" cy="43.6" r="1.5"/>
+  <use href="#rivet-top" transform="matrix(-1 0 0 1 240 0)"/>
+  <circle id="rivet-side" class="hardware" cx="67.4" cy="80.6" r="1.5"/>
+  <use href="#rivet-side" transform="matrix(-1 0 0 1 240 0)"/>
+
+  <!-- Coin pocket -->
+  <path class="seam" d="M145,41 L145,61 L161,61 L161,41"/>
+  <path class="topstitch" d="M145.6,44.6 L160.4,44.6 M146.8,41.5 L146.8,59.6 L159.2,59.6 L159.2,41.5"/>
+
+  <!-- Waistband and loops -->
+  <path class="trim" d="M66,22 L174,22 L174,41 L66,41 Z"/>
+  <path class="topstitch" d="M67,24.6 L173,24.6 M67,38.4 L173,38.4"/>
+  <circle class="hardware" cx="120" cy="31.5" r="4.2"/>
+  <circle class="seam" cx="120" cy="31.5" r="2.4"/>
+  <path id="loop-outer" class="trim" d="M76,19.5 L82,19.5 L82,46 L76,46 Z"/>
+  <use href="#loop-outer" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="loop-inner" class="trim" d="M102,19.5 L108,19.5 L108,46 L102,46 Z"/>
+  <use href="#loop-inner" transform="matrix(-1 0 0 1 240 0)"/>
+  <path id="loop-stitch" class="topstitch" d="M77.2,21.4 L80.8,21.4 M77.2,44 L80.8,44 M103.2,21.4 L106.8,21.4 M103.2,44 L106.8,44"/>
+  <use href="#loop-stitch" transform="matrix(-1 0 0 1 240 0)"/>
+</svg>
