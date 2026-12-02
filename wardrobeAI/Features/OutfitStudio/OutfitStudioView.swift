@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// The manual outfit builder: Dress me, Style this, Complete, and Occasion with locks and swaps.
-/// Pushed from the AI Stylist, and opened directly when a look is handed off from Today or Saved outfits.
+/// Pushed from Today and the AI Stylist, and opened directly when a saved outfit is handed off.
 struct OutfitEditorView: View {
     @EnvironmentObject private var environment: AppEnvironment
     @EnvironmentObject private var session: SessionStore

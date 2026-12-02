@@ -14,6 +14,7 @@ final class ClosetViewModel: ObservableObject {
 struct ClosetView: View {
     @EnvironmentObject private var session: SessionStore
     @EnvironmentObject private var closet: ClosetStore
+    @EnvironmentObject private var tabs: TabRouter
     @Environment(\.horizontalSizeClass) private var sizeClass
     @StateObject private var model = ClosetViewModel()
 
@@ -25,8 +26,10 @@ struct ClosetView: View {
                 VStack(alignment: .leading, spacing: RotationSpace.lg) {
                     header(count: items.count)
                     categoryRow
-                    if filtered.isEmpty {
-                        EmptyState(title: emptyTitle, message: emptyMessage(hasItems: !items.isEmpty))
+                    if items.isEmpty {
+                        GettingStartedTasks { tabs.tab = .add }
+                    } else if filtered.isEmpty {
+                        EmptyState(title: emptyTitle, message: emptyMessage(hasItems: true))
                     } else {
                         LazyVGrid(columns: columns, spacing: RotationSpace.lg) {
                             ForEach(filtered) { item in
@@ -45,10 +48,10 @@ struct ClosetView: View {
             .navigationBarTitleDisplayMode(.inline)
             .searchable(text: $model.query.text, prompt: "Search name, brand, or color")
             .toolbar {
-                ToolbarItem(placement: .topBarLeading) {
-                    NavigationLink("Purchases") { PurchasesView() }
-                        .font(.subheadline)
-                }
+                // ToolbarItem(placement: .topBarLeading) {
+                //     NavigationLink("Purchases") { PurchasesView() }
+                //         .font(.subheadline)
+                // }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button(model.query.activeFilterCount > 0 ? "Filter \(model.query.activeFilterCount)" : "Filter") {
                         model.showsFilters = true
@@ -122,7 +125,7 @@ struct ClosetView: View {
             return "Add shoes when you have them. Rotation will not invent a pair to finish an outfit."
         }
         if !hasItems {
-            return "Add a piece you own, or explore the demo wardrobe from the start screen."
+            return "Add a piece you own. Rotation will not invent clothes to fill the closet."
         }
         return "Try a different category, color, or search."
     }

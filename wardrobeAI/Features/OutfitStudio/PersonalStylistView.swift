@@ -8,6 +8,7 @@ struct PersonalStylistView: View {
     @EnvironmentObject private var outfits: OutfitStore
     @EnvironmentObject private var studio: OutfitStudioModel
     @EnvironmentObject private var stylist: PersonalStylistStore
+    @EnvironmentObject private var tabs: TabRouter
     @State private var showsPicker = false
     @State private var refiningLook: AnchorLook?
     @State private var feedback = 0
@@ -19,14 +20,20 @@ struct PersonalStylistView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: RotationSpace.lg) {
                     header
-                    if stylist.readiness.canDress {
+                    if items.isEmpty {
+                        GettingStartedTasks { tabs.tab = .add }
+                    } else if stylist.readiness.canDress {
                         anchorCard
                         preferences
                         noteField
                         styleButton
                         results(items)
                     } else {
-                        EmptyState(title: "Not enough to style yet", message: stylist.readiness.guidance)
+                        VStack(alignment: .leading, spacing: RotationSpace.md) {
+                            EmptyState(title: "Not enough to style yet", message: stylist.readiness.guidance)
+                            Button("Add a piece") { tabs.tab = .add }
+                                .buttonStyle(RotationPrimaryButton())
+                        }
                     }
                     footer
                 }

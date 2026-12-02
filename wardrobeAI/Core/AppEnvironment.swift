@@ -17,6 +17,10 @@ final class SessionStore: ObservableObject {
     @Published var openAddOnLaunch: Bool {
         didSet { defaults.set(openAddOnLaunch, forKey: Keys.openAdd) }
     }
+    /// Set when an account is created. Cleared after the name and first-closet steps.
+    @Published var needsOnboarding: Bool {
+        didSet { defaults.set(needsOnboarding, forKey: Keys.onboarding) }
+    }
 
     private let defaults: UserDefaults
 
@@ -25,10 +29,7 @@ final class SessionStore: ObservableObject {
         mode = SessionMode(rawValue: defaults.string(forKey: Keys.mode) ?? "") ?? .signedOut
         appearance = AppearanceSetting(rawValue: defaults.string(forKey: Keys.appearance) ?? "") ?? .system
         openAddOnLaunch = defaults.bool(forKey: Keys.openAdd)
-    }
-
-    var hasStoredMode: Bool {
-        defaults.object(forKey: Keys.mode) != nil
+        needsOnboarding = defaults.bool(forKey: Keys.onboarding)
     }
 
     var colorScheme: ColorScheme? {
@@ -64,6 +65,7 @@ final class SessionStore: ObservableObject {
         static let mode = "rotation.sessionMode"
         static let appearance = "rotation.appearance"
         static let openAdd = "rotation.openAddOnLaunch"
+        static let onboarding = "rotation.onboarding.pending"
     }
 }
 
@@ -274,30 +276,38 @@ final class AppEnvironment: ObservableObject {
 
     func bootstrap() throws {
         try PersonalWardrobeSeeder(context: context).seedIfNeeded()
-        if !session.hasStoredMode {
-            session.mode = .local
-        }
         if session.mode == .demo {
             try seeder.seedIfNeeded()
         }
         reload()
     }
 
+    /// Opens the wardrobe only when a Supabase session exists. A missing session returns to the sign-in page.
     func restoreRemoteSession() async {
-        guard let client = RotationSupabase.client else { return }
-        let hasSession: Bool
-        do {
-            let current = try await client.auth.session
-            accountEmail = current.user.email ?? "Signed in"
-            hasSession = true
-        } catch {
+        guard let client = RotationSupabase.client else {
             accountEmail = nil
-            hasSession = false
+            session.signOut()
+            return
         }
-        if hasSession, session.mode == .signedOut {
-            session.mode = .local
+        let current: Session
+        do {
+            current = try await client.auth.session
+        } catch AuthError.sessionMissing {
+            accountEmail = nil
+            session.signOut()
+            return
+        } catch {
+            guard let stored = client.auth.currentSession else {
+                accountEmail = nil
+                session.signOut()
+                return
+            }
+            current = stored
         }
-        guard hasSession, session.mode != .signedOut else { return }
+        accountEmail = current.user.email ?? "Signed in"
+        if session.mode != .local {
+            try? enterPersonalWardrobe()
+        }
         if await ClosetSync.reconcile(context: context, images: images) {
             reload()
         }
@@ -421,6 +431,7 @@ final class AppEnvironment: ObservableObject {
         images.removeAll()
         GarmentDisplayPreferences.shared.removeAll()
         UserDefaults.standard.set(false, forKey: "rotation.demoSeeded.v1")
+        session.needsOnboarding = false
         if let client = RotationSupabase.client {
             try? await client.auth.signOut()
         }

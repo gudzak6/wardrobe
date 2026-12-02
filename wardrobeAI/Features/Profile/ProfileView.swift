@@ -3,8 +3,6 @@ import SwiftUI
 struct ProfileView: View {
     @EnvironmentObject private var environment: AppEnvironment
     @EnvironmentObject private var session: SessionStore
-    @EnvironmentObject private var closet: ClosetStore
-    @EnvironmentObject private var outfits: OutfitStore
     @EnvironmentObject private var profile: ProfileStore
     @State private var name = ""
     @State private var confirmReset = false
@@ -12,7 +10,6 @@ struct ProfileView: View {
     @State private var accountIntent: AccountIntent?
 
     var body: some View {
-        let items = closet.visible(to: session)
         NavigationStack {
             List {
                 Section {
@@ -32,7 +29,7 @@ struct ProfileView: View {
                     } else {
                         VStack(alignment: .leading, spacing: 4) {
                             Text("Not signed in")
-                            Text("Sign in to use AI styling and photo analysis. Your closet stays on this device either way.")
+                            Text("Sign in to open your wardrobe.")
                                 .font(.caption)
                                 .foregroundStyle(RotationColor.secondary)
                         }
@@ -46,28 +43,11 @@ struct ProfileView: View {
                 Section {
                     NavigationLink("Style preferences") { StylePreferencesView() }
                     NavigationLink("Saved outfits") { SavedOutfitsView() }
-                    NavigationLink("Purchases") { PurchasesView() }
+                    // NavigationLink("Purchases") { PurchasesView() }
                     NavigationLink("Archived") { ArchivedClothingView() }
                     NavigationLink("Clothing illustrations") { GarmentIllustrationPreview() }
-                }
-
-                Section("Wardrobe") {
-                    stat("Pieces", items.count)
-                    ForEach(ClothingCategory.allCases) { category in
-                        stat(category.title, items.filter { $0.category == category }.count)
-                    }
-                    stat("Saved outfits", outfits.visible(to: session, closet: closet.items).count)
-                    stat("Times worn", outfits.wearEvents.count)
-                }
-
-                Section("Appearance") {
-                    Picker("Appearance", selection: $session.appearance) {
-                        ForEach(AppearanceSetting.allCases) { setting in
-                            Text(setting.title).tag(setting)
-                        }
-                    }
-                    .pickerStyle(.inline)
-                    .labelsHidden()
+                    NavigationLink("Wardrobe") { WardrobeSummaryView() }
+                    NavigationLink("Appearance") { AppearanceSettingsView() }
                 }
 
                 Section("Data") {
@@ -114,6 +94,28 @@ struct ProfileView: View {
             }
         }
     }
+}
+
+struct WardrobeSummaryView: View {
+    @EnvironmentObject private var session: SessionStore
+    @EnvironmentObject private var closet: ClosetStore
+    @EnvironmentObject private var outfits: OutfitStore
+
+    var body: some View {
+        let items = closet.visible(to: session)
+        List {
+            stat("Pieces", items.count)
+            ForEach(ClothingCategory.allCases) { category in
+                stat(category.title, items.filter { $0.category == category }.count)
+            }
+            stat("Saved outfits", outfits.visible(to: session, closet: closet.items).count)
+            stat("Times worn", outfits.wearEvents.count)
+        }
+        .scrollContentBackground(.hidden)
+        .background(RotationColor.canvas)
+        .navigationTitle("Wardrobe")
+        .navigationBarTitleDisplayMode(.inline)
+    }
 
     private func stat(_ title: String, _ value: Int) -> some View {
         HStack {
@@ -122,6 +124,26 @@ struct ProfileView: View {
             Text("\(value)")
                 .foregroundStyle(RotationColor.secondary)
         }
+    }
+}
+
+struct AppearanceSettingsView: View {
+    @EnvironmentObject private var session: SessionStore
+
+    var body: some View {
+        List {
+            Picker("Appearance", selection: $session.appearance) {
+                ForEach(AppearanceSetting.allCases) { setting in
+                    Text(setting.title).tag(setting)
+                }
+            }
+            .pickerStyle(.inline)
+            .labelsHidden()
+        }
+        .scrollContentBackground(.hidden)
+        .background(RotationColor.canvas)
+        .navigationTitle("Appearance")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 

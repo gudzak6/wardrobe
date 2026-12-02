@@ -8,10 +8,12 @@ struct TodayView: View {
     @EnvironmentObject private var outfits: OutfitStore
     @EnvironmentObject private var tabs: TabRouter
     @EnvironmentObject private var studio: OutfitStudioModel
+    @EnvironmentObject private var profile: ProfileStore
     @EnvironmentObject private var daily: DailyEditStore
     @EnvironmentObject private var weather: WeatherService
     @Environment(\.scenePhase) private var scenePhase
     @State private var refiningLook: DailyLook?
+    @State private var showsLookEditor = false
     @State private var feedback = 0
 
     var body: some View {
@@ -22,15 +24,14 @@ struct TodayView: View {
                     header
                     occasionPicker
                     edit(items)
-                    recent(items)
                 }
                 .padding(.horizontal, RotationSpace.lg)
                 .padding(.bottom, RotationSpace.xxl)
             }
             .background(RotationColor.canvas)
             .navigationBarTitleDisplayMode(.inline)
-            .navigationDestination(for: UUID.self) { id in
-                ClothingDetailView(itemID: id)
+            .navigationDestination(isPresented: $showsLookEditor) {
+                OutfitEditorView()
             }
             .refreshable { await weather.refresh(force: true) }
         }
@@ -67,6 +68,11 @@ struct TodayView: View {
             Text("Today's Edit")
                 .font(RotationFont.display)
                 .foregroundStyle(RotationColor.ink)
+            if !profile.profile.displayName.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                Text(RotationGreeting.line(name: profile.profile.displayName))
+                    .font(.subheadline)
+                    .foregroundStyle(RotationColor.secondary)
+            }
             weatherRow
             if session.mode == .demo {
                 MetaLabel(text: "Demo wardrobe")
@@ -176,7 +182,9 @@ struct TodayView: View {
 
     @ViewBuilder
     private func edit(_ items: [ClothingItem]) -> some View {
-        if !daily.readiness.canDress {
+        if items.isEmpty {
+            GettingStartedTasks { tabs.tab = .add }
+        } else if !daily.readiness.canDress {
             VStack(alignment: .leading, spacing: RotationSpace.md) {
                 EmptyState(title: "Not enough clothing yet", message: daily.readiness.guidance)
                 Button("Add a piece") { tabs.tab = .add }
@@ -282,9 +290,16 @@ struct TodayView: View {
 
     private func open(_ look: DailyLook) {
         studio.load(draft: look.draft, occasion: look.occasion)
-        studio.showsEditor = true
+        let sheetWasOpen = refiningLook != nil
         refiningLook = nil
-        tabs.tab = .studio
+        guard sheetWasOpen else {
+            showsLookEditor = true
+            return
+        }
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(350))
+            showsLookEditor = true
+        }
     }
 
     private func save(_ look: DailyLook) {
@@ -297,32 +312,6 @@ struct TodayView: View {
         guard (try? environment.markWorn(look.draft)) != nil else { return }
         daily.markWorn(lookID: look.id)
         feedback += 1
-    }
-
-    // MARK: Recently added
-
-    private func recent(_ items: [ClothingItem]) -> some View {
-        let recent = items.sorted { $0.createdAt > $1.createdAt }.prefix(8)
-        return VStack(alignment: .leading, spacing: RotationSpace.md) {
-            SectionHeading(title: "Recently added")
-            if recent.isEmpty {
-                Text("Pieces you add will show up here.")
-                    .font(.subheadline)
-                    .foregroundStyle(RotationColor.secondary)
-            } else {
-                ScrollView(.horizontal, showsIndicators: false) {
-                    HStack(alignment: .top, spacing: RotationSpace.md) {
-                        ForEach(Array(recent)) { item in
-                            NavigationLink(value: item.id) {
-                                ClothingTile(item: item)
-                                    .frame(width: 150)
-                            }
-                            .buttonStyle(.plain)
-                        }
-                    }
-                }
-            }
-        }
     }
 }
 

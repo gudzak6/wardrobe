@@ -1,5 +1,7 @@
 import SwiftUI
 
+// Purchases is hidden for now. Restore this view and the Profile and Closet links to bring it back.
+/*
 struct PurchasesView: View {
     @EnvironmentObject private var purchases: PurchaseStore
 
@@ -35,3 +37,4 @@ struct PurchasesView: View {
         .navigationBarTitleDisplayMode(.inline)
     }
 }
+*/

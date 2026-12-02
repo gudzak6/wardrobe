@@ -5,11 +5,12 @@ struct RootView: View {
     @Environment(\.modelContext) private var modelContext
     @StateObject private var session = SessionStore()
     @State private var environment: AppEnvironment?
+    @State private var didRestoreSession = false
     @State private var bootError: String?
 
     var body: some View {
         Group {
-            if let environment {
+            if let environment, didRestoreSession {
                 RootRouter()
                     .environmentObject(environment)
                     .environmentObject(environment.session)
@@ -45,6 +46,7 @@ struct RootView: View {
                 try app.bootstrap()
                 environment = app
                 await app.restoreRemoteSession()
+                didRestoreSession = true
             } catch {
                 bootError = "The wardrobe could not be opened."
             }
@@ -58,6 +60,8 @@ private struct RootRouter: View {
     var body: some View {
         Group {
             if session.mode == .signedOut {
+                AccountGateView()
+            } else if session.needsOnboarding {
                 OnboardingView()
             } else {
                 MainTabView()
