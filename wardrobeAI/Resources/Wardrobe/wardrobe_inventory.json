@@ -2,7 +2,7 @@
   "version": 1,
   "generatedAt": "2026-11-29T22:06:20Z",
   "source": "wardrobeAI/closet",
-  "count": 98,
+  "count": 100,
   "items": [
     {
       "id": "83f9b5bd-2ae2-5b18-bce3-40fa8bd80e05",
@@ -6510,6 +6510,133 @@
       "reviewReasons": [],
       "analysisSource": "gemini:gemini-3.1-flash-lite",
       "imageFilename": "processed-fa97e295-44ba-5bc1-a5fa-72f2f49a1133.png",
+      "reviewStatus": "clear",
+      "isActive": true,
+      "userEditedFields": [],
+      "potentialDuplicateIds": []
+    },
+    {
+      "id": "e4357f58-c360-4e32-8d7d-c2e4ca891766",
+      "originalImage": "closet/E4357F58-C360-4E32-8D7D-C2E4CA891766.jpeg",
+      "processedImage": null,
+      "thumbnailImage": null,
+      "sourceHash": "6b902cacd96988a594ef4cbe71b882cabbbbc1b6b0709f34ac099b368f305192",
+      "perceptualHash": null,
+      "backgroundRemovalSucceeded": false,
+      "segmentationModel": null,
+      "hangerTrimmed": false,
+      "dateAdded": "2026-12-01T19:11:00Z",
+      "name": "Navy V-Neck Sweater Vest",
+      "brand": "H&M",
+      "category": "Tops",
+      "subcategory": "Sweater",
+      "size": null,
+      "fit": null,
+      "primaryColor": "Navy",
+      "secondaryColors": [
+        "White"
+      ],
+      "colorFamily": "Blue",
+      "colorHex": "#1A2744",
+      "pattern": "Solid",
+      "texture": "Ribbed knit",
+      "material": null,
+      "sleeveLength": "Sleeveless",
+      "collarType": "V-neck",
+      "neckline": "V-neck",
+      "silhouette": "Standard",
+      "visibleBranding": "H&M label",
+      "styleClassifications": [
+        "Preppy",
+        "Classic"
+      ],
+      "formality": "Smart Casual",
+      "seasons": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "warmth": "Mild",
+      "layeringRole": "Mid layer",
+      "occasions": [
+        "Everyday",
+        "Office",
+        "Weekend"
+      ],
+      "compatibleColors": [
+        "White",
+        "Grey",
+        "Khaki",
+        "Light Blue",
+        "Olive"
+      ],
+      "stylingDescription": "A navy ribbed sweater vest with white striped trim at the neckline and armholes. Wear it over a button-down or tee with chinos or trousers.",
+      "inferredFields": [
+        "material",
+        "fit",
+        "size"
+      ],
+      "analysisConfidence": 0.9,
+      "reviewReasons": [],
+      "analysisSource": "manual",
+      "imageFilename": null,
+      "reviewStatus": "clear",
+      "isActive": true,
+      "userEditedFields": [],
+      "potentialDuplicateIds": []
+    },
+    {
+      "id": "9e505076-3794-41f0-b533-1af9c7ad12c1",
+      "originalImage": null,
+      "processedImage": null,
+      "thumbnailImage": null,
+      "dateAdded": "2026-12-02T15:00:00Z",
+      "name": "Short-sleeve crewneck T-shirt",
+      "brand": "Madewell",
+      "category": "Tops",
+      "subcategory": "T-Shirt",
+      "size": null,
+      "fit": "Regular",
+      "primaryColor": "Dark Grey",
+      "secondaryColors": [],
+      "colorFamily": "Grey",
+      "colorHex": "#3A3A3A",
+      "pattern": "Solid",
+      "texture": "Jersey",
+      "material": "Jersey",
+      "sleeveLength": "Short sleeve",
+      "collarType": "Crew neck",
+      "neckline": "Crew neck",
+      "silhouette": "Standard",
+      "visibleBranding": "Madewell",
+      "styleClassifications": [
+        "Classic",
+        "Minimal"
+      ],
+      "formality": "Casual",
+      "seasons": [
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "warmth": "Lightweight",
+      "layeringRole": "Base layer",
+      "occasions": [
+        "Everyday",
+        "Weekend"
+      ],
+      "compatibleColors": [
+        "Blue",
+        "White",
+        "Navy",
+        "Black"
+      ],
+      "stylingDescription": "A staple washed dark grey crewneck t-shirt that functions effortlessly on its own with blue jeans or layered beneath an overshirt, hoodie, or jacket.",
+      "inferredFields": [],
+      "analysisConfidence": 1,
+      "reviewReasons": [],
+      "analysisSource": "manual",
+      "imageFilename": "9E505076-3794-41F0-B533-1AF9C7AD12C1.jpg",
       "reviewStatus": "clear",
       "isActive": true,
       "userEditedFields": [],

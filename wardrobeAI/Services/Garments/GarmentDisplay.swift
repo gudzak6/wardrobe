@@ -36,6 +36,21 @@ final class GarmentDisplayPreferences: ObservableObject {
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
         choices = defaults.dictionary(forKey: Self.key) as? [String: String] ?? [:]
+        preferStockOverEarlierPhotoChoice()
+    }
+
+    /// Pieces pinned to a personal photo or cutout before a stock photo existed should show the stock photo.
+    /// A later choice of Photo or Cutout is kept. Pieces with no stock photo are left alone.
+    private func preferStockOverEarlierPhotoChoice() {
+        let migration = "rotation.garmentDisplay.preferStock.v3"
+        guard !defaults.bool(forKey: migration) else { return }
+        let personal: Set<String> = [GarmentDisplayMode.original.rawValue, GarmentDisplayMode.cutout.rawValue]
+        for (id, mode) in choices where personal.contains(mode) {
+            guard let uuid = UUID(uuidString: id), Self.stockFilenames[uuid] != nil else { continue }
+            choices[id] = nil
+        }
+        defaults.set(choices, forKey: Self.key)
+        defaults.set(true, forKey: migration)
     }
 
     func choice(for id: UUID) -> GarmentDisplayMode? {

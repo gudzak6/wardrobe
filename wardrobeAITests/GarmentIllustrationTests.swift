@@ -112,9 +112,9 @@ final class GarmentIllustrationTests: XCTestCase {
             XCTAssertEqual(preferences.mode(for: item, context: .browse), .illustration, item.name)
         }
 
-        XCTAssertEqual(GarmentDisplayPreferences.stockFilenames.count, 24)
+        XCTAssertEqual(GarmentDisplayPreferences.stockFilenames.count, 79)
         let stockItems = items.filter { GarmentDisplayPreferences.stockFilenames[$0.id] != nil }
-        XCTAssertEqual(stockItems.count, 24, "Every stock photo belongs to a real closet piece")
+        XCTAssertEqual(stockItems.count, 79, "Every stock photo belongs to a real closet piece")
         for item in stockItems {
             XCTAssertEqual(preferences.mode(for: item, context: .browse), .stock, item.name)
             preferences.set(.original, for: item.id)
