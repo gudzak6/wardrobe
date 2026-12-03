@@ -129,6 +129,7 @@ struct ClothingDetailView: View {
                     studio.focus(on: item.id)
                     studio.showsEditor = false
                     environment.personalStylist.begin(anchor: item.id)
+                    tabs.showsAIStylist = true
                     tabs.tab = .studio
                 }
                 .buttonStyle(RotationPrimaryButton())

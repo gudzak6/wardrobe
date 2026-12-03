@@ -1,51 +1,13 @@
 import SwiftUI
 
 struct SavedOutfitsView: View {
-    @EnvironmentObject private var session: SessionStore
-    @EnvironmentObject private var closet: ClosetStore
-    @EnvironmentObject private var outfits: OutfitStore
-    @State private var occasion: Occasion?
-    @State private var style: String?
-
     var body: some View {
-        let saved = filtered(outfits.visible(to: session, closet: closet.items))
         ScrollView {
             VStack(alignment: .leading, spacing: RotationSpace.lg) {
                 Text("Saved")
                     .font(RotationFont.display)
                     .foregroundStyle(RotationColor.ink)
-                ScrollView(.horizontal, showsIndicators: false) {
-                    HStack(spacing: RotationSpace.sm) {
-                        filterChip("All", selected: occasion == nil) { occasion = nil }
-                        ForEach(Occasion.allCases) { value in
-                            filterChip(value.title, selected: occasion == value) { occasion = value }
-                        }
-                    }
-                }
-                if !styles.isEmpty {
-                    ScrollView(.horizontal, showsIndicators: false) {
-                        HStack(spacing: RotationSpace.sm) {
-                            filterChip("Any style", selected: style == nil) { style = nil }
-                            ForEach(styles, id: \.self) { value in
-                                filterChip(value, selected: style == value) { style = value }
-                            }
-                        }
-                    }
-                }
-                if saved.isEmpty {
-                    EmptyState(title: "No saved outfits", message: "Save a recommendation from Today or AI Stylist. Sample outfits stay available there until you save them.")
-                } else {
-                    LazyVGrid(columns: [GridItem(.flexible(), spacing: RotationSpace.md), GridItem(.flexible(), spacing: RotationSpace.md)], spacing: RotationSpace.lg) {
-                        ForEach(saved) { outfit in
-                            NavigationLink {
-                                SavedOutfitDetailView(outfitID: outfit.id)
-                            } label: {
-                                savedTile(outfit)
-                            }
-                            .buttonStyle(.plain)
-                        }
-                    }
-                }
+                SavedOutfitsSection()
             }
             .padding(RotationSpace.lg)
         }
@@ -53,15 +15,73 @@ struct SavedOutfitsView: View {
         .navigationTitle("Saved")
         .navigationBarTitleDisplayMode(.inline)
     }
+}
+
+/// Filters and grid of saved outfits, for use inside a scrolling screen.
+struct SavedOutfitsSection: View {
+    @EnvironmentObject private var session: SessionStore
+    @EnvironmentObject private var closet: ClosetStore
+    @EnvironmentObject private var outfits: OutfitStore
+    var searchText = ""
+    @State private var occasion: Occasion?
+    @State private var style: String?
+
+    var body: some View {
+        let saved = filtered(outfits.visible(to: session, closet: closet.items))
+        VStack(alignment: .leading, spacing: RotationSpace.lg) {
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: RotationSpace.sm) {
+                    filterChip("All", selected: occasion == nil) { occasion = nil }
+                    ForEach(Occasion.allCases) { value in
+                        filterChip(value.title, selected: occasion == value) { occasion = value }
+                    }
+                }
+            }
+            if !styles.isEmpty {
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: RotationSpace.sm) {
+                        filterChip("Any style", selected: style == nil) { style = nil }
+                        ForEach(styles, id: \.self) { value in
+                            filterChip(value, selected: style == value) { style = value }
+                        }
+                    }
+                }
+            }
+            if saved.isEmpty {
+                EmptyState(
+                    title: searchText.isEmpty ? "No saved outfits" : "Nothing matches",
+                    message: searchText.isEmpty
+                        ? "Save a recommendation from Today or AI Stylist. Sample outfits stay available there until you save them."
+                        : "Try a different outfit name, occasion, or style."
+                )
+            } else {
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: RotationSpace.md), GridItem(.flexible(), spacing: RotationSpace.md)], spacing: RotationSpace.lg) {
+                    ForEach(saved) { outfit in
+                        NavigationLink {
+                            SavedOutfitDetailView(outfitID: outfit.id)
+                        } label: {
+                            savedTile(outfit)
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+            }
+        }
+    }
 
     private var styles: [String] {
         Array(Set(outfits.outfits.map(\.style))).sorted()
     }
 
     private func filtered(_ source: [Outfit]) -> [Outfit] {
-        source.filter { outfit in
+        let text = searchText.trimmingCharacters(in: .whitespacesAndNewlines)
+        return source.filter { outfit in
             if let occasion, outfit.occasion != occasion { return false }
             if let style, outfit.style != style { return false }
+            if !text.isEmpty,
+               ![outfit.name, outfit.style, outfit.occasion.title].contains(where: { $0.localizedCaseInsensitiveContains(text) }) {
+                return false
+            }
             return true
         }
     }

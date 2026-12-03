@@ -81,12 +81,33 @@ final class AddClothingModel: ObservableObject {
     }
 }
 
+private struct MethodRowStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .background(
+                RoundedRectangle(cornerRadius: 14, style: .continuous)
+                    .fill(configuration.isPressed ? RotationColor.well : RotationColor.canvas)
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: 14, style: .continuous)
+                    .stroke(RotationColor.hairline, lineWidth: 1)
+            )
+    }
+}
+
+enum WardrobeAddMethod {
+    case camera, library, bulk, screenshot, qr, manual
+}
+
 struct AddClothingView: View {
+    var start: WardrobeAddMethod? = nil
+    var incoming: [PendingPhoto] = []
     @EnvironmentObject private var environment: AppEnvironment
     @EnvironmentObject private var closet: ClosetStore
     @EnvironmentObject private var session: SessionStore
     @EnvironmentObject private var tabs: TabRouter
     @EnvironmentObject private var studio: OutfitStudioModel
+    @Environment(\.dismiss) private var dismiss
     @StateObject private var model = AddClothingModel()
     @StateObject private var importController = ProductImportController(mode: .add)
     @State private var libraryItems: [PhotosPickerItem] = []
@@ -95,6 +116,10 @@ struct AddClothingView: View {
     @State private var showScanner = false
     @State private var scannerMessage: String?
     @State private var advisorLink: String?
+    @State private var detent: PresentationDetent = Self.menuDetent
+    @State private var appliedStart = false
+
+    private static let menuDetent = PresentationDetent.fraction(0.8)
 
     var body: some View {
         NavigationStack {
@@ -148,6 +173,14 @@ struct AddClothingView: View {
             }
             .background(RotationColor.canvas)
             .navigationBarTitleDisplayMode(.inline)
+            .toolbar(model.phase == .hub ? .hidden : .automatic, for: .navigationBar)
+        }
+        .presentationDetents(model.phase == .hub ? [Self.menuDetent, .large] : [.large], selection: $detent)
+        .presentationDragIndicator(.visible)
+        .presentationBackground(RotationColor.canvas)
+        .interactiveDismissDisabled(model.phase != .hub && !isFinished)
+        .onChange(of: model.phase) { _, phase in
+            withAnimation { detent = phase == .hub ? Self.menuDetent : .large }
         }
         .sheet(isPresented: $showCamera) {
             CameraPicker { image in
@@ -178,6 +211,7 @@ struct AddClothingView: View {
             Text("Choose a photo from the library instead. The simulator does not include a camera.")
         }
         .sensoryFeedback(.success, trigger: model.feedback)
+        .onAppear(perform: applyStart)
         .onChange(of: libraryItems) { _, items in
             Task { await load(items, source: .library) }
         }
@@ -188,31 +222,32 @@ struct AddClothingView: View {
 
     private var hub: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: RotationSpace.lg) {
+            VStack(alignment: .leading, spacing: RotationSpace.sm) {
                 VStack(alignment: .leading, spacing: RotationSpace.xs) {
-                    Text("Add")
-                        .font(RotationFont.display)
+                    Text("Add to your wardrobe")
+                        .font(RotationFont.title.weight(.semibold))
                         .foregroundStyle(RotationColor.ink)
-                    Text("Ask whether a product is worth buying, scan a QR code, or add a photograph. A signed-in account can read the page and compare it with your wardrobe.")
-                        .font(RotationFont.body)
+                    Text("Ask whether a product is worth buying, scan a QR code, or add a photograph to your closet.")
+                        .font(.subheadline)
                         .foregroundStyle(RotationColor.secondary)
                         .fixedSize(horizontal: false, vertical: true)
                 }
+                .padding(.bottom, RotationSpace.sm)
                 Button {
                     advisorLink = nil
                     model.phase = .advising
                 } label: {
-                    methodRow(title: "Shopping advisor", detail: "Paste a product link and see whether it fits the wardrobe you already own.")
+                    methodRow(icon: "bag", title: "Shopping advisor", detail: "Paste a product link and see whether it fits the wardrobe you already own.")
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(MethodRowStyle())
                 Button(action: openScanner) {
-                    methodRow(title: "Scan QR code", detail: "Open a product page in the shopping advisor.")
+                    methodRow(icon: "qrcode.viewfinder", title: "Scan QR code", detail: "Open a product page in the shopping advisor.")
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(MethodRowStyle())
                 PhotosPicker(selection: $libraryItems, maxSelectionCount: 12, matching: .images) {
-                    methodRow(title: "Choose from library", detail: "Select one photo or a small batch.")
+                    methodRow(icon: "photo.on.rectangle", title: "Choose from library", detail: "Select one photo or a small batch.")
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(MethodRowStyle())
                 Button {
                     if UIImagePickerController.isSourceTypeAvailable(.camera) {
                         showCamera = true
@@ -220,20 +255,27 @@ struct AddClothingView: View {
                         model.cameraUnavailable = true
                     }
                 } label: {
-                    methodRow(title: "Take a photo", detail: "Use the camera, then confirm the details.")
+                    methodRow(icon: "camera", title: "Take a photo", detail: "Use the camera, then confirm the details.")
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(MethodRowStyle())
                 PhotosPicker(selection: $screenshotItems, maxSelectionCount: 12, matching: .images) {
-                    methodRow(title: "Import a product screenshot", detail: "A product image is saved as the piece. You name it.")
+                    methodRow(icon: "viewfinder", title: "Import a product screenshot", detail: "A product image is saved as the piece. You name it.")
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(MethodRowStyle())
                 Button(action: model.beginManual) {
-                    methodRow(title: "Add manually", detail: "Enter the piece without a photograph.")
+                    methodRow(icon: "pencil", title: "Add manually", detail: "Enter the piece without a photograph.")
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(MethodRowStyle())
             }
-            .padding(RotationSpace.lg)
+            .padding(.horizontal, RotationSpace.lg)
+            .padding(.top, RotationSpace.xl)
+            .padding(.bottom, RotationSpace.lg)
         }
+    }
+
+    private var isFinished: Bool {
+        if case .finished = model.phase { return true }
+        return false
     }
 
     private var analyzing: some View {
@@ -270,21 +312,31 @@ struct AddClothingView: View {
         }
     }
 
-    private func methodRow(title: String, detail: String) -> some View {
-        VStack(alignment: .leading, spacing: RotationSpace.xxs) {
-            Text(title)
-                .font(.body.weight(.medium))
+    private func methodRow(icon: String, title: String, detail: String) -> some View {
+        HStack(spacing: RotationSpace.md) {
+            Image(systemName: icon)
+                .font(.title3)
                 .foregroundStyle(RotationColor.ink)
-            Text(detail)
-                .font(.subheadline)
-                .foregroundStyle(RotationColor.secondary)
-                .multilineTextAlignment(.leading)
+                .frame(width: 28)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title)
+                    .font(.body.weight(.semibold))
+                    .foregroundStyle(RotationColor.ink)
+                Text(detail)
+                    .font(.subheadline)
+                    .foregroundStyle(RotationColor.secondary)
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            Image(systemName: "chevron.right")
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(RotationColor.ink)
         }
-        .frame(maxWidth: .infinity, minHeight: 64, alignment: .leading)
-        .padding(.vertical, RotationSpace.xs)
-        .overlay(alignment: .bottom) {
-            Rectangle().fill(RotationColor.hairline).frame(height: 1)
-        }
+        .padding(.horizontal, RotationSpace.md)
+        .padding(.vertical, RotationSpace.sm)
+        .frame(minHeight: 64)
+        .contentShape(Rectangle())
     }
 
     private func finished(_ id: UUID) -> some View {
@@ -309,7 +361,8 @@ struct AddClothingView: View {
             }
             Button("View in closet") {
                 model.reset()
-                tabs.tab = .closet
+                tabs.showsAdd = false
+                dismiss()
             }
             .buttonStyle(RotationQuietButton())
             if !model.queue.isEmpty {
@@ -354,11 +407,42 @@ struct AddClothingView: View {
         studio.showsEditor = false
         environment.personalStylist.begin(anchor: id)
         model.reset()
+        tabs.showsAdd = false
+        tabs.showsAIStylist = true
         tabs.tab = .studio
     }
 
     private var scannerAlert: Binding<Bool> {
         Binding(get: { scannerMessage != nil }, set: { if !$0 { scannerMessage = nil } })
+    }
+
+    private func applyStart() {
+        guard !appliedStart else { return }
+        appliedStart = true
+        if let first = incoming.first {
+            model.begin(
+                image: first.image,
+                source: first.source,
+                remaining: Array(incoming.dropFirst()),
+                index: 1,
+                total: incoming.count
+            )
+            return
+        }
+        switch start {
+        case .camera:
+            if UIImagePickerController.isSourceTypeAvailable(.camera) {
+                showCamera = true
+            } else {
+                model.cameraUnavailable = true
+            }
+        case .manual:
+            model.beginManual()
+        case .qr:
+            openScanner()
+        case .library, .bulk, .screenshot, .none:
+            break
+        }
     }
 
     private func openScanner() {

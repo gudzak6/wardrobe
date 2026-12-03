@@ -52,6 +52,8 @@ struct PersonalWardrobeSeeder {
     private let knownKey = "wardrobe.personalKnownIDs.v1"
 
     func seedIfNeeded() throws {
+        // The bundled catalog belongs to the closet already on this phone. Another account must not receive it.
+        guard !UserDefaults.standard.bool(forKey: AccountWardrobe.catalogClosedKey) else { return }
         guard let url = inventoryURL(), let items = load(url) else { return }
         let existing = try context.fetch(FetchDescriptor<ClothingRecord>())
         var known = Set(UserDefaults.standard.stringArray(forKey: knownKey) ?? [])

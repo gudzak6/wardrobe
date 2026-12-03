@@ -15,6 +15,7 @@ struct ClosetView: View {
     @EnvironmentObject private var session: SessionStore
     @EnvironmentObject private var closet: ClosetStore
     @EnvironmentObject private var tabs: TabRouter
+    @EnvironmentObject private var outfits: OutfitStore
     @Environment(\.horizontalSizeClass) private var sizeClass
     @StateObject private var model = ClosetViewModel()
 
@@ -25,20 +26,11 @@ struct ClosetView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: RotationSpace.lg) {
                     header(count: items.count)
-                    categoryRow
-                    if items.isEmpty {
-                        GettingStartedTasks { tabs.tab = .add }
-                    } else if filtered.isEmpty {
-                        EmptyState(title: emptyTitle, message: emptyMessage(hasItems: true))
+                    sectionSwitch
+                    if tabs.closetSection == .saved {
+                        SavedOutfitsSection(searchText: model.query.text)
                     } else {
-                        LazyVGrid(columns: columns, spacing: RotationSpace.lg) {
-                            ForEach(filtered) { item in
-                                NavigationLink(value: item.id) {
-                                    ClothingTile(item: item)
-                                }
-                                .buttonStyle(.plain)
-                            }
-                        }
+                        pieces(items: items, filtered: filtered)
                     }
                 }
                 .padding(.horizontal, RotationSpace.lg)
@@ -46,17 +38,32 @@ struct ClosetView: View {
             }
             .background(RotationColor.canvas)
             .navigationBarTitleDisplayMode(.inline)
-            .searchable(text: $model.query.text, prompt: "Search name, brand, or color")
+            .searchable(text: $model.query.text, prompt: tabs.closetSection == .saved ? "Search saved outfits" : "Search name, brand, or color")
             .toolbar {
                 // ToolbarItem(placement: .topBarLeading) {
                 //     NavigationLink("Purchases") { PurchasesView() }
                 //         .font(.subheadline)
                 // }
-                ToolbarItem(placement: .topBarTrailing) {
-                    Button(model.query.activeFilterCount > 0 ? "Filter \(model.query.activeFilterCount)" : "Filter") {
-                        model.showsFilters = true
+                if tabs.closetSection == .pieces {
+                    ToolbarItem(placement: .topBarTrailing) {
+                        Button(model.query.activeFilterCount > 0 ? "Filter \(model.query.activeFilterCount)" : "Filter") {
+                            model.showsFilters = true
+                        }
+                        .font(.subheadline.weight(.medium))
                     }
-                    .font(.subheadline.weight(.medium))
+                }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        tabs.showsAdd = true
+                    } label: {
+                        Image(systemName: "plus")
+                            .font(.body.weight(.semibold))
+                            .foregroundStyle(RotationColor.canvas)
+                            .frame(width: 36, height: 36)
+                            .background(Circle().fill(RotationColor.ink))
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Add to your wardrobe")
                 }
             }
             .navigationDestination(for: UUID.self) { id in
@@ -66,6 +73,59 @@ struct ClosetView: View {
                 ClosetFilterSheet(query: $model.query, items: items)
             }
         }
+        .sheet(isPresented: $tabs.showsAdd) {
+            AddClothingView()
+        }
+    }
+
+    @ViewBuilder
+    private func pieces(items: [ClothingItem], filtered: [ClothingItem]) -> some View {
+        categoryRow
+        if items.isEmpty {
+            GettingStartedTasks { tabs.openAdd() }
+        } else if filtered.isEmpty {
+            EmptyState(title: emptyTitle, message: emptyMessage(hasItems: true))
+        } else {
+            LazyVGrid(columns: columns, spacing: RotationSpace.lg) {
+                ForEach(filtered) { item in
+                    NavigationLink(value: item.id) {
+                        ClothingTile(item: item)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+        }
+    }
+
+    private var sectionSwitch: some View {
+        let savedCount = outfits.visible(to: session, closet: closet.items).count
+        return HStack(spacing: RotationSpace.lg) {
+            sectionButton(.pieces, title: "Pieces")
+            sectionButton(.saved, title: savedCount > 0 ? "Saved outfits · \(savedCount)" : "Saved outfits")
+            Spacer(minLength: 0)
+        }
+        .overlay(alignment: .bottom) {
+            Rectangle().fill(RotationColor.hairline).frame(height: 1)
+        }
+    }
+
+    private func sectionButton(_ section: ClosetSection, title: String) -> some View {
+        let selected = tabs.closetSection == section
+        return Button {
+            tabs.closetSection = section
+        } label: {
+            Text(title)
+                .font(.subheadline.weight(selected ? .semibold : .regular))
+                .foregroundStyle(selected ? RotationColor.ink : RotationColor.secondary)
+                .frame(minHeight: 44)
+                .overlay(alignment: .bottom) {
+                    Rectangle()
+                        .fill(selected ? RotationColor.ink : .clear)
+                        .frame(height: 2)
+                }
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(selected ? .isSelected : [])
     }
 
     private var columns: [GridItem] {

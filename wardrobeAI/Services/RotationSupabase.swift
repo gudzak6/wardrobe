@@ -16,7 +16,13 @@ enum RotationSupabase {
             let projectURL = URL(string: urlString)
         else { return nil }
 
-        return SupabaseClient(supabaseURL: projectURL, supabaseKey: key)
+        return SupabaseClient(
+            supabaseURL: projectURL,
+            supabaseKey: key,
+            options: SupabaseClientOptions(
+                auth: .init(emitLocalSessionAsInitialSession: true)
+            )
+        )
     }
 
     private static func locate() -> URL? {

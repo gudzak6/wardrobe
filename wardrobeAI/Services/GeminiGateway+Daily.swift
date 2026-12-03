@@ -73,12 +73,56 @@ extension GeminiGateway {
             refine: refinement,
             excludedIDs: excludedIDs.map(\.uuidString)
         )
-        return await first(within: .seconds(12)) {
+        return await first(within: .seconds(40)) {
             guard await hasSession(client) else { return nil }
             do {
                 return try await client.functions.invoke(
                     "generate-outfits",
-                    options: FunctionInvokeOptions(body: payload)
+                    options: FunctionInvokeOptions(body: payload, timeoutInterval: 40)
+                )
+            } catch {
+                return nil
+            }
+        }
+    }
+
+    struct ScheduledDailyEnvelope: Decodable {
+        var source: String?
+        var model: String?
+        var outfits: [DailyPayload]?
+        var skipped: String?
+        var reused: Bool?
+    }
+
+    /// Asks the server for today's stored edit, or to generate one. The caller already has a fallback on screen.
+    static func scheduledDaily(
+        occasion: Occasion,
+        weather: WeatherContext,
+        profile: UserProfile,
+        history: PersonalizationPayload,
+        intents: [StylingIntent],
+        force: Bool
+    ) async -> ScheduledDailyEnvelope? {
+        guard let client = RotationSupabase.client else { return nil }
+        let payload = ScheduledDailyRequest(
+            occasion: occasion.title,
+            weather: WeatherPayload(weather),
+            preferences: PreferencePayload(
+                aesthetics: profile.aesthetics,
+                preferredColors: profile.preferredColors,
+                preferredOccasions: profile.preferredOccasions
+            ),
+            history: history.trimmed(),
+            intents: intents.map(\.rawValue),
+            timezone: TimeZone.current.identifier,
+            force: force
+        )
+        return await first(within: .seconds(40)) {
+            guard await hasSession(client) else { return nil }
+            do {
+                return try await client.functions.invoke(
+                    "schedule-daily",
+                    options: FunctionInvokeOptions(body: payload, timeoutInterval: 40)
                 )
             } catch {
                 return nil
@@ -221,6 +265,16 @@ struct PersonalizationPayload: Encodable, Hashable {
     var previousSuggestions: [LookSummary] = []
 }
 
+private struct ScheduledDailyRequest: Encodable {
+    var occasion: String
+    var weather: WeatherPayload
+    var preferences: PreferencePayload
+    var history: PersonalizationPayload
+    var intents: [String]
+    var timezone: String
+    var force: Bool
+}
+
 private struct DailyRequest: Encodable {
     var mode = "daily"
     var items: [DailyItemPayload]
@@ -263,6 +317,7 @@ private struct WeatherPayload: Encodable {
     var precipitationChance: Int?
     var windKph: Int?
     var condition: String?
+    var fresh: Bool
 
     init(_ weather: WeatherContext) {
         source = weather.isManual ? "user-selected" : "forecast"
@@ -275,6 +330,7 @@ private struct WeatherPayload: Encodable {
         precipitationChance = weather.precipitationChance.map { Int(($0 * 100).rounded()) }
         windKph = weather.windKph.map { Int($0.rounded()) }
         condition = weather.condition
+        fresh = weather.reflectsLiveForecast
     }
 }
 
@@ -282,26 +338,40 @@ private struct DailyItemPayload: Encodable {
     var id: String
     var name: String
     var category: String
+    var subcategory: String?
     var primaryColor: String?
+    var secondaryColors: [String]
     var pattern: String?
     var material: String?
+    var texture: String?
     var fit: String?
+    var silhouette: String?
+    var layeringRole: String?
     var formality: String?
     var seasons: [String]
     var warmth: String?
+    var style: [String]
+    var compatibleColors: [String]
 
     init(_ item: ClothingItem, history: PersonalizationPayload) {
         _ = history
         id = item.id.uuidString
         name = item.name
         category = item.category.rawValue
+        subcategory = item.subcategory.rawValue
         primaryColor = item.primaryColor
+        secondaryColors = item.secondaryColors
         pattern = item.pattern
         material = item.material
+        texture = item.texture
         fit = item.fit
+        silhouette = item.silhouette
+        layeringRole = item.layeringRole
         formality = item.formality?.rawValue
         seasons = item.seasons.map(\.rawValue)
         warmth = item.warmth?.rawValue
+        style = item.styleTags
+        compatibleColors = item.compatibleColors
     }
 }
 

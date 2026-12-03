@@ -1,3 +1,4 @@
+import PhotosUI
 import SwiftUI
 import UIKit
 
@@ -15,25 +16,47 @@ struct TodayView: View {
     @State private var refiningLook: DailyLook?
     @State private var showsLookEditor = false
     @State private var feedback = 0
+    @State private var skippedEmptyWardrobe = false
+    @State private var addRequest: WardrobeAddRequest?
 
     var body: some View {
         let items = closet.visible(to: session)
         NavigationStack {
-            ScrollView {
-                VStack(alignment: .leading, spacing: RotationSpace.xl) {
-                    header
-                    occasionPicker
-                    edit(items)
+            Group {
+                if items.isEmpty, !skippedEmptyWardrobe {
+                    EmptyWardrobePrompt(
+                        onPhotos: { photos in
+                            addRequest = WardrobeAddRequest(method: nil, photos: photos)
+                        },
+                        onMethod: { method in
+                            addRequest = WardrobeAddRequest(method: method, photos: [])
+                        },
+                        onContinue: {
+                            addRequest = WardrobeAddRequest(method: nil, photos: [])
+                        },
+                        onSkip: { skippedEmptyWardrobe = true }
+                    )
+                } else {
+                    ScrollView {
+                        VStack(alignment: .leading, spacing: RotationSpace.xl) {
+                            header
+                            edit(items)
+                        }
+                        .padding(.horizontal, RotationSpace.lg)
+                        .padding(.bottom, RotationSpace.xxl)
+                    }
+                    .refreshable { await weather.refresh(force: true) }
                 }
-                .padding(.horizontal, RotationSpace.lg)
-                .padding(.bottom, RotationSpace.xxl)
             }
             .background(RotationColor.canvas)
             .navigationBarTitleDisplayMode(.inline)
+            .toolbar(items.isEmpty && !skippedEmptyWardrobe ? .hidden : .automatic, for: .navigationBar)
             .navigationDestination(isPresented: $showsLookEditor) {
                 OutfitEditorView()
             }
-            .refreshable { await weather.refresh(force: true) }
+        }
+        .sheet(item: $addRequest) { request in
+            AddClothingView(start: request.method, incoming: request.photos)
         }
         .sensoryFeedback(.success, trigger: feedback)
         .task(id: session.mode) { await daily.prepare() }
@@ -74,6 +97,7 @@ struct TodayView: View {
                     .foregroundStyle(RotationColor.secondary)
             }
             weatherRow
+            savedOutfitsPill
             if session.mode == .demo {
                 MetaLabel(text: "Demo wardrobe")
             }
@@ -128,6 +152,31 @@ struct TodayView: View {
         }
     }
 
+    private var savedOutfitsPill: some View {
+        let count = outfits.visible(to: session, closet: closet.items).count
+        return Button {
+            tabs.openSavedOutfits()
+        } label: {
+            HStack(spacing: 6) {
+                Image(systemName: "bookmark")
+                    .font(.caption.weight(.semibold))
+                Text(count > 0 ? "Saved outfits · \(count)" : "Saved outfits")
+                Image(systemName: "chevron.right")
+                    .font(.caption2.weight(.semibold))
+                    .foregroundStyle(RotationColor.secondary)
+            }
+            .font(.subheadline.weight(.medium))
+            .foregroundStyle(RotationColor.ink)
+            .padding(.horizontal, RotationSpace.sm)
+            .frame(minHeight: 36)
+            .overlay(Capsule().stroke(RotationColor.hairline, lineWidth: 1))
+            .frame(minHeight: 44)
+            .contentShape(Capsule())
+        }
+        .buttonStyle(.plain)
+        .accessibilityHint("Opens saved outfits in the closet")
+    }
+
     private var weatherText: String {
         let context = weather.context
         if weather.manualBand == nil, let forecast = weather.forecast { return forecast.summary }
@@ -153,41 +202,20 @@ struct TodayView: View {
         Task { await daily.regenerateAll() }
     }
 
-    // MARK: Occasion
-
-    private var occasionPicker: some View {
-        ScrollView(.horizontal, showsIndicators: false) {
-            HStack(spacing: RotationSpace.xs) {
-                ForEach(Occasion.daily) { occasion in
-                    let selected = daily.occasion == occasion
-                    Button(occasion.title) {
-                        Task { await daily.select(occasion) }
-                    }
-                    .font(.subheadline)
-                    .foregroundStyle(selected ? RotationColor.canvas : RotationColor.ink)
-                    .padding(.horizontal, RotationSpace.sm)
-                    .frame(minHeight: 36)
-                    .background(selected ? RotationColor.ink : Color.clear, in: Capsule())
-                    .overlay(Capsule().stroke(RotationColor.hairline, lineWidth: selected ? 0 : 1))
-                    .frame(minHeight: 44)
-                    .buttonStyle(.plain)
-                    .accessibilityAddTraits(selected ? .isSelected : [])
-                }
-            }
-        }
-        .scrollClipDisabled()
-    }
-
     // MARK: Edit
 
     @ViewBuilder
     private func edit(_ items: [ClothingItem]) -> some View {
         if items.isEmpty {
-            GettingStartedTasks { tabs.tab = .add }
+            VStack(alignment: .leading, spacing: RotationSpace.md) {
+                EmptyState(title: "Your closet is empty", message: "Add a few pieces and Today can put outfits together.")
+                Button("Add your wardrobe") { skippedEmptyWardrobe = false }
+                    .buttonStyle(RotationPrimaryButton())
+            }
         } else if !daily.readiness.canDress {
             VStack(alignment: .leading, spacing: RotationSpace.md) {
                 EmptyState(title: "Not enough clothing yet", message: daily.readiness.guidance)
-                Button("Add a piece") { tabs.tab = .add }
+                Button("Add a piece") { tabs.openAdd() }
                     .buttonStyle(RotationPrimaryButton())
             }
         } else if let edit = daily.edit, !edit.looks.isEmpty {
@@ -217,11 +245,7 @@ struct TodayView: View {
                 }
                 regenerateButton
             }
-            .opacity(daily.isGenerating ? 0.45 : 1)
-            .overlay(alignment: .top) {
-                if daily.isGenerating { generatingLabel.padding(.top, RotationSpace.xxl) }
-            }
-            .animation(.easeOut(duration: 0.2), value: daily.isGenerating)
+            .animation(.easeOut(duration: 0.2), value: daily.edit?.source)
         } else if daily.isGenerating {
             VStack(alignment: .leading, spacing: RotationSpace.lg) {
                 generatingLabel
@@ -252,6 +276,11 @@ struct TodayView: View {
                 MetaLabel(text: edit.source.label)
             }
             .foregroundStyle(RotationColor.secondary)
+            if daily.isRefreshing {
+                Text("Updating today's looks")
+                    .font(.footnote)
+                    .foregroundStyle(RotationColor.secondary)
+            }
             if let notice = daily.notice ?? daily.sourceNote {
                 Text(notice)
                     .font(.footnote)
@@ -313,6 +342,137 @@ struct TodayView: View {
         daily.markWorn(lookID: look.id)
         feedback += 1
     }
+}
+
+private struct WardrobeAddRequest: Identifiable {
+    let id = UUID()
+    var method: WardrobeAddMethod?
+    var photos: [PendingPhoto]
+}
+
+private struct EmptyWardrobePrompt: View {
+    var onPhotos: ([PendingPhoto]) -> Void
+    var onMethod: (WardrobeAddMethod) -> Void
+    var onContinue: () -> Void
+    var onSkip: () -> Void
+
+    @State private var libraryItems: [PhotosPickerItem] = []
+    @State private var bulkItems: [PhotosPickerItem] = []
+    @State private var screenshotItems: [PhotosPickerItem] = []
+
+    private let columns = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
+
+    var body: some View {
+        ScrollView {
+            VStack(spacing: RotationSpace.md) {
+                VStack(spacing: RotationSpace.xs) {
+                    Text("Add your wardrobe")
+                        .font(RotationFont.display)
+                        .foregroundStyle(RotationColor.ink)
+                        .multilineTextAlignment(.center)
+                    Text("Choose how you'd like to add clothes to your closet. You can always add more later.")
+                        .font(.subheadline)
+                        .foregroundStyle(RotationColor.secondary)
+                        .multilineTextAlignment(.center)
+                }
+                .padding(.top, RotationSpace.sm)
+
+                LazyVGrid(columns: columns, spacing: 12) {
+                    methodCard("Take a photo", "Snap a piece of clothing with your camera", "camera", Color(red: 0.95, green: 0.89, blue: 0.80), .camera)
+                    photoCard("Choose from library", "Add one or multiple photos at once", "photo", Color(red: 0.90, green: 0.87, blue: 0.96), $libraryItems, 12, .library)
+                    photoCard("Add in bulk", "Quickly add several pieces at once", "square.on.square", Color(red: 0.86, green: 0.92, blue: 0.84), $bulkItems, 12, .library)
+                    photoCard("Import a screenshot", "Use a product or outfit screenshot", "viewfinder", Color(red: 0.86, green: 0.91, blue: 0.96), $screenshotItems, 12, .screenshot)
+                    methodCard("Scan a QR code", "Open a product and add it to your closet", "qrcode", Color(red: 0.97, green: 0.86, blue: 0.88), .qr)
+                    methodCard("Add manually", "Enter the details without a photo", "plus", Color(red: 0.94, green: 0.90, blue: 0.82), .manual)
+                }
+
+                Button("Continue", action: onContinue)
+                    .buttonStyle(RotationPrimaryButton())
+                    .clipShape(Capsule())
+                    .padding(.top, RotationSpace.xs)
+
+                Button("Skip for now", action: onSkip)
+                    .font(.subheadline)
+                    .foregroundStyle(RotationColor.secondary)
+                    .frame(minHeight: 44)
+            }
+            .padding(.horizontal, RotationSpace.lg)
+            .padding(.bottom, RotationSpace.lg)
+        }
+        .onChange(of: libraryItems) { _, items in Task { await deliver(items, source: .library, clear: { libraryItems = [] }) } }
+        .onChange(of: bulkItems) { _, items in Task { await deliver(items, source: .library, clear: { bulkItems = [] }) } }
+        .onChange(of: screenshotItems) { _, items in Task { await deliver(items, source: .screenshot, clear: { screenshotItems = [] }) } }
+    }
+
+    private func photoCard(
+        _ title: String,
+        _ detail: String,
+        _ symbol: String,
+        _ tint: Color,
+        _ selection: Binding<[PhotosPickerItem]>,
+        _ limit: Int,
+        _ source: ClothingSource
+    ) -> some View {
+        PhotosPicker(selection: selection, maxSelectionCount: limit, matching: .images) {
+            choiceCard(title, detail, symbol, tint)
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("\(title). \(detail)")
+        .accessibilityIdentifier(source.rawValue)
+    }
+
+    private func methodCard(_ title: String, _ detail: String, _ symbol: String, _ tint: Color, _ method: WardrobeAddMethod) -> some View {
+        Button {
+            onMethod(method)
+        } label: {
+            choiceCard(title, detail, symbol, tint)
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("\(title). \(detail)")
+    }
+
+    private func choiceCard(_ title: String, _ detail: String, _ symbol: String, _ tint: Color) -> some View {
+        VStack(spacing: 10) {
+            Image(systemName: symbol)
+                .font(.title3)
+                .foregroundStyle(RotationColor.ink)
+                .frame(width: 52, height: 52)
+                .background(tint, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+            Text(title)
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(RotationColor.ink)
+                .multilineTextAlignment(.center)
+            Text(detail)
+                .font(.caption)
+                .foregroundStyle(RotationColor.secondary)
+                .multilineTextAlignment(.center)
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, minHeight: 168, alignment: .top)
+        .background(EmptyWardrobeCardFill.fill, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+    }
+
+    private func deliver(_ items: [PhotosPickerItem], source: ClothingSource, clear: @escaping () -> Void) async {
+        guard !items.isEmpty else { return }
+        var photos: [PendingPhoto] = []
+        for item in items {
+            if let data = try? await item.loadTransferable(type: Data.self),
+               let image = UIImage(data: data) {
+                photos.append(PendingPhoto(image: image, source: source))
+            }
+        }
+        clear()
+        guard !photos.isEmpty else { return }
+        onPhotos(photos)
+    }
+}
+
+private enum EmptyWardrobeCardFill {
+    static let fill = Color(uiColor: UIColor { trait in
+        trait.userInterfaceStyle == .dark
+            ? UIColor(red: 0.16, green: 0.15, blue: 0.14, alpha: 1)
+            : UIColor.white
+    })
 }
 
 // MARK: - Look card
@@ -527,12 +687,18 @@ private struct LookPlaceholder: View {
                 .containerRelativeFrame(.horizontal) { width, _ in width * 0.42 }
             VStack(alignment: .leading, spacing: RotationSpace.sm) {
                 ForEach([0.3, 0.8, 0.5, 1.0, 0.9], id: \.self) { fraction in
-                    RoundedRectangle(cornerRadius: 2)
-                        .fill(RotationColor.well)
+                    Color.clear
                         .frame(height: 12)
-                        .containerRelativeFrame(.horizontal) { width, _ in width * 0.45 * fraction }
+                        .overlay(alignment: .leading) {
+                            GeometryReader { proxy in
+                                RoundedRectangle(cornerRadius: 2)
+                                    .fill(RotationColor.well)
+                                    .frame(width: proxy.size.width * fraction)
+                            }
+                        }
                 }
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
         }
         .redacted(reason: .placeholder)
         .accessibilityHidden(true)

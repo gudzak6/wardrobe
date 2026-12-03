@@ -45,8 +45,8 @@ struct RootView: View {
             do {
                 try app.bootstrap()
                 environment = app
-                await app.restoreRemoteSession()
                 didRestoreSession = true
+                await app.restoreRemoteSession()
             } catch {
                 bootError = "The wardrobe could not be opened."
             }
@@ -56,11 +56,22 @@ struct RootView: View {
 
 private struct RootRouter: View {
     @EnvironmentObject private var session: SessionStore
+    @State private var startsCreating = false
 
     var body: some View {
         Group {
             if session.mode == .signedOut {
-                AccountGateView()
+                if session.hasSeenIntro {
+                    AccountGateView(startsCreating: startsCreating)
+                } else {
+                    IntroFlow { createAccount in
+                        startsCreating = createAccount
+                        withAnimation(.easeInOut(duration: 0.25)) { session.hasSeenIntro = true }
+                    }
+                    .transition(.opacity)
+                }
+            } else if session.needsName {
+                AccountNameView()
             } else if session.needsOnboarding {
                 OnboardingView()
             } else {
@@ -87,12 +98,12 @@ struct MainTabView: View {
             ClosetView()
                 .tabItem { Label("Closet", systemImage: "square.grid.2x2") }
                 .tag(AppTab.closet)
-            AddClothingView()
-                .tabItem { Label("Add", systemImage: "plus") }
-                .tag(AppTab.add)
             PersonalStylistView()
                 .tabItem { Label("AI Stylist", systemImage: "sparkles") }
                 .tag(AppTab.studio)
+            SocialComingSoonView()
+                .tabItem { Label("Social", systemImage: "person.2") }
+                .tag(AppTab.social)
             ProfileView()
                 .tabItem { Label("Profile", systemImage: "person") }
                 .tag(AppTab.profile)
@@ -104,7 +115,7 @@ struct MainTabView: View {
         .onAppear {
             if session.openAddOnLaunch {
                 session.openAddOnLaunch = false
-                tabs.tab = .add
+                tabs.openAdd()
             }
             studio.refresh(items: closet.visible(to: session), profile: profile.profile)
         }

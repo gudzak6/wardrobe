@@ -4,7 +4,6 @@ import PostgREST
 import Storage
 import Supabase
 import SwiftData
-import UIKit
 
 /// Copies the signed-in closet to Postgres and Storage. Demo clothes stay on the phone.
 @MainActor
@@ -42,6 +41,28 @@ enum ClosetSync {
         _ = try? await client.from("clothing_items").delete().eq("id", value: id.uuidString).execute()
     }
 
+    /// Stores the timezone, weather, and styling context the morning job needs. Clothing photos are not uploaded here.
+    static func syncDailyContext(profile: UserProfile, weather: WeatherContext, history: PersonalizationPayload) async {
+        guard let client = RotationSupabase.client, let userID = await userID(client) else { return }
+        let row = DailyContextWrite(
+            id: userID,
+            displayName: profile.displayName,
+            timezone: TimeZone.current.identifier,
+            lastActiveAt: ClosetSyncTimestamp.string(from: .now),
+            context: DailyStylingContext(
+                weather: DailyWeatherWrite(weather),
+                preferences: DailyPreferenceContext(
+                    aesthetics: profile.aesthetics,
+                    preferredColors: profile.preferredColors,
+                    preferredOccasions: profile.preferredOccasions
+                ),
+                history: history,
+                observedAt: ClosetSyncTimestamp.string(from: .now)
+            )
+        )
+        _ = try? await client.from("profiles").upsert(row, returning: .minimal).execute()
+    }
+
     static func removeOutfit(id: UUID) async {
         guard let client = RotationSupabase.client, await userID(client) != nil else { return }
         _ = try? await client.from("outfits").delete().eq("id", value: id.uuidString).execute()
@@ -62,7 +83,15 @@ enum ClosetSync {
                     changed = true
                 }
             } else if remoteByID[record.id] == nil || (timestamp(remoteByID[record.id]?.updated_at) ?? .distantPast) < record.updatedAt {
-                await upload(record.domain, images: images, client: client, userID: userID)
+                let row = remoteByID[record.id]
+                let remoteHasImage = row?.display_image_path != nil || row?.original_image_path != nil
+                await upload(
+                    record.domain,
+                    images: images,
+                    client: client,
+                    userID: userID,
+                    replaceImage: record.imagePath != nil || !remoteHasImage
+                )
             }
         }
 
@@ -103,10 +132,10 @@ enum ClosetSync {
         return changed
     }
 
-    private static func upload(_ item: ClothingItem, images: ImageStore, client: SupabaseClient, userID: UUID) async {
+    private static func upload(_ item: ClothingItem, images: ImageStore, client: SupabaseClient, userID: UUID, replaceImage: Bool = true) async {
         let path = objectPath(userID: userID, clothingID: item.id)
         var storedPath: String?
-        if let data = jpegData(for: item, images: images) {
+        if replaceImage, let data = jpegData(for: item, images: images) {
             do {
                 _ = try await client.storage.from(bucket).upload(
                     path,
@@ -163,6 +192,10 @@ enum ClosetSync {
         item.formality = row.formality.flatMap(Formality.init(rawValue:))
         item.seasons = row.seasons.compactMap(Season.init(rawValue:))
         item.warmth = row.warmth.flatMap(Warmth.init(rawValue:))
+        item.texture = blank(row.texture)
+        item.silhouette = blank(row.silhouette)
+        item.layeringRole = blank(row.layering_role)
+        item.compatibleColors = row.compatible_colors ?? item.compatibleColors
         item.visualDescription = blank(row.description)
         item.purchasePrice = row.purchase_price
         item.purchaseDate = row.purchase_date.flatMap { dayFormatter.date(from: $0) }
@@ -176,8 +209,8 @@ enum ClosetSync {
         item.updatedAt = timestamp(row.updated_at) ?? item.updatedAt
         if item.imagePath == nil, BundleImages.url(for: item.imageFilename) == nil {
             let remotePath = row.display_image_path ?? row.original_image_path
-            if let remotePath, let data = try? await client.storage.from(bucket).download(path: remotePath), let image = UIImage(data: data) {
-                item.imagePath = try? images.saveJPEG(image)
+            if let remotePath, let data = try? await client.storage.from(bucket).download(path: remotePath) {
+                item.imagePath = try? images.saveDownsampledJPEG(data)
             }
         }
         return item
@@ -291,6 +324,57 @@ enum ClosetSync {
     }()
 }
 
+private struct DailyContextWrite: Encodable {
+    var id: UUID
+    var displayName: String
+    var timezone: String
+    var lastActiveAt: String
+    var context: DailyStylingContext
+
+    enum CodingKeys: String, CodingKey {
+        case id
+        case displayName = "display_name"
+        case timezone
+        case lastActiveAt = "last_active_at"
+        case context = "styling_context"
+    }
+}
+
+private struct DailyStylingContext: Encodable {
+    var weather: DailyWeatherWrite
+    var preferences: DailyPreferenceContext
+    var history: PersonalizationPayload
+    var observedAt: String
+}
+
+private struct DailyPreferenceContext: Encodable {
+    var aesthetics: [String]
+    var preferredColors: [String]
+    var preferredOccasions: [String]
+}
+
+private struct DailyWeatherWrite: Encodable {
+    var source: String
+    var band: String
+    var season: String
+    var temperatureC: Int?
+    var feelsLikeC: Int?
+    var precipitationChance: Int?
+    var condition: String?
+    var fresh: Bool
+
+    init(_ weather: WeatherContext) {
+        source = weather.reflectsLiveForecast ? "forecast" : "seasonal"
+        band = weather.band.rawValue
+        season = weather.season.rawValue
+        temperatureC = weather.temperatureC.map { Int($0.rounded()) }
+        feelsLikeC = weather.feelsLikeC.map { Int($0.rounded()) }
+        precipitationChance = weather.precipitationChance.map { Int(($0 * 100).rounded()) }
+        condition = weather.condition
+        fresh = weather.reflectsLiveForecast
+    }
+}
+
 private struct ClothingRow: Codable {
     var id: UUID
     var user_id: UUID
@@ -307,6 +391,10 @@ private struct ClothingRow: Codable {
     var formality: String?
     var seasons: [String]
     var warmth: String?
+    var texture: String?
+    var silhouette: String?
+    var layering_role: String?
+    var compatible_colors: [String]?
     var description: String?
     var original_image_path: String?
     var display_image_path: String?
@@ -333,6 +421,10 @@ private struct ClothingWrite: Encodable {
     var formality: String?
     var seasons: [String]
     var warmth: String?
+    var texture: String?
+    var silhouette: String?
+    var layeringRole: String?
+    var compatibleColors: [String]
     var description: String?
     var original_image_path: String?
     var display_image_path: String?
@@ -359,6 +451,10 @@ private struct ClothingWrite: Encodable {
         formality = item.formality?.rawValue
         seasons = item.seasons.map(\.rawValue)
         warmth = item.warmth?.rawValue
+        texture = item.texture
+        silhouette = item.silhouette
+        layeringRole = item.layeringRole
+        compatibleColors = item.compatibleColors
         description = item.visualDescription
         original_image_path = imagePath
         display_image_path = imagePath
@@ -371,7 +467,10 @@ private struct ClothingWrite: Encodable {
 
     private enum CodingKeys: String, CodingKey {
         case id, user_id, name, category, subcategory, brand, primary_color, secondary_colors
-        case pattern, material, fit, style_tags, formality, seasons, warmth, description
+        case pattern, material, fit, style_tags, formality, seasons, warmth, texture, silhouette
+        case layeringRole = "layering_role"
+        case compatibleColors = "compatible_colors"
+        case description
         case original_image_path, display_image_path, purchase_price, purchase_date, status
         case created_at, updated_at
     }
@@ -393,6 +492,10 @@ private struct ClothingWrite: Encodable {
         try container.encodeIfPresent(formality, forKey: .formality)
         try container.encode(seasons, forKey: .seasons)
         try container.encodeIfPresent(warmth, forKey: .warmth)
+        try container.encodeIfPresent(texture, forKey: .texture)
+        try container.encodeIfPresent(silhouette, forKey: .silhouette)
+        try container.encodeIfPresent(layeringRole, forKey: .layeringRole)
+        try container.encode(compatibleColors, forKey: .compatibleColors)
         try container.encodeIfPresent(description, forKey: .description)
         try container.encodeIfPresent(original_image_path, forKey: .original_image_path)
         try container.encodeIfPresent(display_image_path, forKey: .display_image_path)

@@ -1,5 +1,6 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { requireUser } from "../_shared/auth.ts";
+import { runDaily } from "../_shared/daily-run.ts";
 import { generateContent, jsonResponse, modelName, type GeminiResult } from "../_shared/gemini.ts";
 
 type Item = {
@@ -627,34 +628,7 @@ Deno.serve(async (request) => {
   }
 
   if (body.mode === "daily") {
-    const known = ["reliable", "elevated", "discovery"];
-    const intents = (body.intents ?? known).filter((intent) => known.includes(intent));
-    if (intents.length === 0) return jsonResponse({ error: "No styling intents requested." }, 400);
-    const keep = new Set((body.refine?.keepIDs ?? []).filter((id) => allowed.has(id)));
-    const avoid = new Set((body.refine?.avoidIDs ?? []).filter((id) => !keep.has(id)));
-    const filterStarted = performance.now();
-    const standIn = wardrobe.find((item) => roleFor(item.category) === "top") ?? wardrobe[0];
-    const listed = shortlist(wardrobe, standIn, body, keep, avoid);
-    const filterMs = performance.now() - filterStarted;
-    try {
-      const gemini = await generateContent({
-        contents: [{ role: "user", parts: [{ text: dailyPrompt(body, listed, intents) }] }],
-        generationConfig: {
-          temperature: body.refine ? 0.8 : 0.6,
-          responseMimeType: "application/json",
-          responseSchema: dailySchema,
-        },
-      });
-      const timing = report("daily", started, initMs, filterMs, gemini, { shortlist: listed.length, wardrobe: wardrobe.length });
-      const parsed = JSON.parse(gemini.text) as { outfits?: Outfit[] };
-      const usable = new Map([...allowed].filter(([id]) => !avoid.has(id)));
-      const outfits = sanitize(parsed.outfits ?? [], usable, excluded, keep, wardrobeRoles, body.occasion ?? "Everyday")
-        .slice(0, intents.length);
-      return jsonResponse({ model: modelName(), outfits, timing });
-    } catch (error) {
-      const message = error instanceof Error ? error.message : "Styling failed.";
-      return jsonResponse({ error: message }, 502);
-    }
+    return await runDaily(body, wardrobe);
   }
 
   const required = new Set((body.requiredIDs ?? []).filter((id) => allowed.has(id)));

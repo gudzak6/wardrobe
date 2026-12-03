@@ -4,6 +4,65 @@ import XCTest
 
 @MainActor
 final class RotationFoundationTests: XCTestCase {
+    func testAccountSignupAcceptsEmailPasswordAndName() {
+        XCTAssertTrue(AccountCredentials.emailIsValid("ada@rotation.app"))
+        XCTAssertFalse(AccountCredentials.emailIsValid("ada"))
+        XCTAssertFalse(AccountCredentials.emailIsValid("ada @rotation.app"))
+        let password = AccountCredentials.passwordRules("closet1a")
+        XCTAssertTrue(password.isValid)
+        XCTAssertFalse(AccountCredentials.passwordRules("closet").isValid)
+        XCTAssertFalse(AccountCredentials.passwordRules("closet 1").isValid)
+        XCTAssertFalse(AccountCredentials.passwordRules("12345678").isValid)
+        XCTAssertEqual(AccountCredentials.displayName(first: " Ada ", last: "Lovelace"), "Ada Lovelace")
+        XCTAssertEqual(AccountCredentials.displayName(first: "Ada", last: " "), "Ada")
+        XCTAssertFalse(AccountCredentials.hasSeparateName(first: nil, last: nil))
+        XCTAssertFalse(AccountCredentials.hasSeparateName(first: "Ada", last: " "))
+        XCTAssertTrue(AccountCredentials.hasSeparateName(first: " Ada ", last: "Lovelace"))
+        let first = UUID()
+        let second = UUID()
+        XCTAssertTrue(AccountWardrobe.replacesExisting(storedOwnerID: nil, incomingOwnerID: first, isNewAccount: true, hasPersonalWardrobe: true))
+        XCTAssertFalse(AccountWardrobe.replacesExisting(storedOwnerID: nil, incomingOwnerID: first, isNewAccount: false, hasPersonalWardrobe: true, claimUnownedCloset: true))
+        XCTAssertFalse(AccountWardrobe.replacesExisting(storedOwnerID: first.uuidString, incomingOwnerID: first, isNewAccount: false, hasPersonalWardrobe: true))
+        XCTAssertTrue(AccountWardrobe.replacesExisting(storedOwnerID: first.uuidString, incomingOwnerID: second, isNewAccount: false, hasPersonalWardrobe: true))
+    }
+
+    func testNewAccountStartsWithoutThePreviousCloset() throws {
+        let suite = "rotation.tests.\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defaults.removePersistentDomain(forName: suite)
+        let configuration = ModelConfiguration(isStoredInMemoryOnly: true)
+        let container = try ModelContainer(for: Persistence.schema, configurations: [configuration])
+        let session = SessionStore(defaults: defaults)
+        let app = AppEnvironment(context: container.mainContext, session: session, defaults: defaults)
+
+        var coat = ClothingItem.draft(source: .library)
+        coat.name = "Navy coat"
+        try app.closet.upsert(coat)
+        var demo = ClothingItem.draft(source: .library, ownerKey: OwnerKey.demo)
+        demo.name = "Demo tee"
+        demo.isDemo = true
+        try app.closet.upsert(demo)
+        var profile = app.profile.profile
+        profile.displayName = "Previous Owner"
+        try app.profile.save(profile)
+
+        let first = UUID()
+        XCTAssertTrue(try app.adoptAccount(userID: first, isNewAccount: true))
+        XCTAssertFalse(app.closet.items.contains { $0.name == "Navy coat" })
+        XCTAssertTrue(app.closet.items.contains { $0.name == "Demo tee" })
+        XCTAssertEqual(app.profile.profile.displayName, "")
+
+        var shirt = ClothingItem.draft(source: .library)
+        shirt.name = "New shirt"
+        try app.closet.upsert(shirt)
+        XCTAssertFalse(try app.adoptAccount(userID: first, isNewAccount: false))
+        XCTAssertTrue(app.closet.items.contains { $0.name == "New shirt" })
+
+        XCTAssertTrue(try app.adoptAccount(userID: UUID(), isNewAccount: false))
+        XCTAssertFalse(app.closet.items.contains { $0.name == "New shirt" })
+        XCTAssertTrue(app.closet.items.contains { $0.name == "Demo tee" })
+    }
+
     func testCatalogIsConsistent() throws {
         let catalog = try DemoCatalog.load()
         XCTAssertEqual(catalog.items.count, 98)
@@ -89,6 +148,24 @@ final class RotationFoundationTests: XCTestCase {
         XCTAssertTrue(first.allSatisfy { $0.isDemo && $0.ownerKey == OwnerKey.demo })
         try seeder.seedIfNeeded()
         XCTAssertEqual(try repository.fetchAll().count, 98)
+    }
+
+    func testDailyEditKeepsASavedLookWhenAIArrives() {
+        let saved = sampleLook(.reliable, name: "Saved navy", saved: true)
+        let worn = sampleLook(.discovery, name: "Worn olive", worn: true)
+        let incoming = [
+            sampleLook(.reliable, name: "AI navy"),
+            sampleLook(.discovery, name: "AI olive"),
+            sampleLook(.elevated, name: "AI stone"),
+        ]
+        let adopted = DailyEditMerge.adopt(incoming, keeping: [saved, worn])
+        XCTAssertEqual(adopted.map(\.name), ["Saved navy", "Worn olive", "AI stone"])
+        XCTAssertEqual(adopted.map(\.intent), StylingIntent.allCases)
+        XCTAssertFalse(WeatherContext.unknown().reflectsLiveForecast)
+        var live = WeatherContext.manual(.mild)
+        live.isManual = false
+        live.temperatureC = 18
+        XCTAssertTrue(live.reflectsLiveForecast)
     }
 
     func testLocalDailyEditHasThreeDistinctIntents() throws {
@@ -204,6 +281,26 @@ final class RotationFoundationTests: XCTestCase {
         XCTAssertEqual(try container.mainContext.fetch(FetchDescriptor<DailyRecommendationRecord>()).count, 1)
         try repository.pruneBefore(day: "2026-11-30")
         XCTAssertNil(try repository.fetch(userID: "user", ownerKey: OwnerKey.demo, day: "2026-11-29", occasion: .office))
+    }
+
+    private func sampleLook(_ intent: StylingIntent, name: String, saved: Bool = false, worn: Bool = false) -> DailyLook {
+        DailyLook(
+            id: UUID(),
+            intent: intent,
+            name: name,
+            occasion: .everyday,
+            styleTags: [],
+            pieces: [OutfitPieceRef(id: UUID(), itemID: UUID(), role: .top, order: 0, isLocked: false, itemName: name)],
+            explanation: name,
+            palette: [],
+            layering: nil,
+            weatherNote: nil,
+            missingCategories: [],
+            source: saved || worn ? .local : .gemini,
+            feedback: nil,
+            isSaved: saved,
+            wornAt: worn ? .now : nil
+        )
     }
 
     private func demoItems() throws -> [ClothingItem] {

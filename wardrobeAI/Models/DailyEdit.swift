@@ -1,23 +1,23 @@
 import Foundation
 
 enum StylingIntent: String, Codable, CaseIterable, Identifiable, Hashable {
-    case reliable, elevated, discovery
+    case reliable, discovery, elevated
 
     var id: String { rawValue }
 
     var title: String {
         switch self {
-        case .reliable: "Reliable"
-        case .elevated: "Elevated"
-        case .discovery: "Discovery"
+        case .reliable: "Best Match"
+        case .discovery: "Discover Something New"
+        case .elevated: "Alternative Look"
         }
     }
 
     var brief: String {
         switch self {
-        case .reliable: "A cohesive, practical outfit that matches the wearer's established style."
-        case .elevated: "A more polished outfit built on deliberate color, texture, and layering."
-        case .discovery: "A wearable new combination, ideally using an underused piece."
+        case .reliable: "The strongest combination for this wardrobe, style, and weather."
+        case .discovery: "A wearable new way to wear clothes already in the closet."
+        case .elevated: "A different direction, silhouette, palette, or formality."
         }
     }
 }
@@ -27,9 +27,9 @@ enum RecommendationSource: String, Codable, Hashable {
 
     var label: String {
         switch self {
-        case .gemini: "Styled by Gemini"
-        case .local: "On-device stylist"
-        case .mixed: "Gemini with on-device fill-in"
+        case .gemini: "AI Styled"
+        case .local: "On-device Styled"
+        case .mixed: "AI Styled"
         }
     }
 }
@@ -51,6 +51,9 @@ struct WeatherContext: Codable, Hashable {
     var condition: String?
 
     var hasForecast: Bool { temperatureC != nil }
+
+    /// A live reading, as opposed to a manual band or a seasonal stand-in.
+    var reflectsLiveForecast: Bool { hasForecast && !isManual }
 
     var wantsRainLayer: Bool { (precipitationChance ?? 0) >= 0.4 }
 
@@ -231,5 +234,19 @@ enum DailyKey {
             hash = hash &* 0x100000001b3
         }
         return "\(lines.count)-\(String(hash, radix: 16))"
+    }
+}
+
+enum DailyEditMerge {
+    /// The morning generation plus explicit restyles. Further requests stay on device.
+    static let aiAttemptLimit = 3
+
+    /// Keeps looks the person already saved or wore, and fills the other intents from the incoming set.
+    static func adopt(_ incoming: [DailyLook], keeping current: [DailyLook]) -> [DailyLook] {
+        let protected = current.filter { $0.isSaved || $0.wornAt != nil }
+        let protectedIntents = Set(protected.map(\.intent))
+        let replacement = incoming.filter { !protectedIntents.contains($0.intent) }
+        let combined = protected + replacement
+        return StylingIntent.allCases.compactMap { intent in combined.first { $0.intent == intent } }
     }
 }

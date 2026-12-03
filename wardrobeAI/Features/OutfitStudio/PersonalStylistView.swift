@@ -1,7 +1,210 @@
 import SwiftUI
 
-/// The AI Stylist tab: pick one piece, and the stylist builds three looks around it from this closet.
+/// The AI Stylist tab: choose between AI styling and building an outfit by hand.
 struct PersonalStylistView: View {
+    @EnvironmentObject private var studio: OutfitStudioModel
+    @EnvironmentObject private var stylist: PersonalStylistStore
+    @EnvironmentObject private var tabs: TabRouter
+
+    var body: some View {
+        let items = stylist.items
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: RotationSpace.lg) {
+                    VStack(alignment: .leading, spacing: RotationSpace.xs) {
+                        Text("AI Stylist")
+                            .font(RotationFont.display.weight(.semibold))
+                            .foregroundStyle(RotationColor.ink)
+                        Text("Create outfits with AI or build one yourself.")
+                            .font(RotationFont.body)
+                            .foregroundStyle(RotationColor.secondary)
+                    }
+                    .padding(.top, RotationSpace.sm)
+                    if items.isEmpty {
+                        GettingStartedTasks { tabs.openAdd() }
+                    } else {
+                        HStack(alignment: .top, spacing: RotationSpace.sm) {
+                            Button {
+                                tabs.showsAIStylist = true
+                            } label: {
+                                AIStyleCard(art: StylistCardArt(items: items))
+                            }
+                            .buttonStyle(StylistCardStyle())
+                            .accessibilityLabel("Let AI style an outfit")
+                            .accessibilityHint("Get a complete look based on a piece, occasion, and your style")
+                            Button {
+                                studio.showsEditor = true
+                            } label: {
+                                ManualBuildCard(art: StylistCardArt(items: items))
+                            }
+                            .buttonStyle(StylistCardStyle())
+                            .accessibilityLabel("Build an outfit manually")
+                            .accessibilityHint("Pick pieces from your closet and save the outfit")
+                        }
+                    }
+                }
+                .padding(.horizontal, RotationSpace.lg)
+                .padding(.bottom, RotationSpace.xl)
+            }
+            .background(RotationColor.canvas)
+            .navigationBarTitleDisplayMode(.inline)
+            .navigationDestination(isPresented: $tabs.showsAIStylist) { AIStylistFlowView() }
+            .navigationDestination(isPresented: $studio.showsEditor) { OutfitEditorView() }
+        }
+        .onAppear { stylist.prepare() }
+    }
+}
+
+// MARK: - Landing cards
+
+/// The garments drawn on the landing cards: the user's own pieces when the closet has them.
+private struct StylistCardArt {
+    let top: ClothingItem
+    let bottom: ClothingItem
+    let shoes: ClothingItem
+
+    init(items: [ClothingItem]) {
+        func pick(_ category: ClothingCategory, _ fallback: ClothingItem) -> ClothingItem {
+            items.first { $0.category == category && GarmentIllustration.isAvailable(for: $0) } ?? fallback
+        }
+        top = pick(.tops, IntroGarments.sweater)
+        bottom = pick(.bottoms, IntroGarments.trousers)
+        shoes = pick(.shoes, IntroGarments.sneakers)
+    }
+}
+
+private struct StylistCardStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .scaleEffect(configuration.isPressed ? 0.98 : 1)
+            .animation(.easeOut(duration: 0.15), value: configuration.isPressed)
+    }
+}
+
+private struct StylistCardText: View {
+    let icon: String
+    let title: String
+    let message: String
+    let color: Color
+    let secondary: Color
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: RotationSpace.xs) {
+            Image(systemName: icon)
+                .font(.title2)
+                .foregroundStyle(color)
+                .padding(.bottom, RotationSpace.xxs)
+            Text(title)
+                .font(RotationFont.headline.weight(.semibold))
+                .foregroundStyle(color)
+                .minimumScaleFactor(0.8)
+                .fixedSize(horizontal: false, vertical: true)
+            Text(message)
+                .font(.footnote)
+                .foregroundStyle(secondary)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .multilineTextAlignment(.leading)
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+}
+
+private struct CardArrow: View {
+    let foreground: Color
+    let background: Color
+
+    var body: some View {
+        Image(systemName: "arrow.right")
+            .font(.body.weight(.semibold))
+            .foregroundStyle(foreground)
+            .frame(width: 44, height: 44)
+            .background(Circle().fill(background))
+    }
+}
+
+private struct AIStyleCard: View {
+    let art: StylistCardArt
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: RotationSpace.md) {
+            StylistCardText(
+                icon: "sparkles",
+                title: "Let AI style an outfit",
+                message: "Get a complete look based on a piece, occasion and your style.",
+                color: RotationColor.canvas,
+                secondary: RotationColor.canvas.opacity(0.8)
+            )
+            Spacer(minLength: 0)
+            ZStack(alignment: .bottomTrailing) {
+                ZStack {
+                    GarmentIllustration(item: art.top)
+                        .frame(width: 104)
+                        .offset(x: -24, y: -14)
+                    GarmentIllustration(item: art.bottom)
+                        .frame(width: 96)
+                        .offset(x: 30, y: -6)
+                    GarmentIllustration(item: art.shoes)
+                        .frame(width: 76)
+                        .offset(x: -16, y: 48)
+                }
+                .frame(maxWidth: .infinity, minHeight: 170)
+                CardArrow(foreground: RotationColor.ink, background: RotationColor.canvas)
+            }
+        }
+        .padding(RotationSpace.md)
+        .frame(maxWidth: .infinity, minHeight: 420, alignment: .topLeading)
+        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(RotationColor.ink))
+    }
+}
+
+private struct ManualBuildCard: View {
+    let art: StylistCardArt
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: RotationSpace.md) {
+            StylistCardText(
+                icon: "square.stack.3d.up",
+                title: "Build an outfit manually",
+                message: "Pick pieces from your closet, put them together and save your favorite outfits.",
+                color: RotationColor.ink,
+                secondary: RotationColor.secondary
+            )
+            Spacer(minLength: 0)
+            ZStack(alignment: .bottomTrailing) {
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 6), GridItem(.flexible(), spacing: 6)], spacing: 6) {
+                    tile { GarmentIllustration(item: art.top) }
+                    tile { GarmentIllustration(item: art.bottom) }
+                    tile { GarmentIllustration(item: art.shoes) }
+                    tile {
+                        Image(systemName: "plus")
+                            .font(.title3)
+                            .foregroundStyle(RotationColor.tertiary)
+                    }
+                }
+                .padding(.trailing, 28)
+                .padding(.bottom, 8)
+                CardArrow(foreground: RotationColor.canvas, background: RotationColor.ink)
+            }
+        }
+        .padding(RotationSpace.md)
+        .frame(maxWidth: .infinity, minHeight: 420, alignment: .topLeading)
+        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(RotationColor.well))
+    }
+
+    private func tile<Content: View>(@ViewBuilder _ content: () -> Content) -> some View {
+        content()
+            .padding(6)
+            .frame(maxWidth: .infinity)
+            .aspectRatio(1, contentMode: .fit)
+            .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(RotationColor.canvas.opacity(0.7)))
+            .overlay(RoundedRectangle(cornerRadius: 10, style: .continuous).stroke(RotationColor.hairline, lineWidth: 1))
+    }
+}
+
+// MARK: - AI flow
+
+/// Pick one piece, and the stylist builds three looks around it from this closet.
+struct AIStylistFlowView: View {
     @EnvironmentObject private var environment: AppEnvironment
     @EnvironmentObject private var session: SessionStore
     @EnvironmentObject private var closet: ClosetStore
@@ -11,51 +214,49 @@ struct PersonalStylistView: View {
     @EnvironmentObject private var tabs: TabRouter
     @State private var showsPicker = false
     @State private var refiningLook: AnchorLook?
+    @State private var showsBuilder = false
     @State private var feedback = 0
     @FocusState private var noteFocused: Bool
 
     var body: some View {
         let items = stylist.items
-        NavigationStack {
-            ScrollView {
-                VStack(alignment: .leading, spacing: RotationSpace.lg) {
-                    header
-                    if items.isEmpty {
-                        GettingStartedTasks { tabs.tab = .add }
-                    } else if stylist.readiness.canDress {
-                        anchorCard
-                        preferences
-                        noteField
-                        styleButton
-                        results(items)
-                    } else {
-                        VStack(alignment: .leading, spacing: RotationSpace.md) {
-                            EmptyState(title: "Not enough to style yet", message: stylist.readiness.guidance)
-                            Button("Add a piece") { tabs.tab = .add }
-                                .buttonStyle(RotationPrimaryButton())
-                        }
+        ScrollView {
+            VStack(alignment: .leading, spacing: RotationSpace.lg) {
+                header
+                if items.isEmpty {
+                    GettingStartedTasks { tabs.openAdd() }
+                } else if stylist.readiness.canDress {
+                    anchorCard
+                    preferences
+                    noteField
+                    styleButton
+                    results(items)
+                } else {
+                    VStack(alignment: .leading, spacing: RotationSpace.md) {
+                        EmptyState(title: "Not enough to style yet", message: stylist.readiness.guidance)
+                        Button("Add a piece") { tabs.openAdd() }
+                            .buttonStyle(RotationPrimaryButton())
                     }
-                    footer
-                }
-                .padding(RotationSpace.lg)
-            }
-            .scrollDismissesKeyboard(.interactively)
-            .background(RotationColor.canvas)
-            .navigationBarTitleDisplayMode(.inline)
-            .navigationDestination(isPresented: $studio.showsEditor) { OutfitEditorView() }
-            .navigationDestination(for: UUID.self) { id in ClothingDetailView(itemID: id) }
-            .sheet(isPresented: $showsPicker) {
-                AnchorPickerSheet(items: items, selection: stylist.anchorID) { id in
-                    stylist.select(anchor: id)
                 }
             }
-            .sheet(item: $refiningLook) { look in
-                AnchorRefineSheet(look: look, anchorID: stylist.result?.anchorID, items: items) { action in
-                    Task { await stylist.refine(lookID: look.id, action: action) }
-                } onOpenBuilder: {
-                    studio.load(draft: look.draft, occasion: look.occasion)
-                    studio.showsEditor = true
-                }
+            .padding(RotationSpace.lg)
+        }
+        .scrollDismissesKeyboard(.interactively)
+        .background(RotationColor.canvas)
+        .navigationBarTitleDisplayMode(.inline)
+        .navigationDestination(isPresented: $showsBuilder) { OutfitEditorView() }
+        .navigationDestination(for: UUID.self) { id in ClothingDetailView(itemID: id) }
+        .sheet(isPresented: $showsPicker) {
+            AnchorPickerSheet(items: items, selection: stylist.anchorID) { id in
+                stylist.select(anchor: id)
+            }
+        }
+        .sheet(item: $refiningLook) { look in
+            AnchorRefineSheet(look: look, anchorID: stylist.result?.anchorID, items: items) { action in
+                Task { await stylist.refine(lookID: look.id, action: action) }
+            } onOpenBuilder: {
+                studio.load(draft: look.draft, occasion: look.occasion)
+                showsBuilder = true
             }
         }
         .onAppear { stylist.prepare() }
@@ -67,8 +268,8 @@ struct PersonalStylistView: View {
 
     private var header: some View {
         VStack(alignment: .leading, spacing: RotationSpace.xs) {
-            Text("AI Stylist")
-                .font(RotationFont.display)
+            Text("Style an outfit")
+                .font(RotationFont.title)
                 .foregroundStyle(RotationColor.ink)
             Text("Great outfits start with what you already own.")
                 .font(.subheadline)
@@ -253,27 +454,6 @@ struct PersonalStylistView: View {
                 .foregroundStyle(RotationColor.secondary)
                 .fixedSize(horizontal: false, vertical: true)
         }
-    }
-
-    private var footer: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            Rectangle().fill(RotationColor.hairline).frame(height: 1)
-            Button {
-                studio.showsEditor = true
-            } label: {
-                Label("Build an outfit manually", systemImage: "rectangle.3.group")
-                    .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
-            }
-            .foregroundStyle(RotationColor.ink)
-            NavigationLink {
-                SavedOutfitsView()
-            } label: {
-                Label("Saved outfits", systemImage: "bookmark")
-                    .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
-            }
-            .foregroundStyle(RotationColor.ink)
-        }
-        .font(.body.weight(.medium))
     }
 
     // MARK: Actions

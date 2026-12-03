@@ -94,6 +94,7 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "D6B86ACE30BCC1900066A351"
             BuildableName = "wardrobeAI.app"
+            BlueprintName = "wardrobeAI"
             ReferencedContainer = "container:wardrobeAI.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>

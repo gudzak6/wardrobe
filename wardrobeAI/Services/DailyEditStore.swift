@@ -6,6 +6,7 @@ import Foundation
 final class DailyEditStore: ObservableObject {
     @Published private(set) var edit: DailyRecommendations?
     @Published private(set) var isGenerating = false
+    @Published private(set) var isRefreshing = false
     @Published private(set) var refining: Set<UUID> = []
     @Published private(set) var notice: String?
     @Published private(set) var occasion: Occasion
@@ -58,24 +59,13 @@ final class DailyEditStore: ObservableObject {
 
     // MARK: Loading
 
-    /// Cheap when today's looks are cached; only calls Gemini on the first visit of the day.
+    /// Shows a cached or on-device edit immediately, then replaces it when today's AI edit arrives.
     func prepare() async {
-        if userID == nil { userID = await GeminiGateway.currentUserID() }
         let stored = Self.storedOccasion(defaults) ?? .everyday
         if stored != occasion { occasion = stored }
-        let day = DailyKey.day()
-        if let edit, edit.day == day, edit.occasion == occasion, edit.ownerKey == ownerKey {
-            reconcileWardrobe()
-            return
-        }
-        if let cached = try? repository.fetch(userID: resolvedUserID, ownerKey: ownerKey, day: day, occasion: occasion) {
-            edit = cached
-            notice = nil
-            StylistTiming.log("daily-cache-hit", ["day": day, "occasion": occasion.rawValue, "source": cached.source.rawValue])
-            reconcileWardrobe()
-            return
-        }
-        await generate()
+        ensureVisible()
+        if userID == nil { userID = await GeminiGateway.currentUserID() }
+        await refreshAI(force: false)
     }
 
     func select(_ next: Occasion) async {
@@ -88,102 +78,162 @@ final class DailyEditStore: ObservableObject {
 
     func regenerateAll() async {
         regenerations += 1
-        await generate(force: true)
+        guard aiAttempts < DailyEditMerge.aiAttemptLimit else {
+            notice = "Today's AI restyles are used. These looks were styled on this device."
+            StylistTiming.log("fallback-activation", ["reason": "limit"])
+            return
+        }
+        await refreshAI(force: true)
     }
 
-    func generate(force: Bool = false) async {
-        let key = cacheKey
+    /// Puts today's saved edit, or a new on-device edit, on screen before any network call.
+    private func ensureVisible() {
+        let day = DailyKey.day()
+        if let edit, edit.day == day, edit.occasion == occasion, edit.ownerKey == ownerKey, !edit.looks.isEmpty {
+            reconcileWardrobe()
+            return
+        }
+        if let cached = try? repository.fetch(userID: resolvedUserID, ownerKey: ownerKey, day: day, occasion: occasion), !cached.looks.isEmpty {
+            edit = cached
+            notice = nil
+            StylistTiming.log("daily-cache-hit", ["day": day, "occasion": occasion.rawValue, "source": cached.source.rawValue])
+            reconcileWardrobe()
+            return
+        }
+        publishLocal(weather: weather.context, replacing: [])
+    }
+
+    private func refreshAI(force: Bool) async {
+        let key = cacheKey + (force ? "|force" : "")
         if let inFlight, inFlight.key == key {
             await inFlight.task.value
             return
         }
-        let previous = force ? edit?.looks ?? [] : []
-        let task = Task { await self.performGenerate(previous: previous) }
+        let task = Task { await self.performRefresh(force: force) }
         inFlight = (key, task)
         await task.value
         if inFlight?.key == key { inFlight = nil }
     }
 
-    private func performGenerate(previous: [DailyLook]) async {
+    private func performRefresh(force: Bool) async {
         let started = Date()
         activeGenerations += 1
-        isGenerating = true
+        isRefreshing = true
         defer {
             activeGenerations -= 1
-            isGenerating = activeGenerations > 0
+            isRefreshing = activeGenerations > 0
+            isGenerating = false
         }
-        let targetOccasion = occasion
-        let owner = ownerKey
-        let day = DailyKey.day()
-
-        if weather.isAuthorized { await weather.refresh() }
-        let context = weather.context
-        let wardrobe = items
         guard readiness.canDress else {
             edit = nil
             notice = nil
             return
         }
+        if weather.isAuthorized { await weather.refresh() }
+        let context = weather.context
+        let targetOccasion = occasion
+        let owner = ownerKey
+        let day = DailyKey.day()
+        guard targetOccasion == occasion, owner == ownerKey else { return }
 
+        let weatherChanged = edit.map { $0.weather.band != context.band } ?? false
+        let wardrobe = items
         var history = personalization(wardrobe)
-        history.previousSuggestions = previous.map { .init(name: $0.name, itemIds: $0.itemIDs.map(\.uuidString)) }
+        history.previousSuggestions = (edit?.looks ?? []).map { .init(name: $0.name, itemIds: $0.itemIDs.map(\.uuidString)) }
+        await ClosetSync.syncDailyContext(profile: profile.profile, weather: context, history: history)
+        if !force, let edit, edit.source == .gemini, !weatherChanged, edit.day == day {
+            return
+        }
+        if (force || weatherChanged) && aiAttempts >= DailyEditMerge.aiAttemptLimit {
+            notice = "Today's AI restyles are used. These looks were styled on this device."
+            StylistTiming.log("fallback-activation", ["reason": "limit"])
+            return
+        }
+        if edit == nil || edit?.looks.isEmpty == true {
+            publishLocal(weather: context, replacing: [])
+        }
+
         let intents = StylingIntent.allCases
-        var looks: [DailyLook] = []
-        var model: String?
-        let envelope = await GeminiGateway.dailyLooks(
-            items: wardrobe,
+        StylistTiming.log("ai-request-started", ["force": force ? "1" : "0", "occasion": targetOccasion.rawValue])
+        let scheduled = await GeminiGateway.scheduledDaily(
             occasion: targetOccasion,
             weather: context,
             profile: profile.profile,
             history: history,
-            intents: intents
+            intents: intents,
+            force: force || weatherChanged
         )
-        if let envelope {
-            looks = stylist.validate(envelope.outfits, intents: intents, items: wardrobe, occasion: targetOccasion, weather: context)
-            model = envelope.model
+        let validated = stylist.validate(
+            scheduled?.outfits ?? [],
+            intents: intents,
+            items: wardrobe,
+            occasion: targetOccasion,
+            weather: context
+        )
+        if scheduled?.source == "gemini", !validated.isEmpty {
+            let adopted = DailyEditMerge.adopt(validated, keeping: edit?.looks ?? [])
+            let looks = adopted.isEmpty ? validated : adopted
+            publish(looks, weather: context, model: scheduled?.model, day: day, occasion: targetOccasion, owner: owner)
+            if force || weatherChanged { recordAIAttempt() }
+            notice = nil
+            StylistTiming.log("ai-recovered", [
+                "source": edit?.source.rawValue ?? "gemini",
+                "ms": PersonalStylistStore.milliseconds(since: started),
+            ])
+            return
         }
-        let covered = Set(looks.map(\.intent))
-        let missing = intents.filter { !covered.contains($0) }
-        if !missing.isEmpty {
-            looks += stylist.localLooks(
-                items: wardrobe, occasion: targetOccasion, weather: context, profile: profile.profile,
-                history: history, intents: missing, existing: looks + previous,
-                seed: stylist.dayIndex() + regenerations * 3
-            )
+
+        let reason = scheduled?.skipped ?? (scheduled == nil ? "unreachable" : "invalid-response")
+        StylistTiming.log("fallback-activation", ["reason": reason, "ms": PersonalStylistStore.milliseconds(since: started)])
+        if edit?.looks.isEmpty != false {
+            publishLocal(weather: context, replacing: [])
         }
-        let request = stylist.request(occasion: targetOccasion, weather: context, profile: profile.profile)
+    }
+
+    private func publishLocal(weather: WeatherContext, replacing previous: [DailyLook]) {
+        let wardrobe = items
+        guard readiness.canDress else { return }
+        let history = personalization(wardrobe)
+        let intents = StylingIntent.allCases
+        let existing = previous.filter { $0.isSaved || $0.wornAt != nil }
+        let missing = intents.filter { intent in !existing.contains { $0.intent == intent } }
+        var looks = existing
+        looks += stylist.localLooks(
+            items: wardrobe, occasion: occasion, weather: weather, profile: profile.profile,
+            history: history, intents: missing, existing: existing,
+            seed: stylist.dayIndex() + regenerations * 3
+        )
+        let request = stylist.request(occasion: occasion, weather: weather, profile: profile.profile)
         looks = stylist.diversify(looks, items: wardrobe, request: request)
             .sorted { (intents.firstIndex(of: $0.intent) ?? 0) < (intents.firstIndex(of: $1.intent) ?? 0) }
+        publish(Array(looks.prefix(3)), weather: weather, model: nil, day: DailyKey.day(), occasion: occasion, owner: ownerKey)
+        StylistTiming.log("fallback-activation", ["reason": "shown", "looks": "\(looks.count)"])
+    }
 
+    private func publish(_ looks: [DailyLook], weather: WeatherContext, model: String?, day: String, occasion: Occasion, owner: String) {
         let result = DailyRecommendations(
             userID: resolvedUserID,
             ownerKey: owner,
             day: day,
-            occasion: targetOccasion,
-            weather: context,
-            looks: Array(looks.prefix(3)),
+            occasion: occasion,
+            weather: weather,
+            looks: looks,
             generatedAt: .now,
-            wardrobeVersion: DailyKey.wardrobeVersion(wardrobe),
+            wardrobeVersion: DailyKey.wardrobeVersion(items),
             model: model
         )
         try? repository.save(result)
         try? repository.pruneBefore(day: day)
-        StylistTiming.log("daily-generated", [
-            "source": result.source.rawValue, "looks": "\(result.looks.count)",
-            "ms": PersonalStylistStore.milliseconds(since: started),
-        ])
-        guard targetOccasion == occasion, owner == ownerKey else { return }
+        guard occasion == self.occasion, owner == ownerKey else { return }
         edit = result
-        notice = nil
+        isGenerating = false
     }
 
-    var sourceNote: String? {
-        switch edit?.source {
-        case .local: "AI styling was unavailable, so Rotation's on-device stylist chose these from your closet."
-        case .mixed: "Some looks came from the on-device stylist because the AI suggestion could not be matched to your closet."
-        default: nil
-        }
-    }
+    private var attemptsKey: String { "rotation.daily.aiAttempts.\(DailyKey.day())" }
+    private var aiAttempts: Int { defaults.integer(forKey: attemptsKey) }
+    private func recordAIAttempt() { defaults.set(aiAttempts + 1, forKey: attemptsKey) }
+
+    var sourceNote: String? { nil }
 
     // MARK: Refinement
 

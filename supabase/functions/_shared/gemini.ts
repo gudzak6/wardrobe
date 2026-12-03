@@ -61,8 +61,8 @@ export async function generateContent(body: unknown, deadlineMs = DEADLINE_MS): 
     }
     if (response.ok) {
       const parsed = await response.json();
-      const text = parsed?.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (typeof text !== "string" || text.length === 0) throw new Error("Gemini returned no text.");
+      const text = responseText(parsed);
+      if (text.length === 0) throw new Error("Gemini returned no text.");
       const usage = parsed?.usageMetadata ?? {};
       return {
         text,
@@ -86,6 +86,29 @@ export async function generateContent(body: unknown, deadlineMs = DEADLINE_MS): 
     await new Promise((resolve) => setTimeout(resolve, asked));
   }
   throw new Error(lastError);
+}
+
+/** Flash models put reasoning in a thought part. The outfit JSON is the remaining text. */
+function responseText(parsed: { candidates?: Array<{ content?: { parts?: Array<{ text?: string; thought?: boolean }> } }> }): string {
+  const parts = parsed?.candidates?.[0]?.content?.parts ?? [];
+  return parts
+    .filter((part) => part?.thought !== true && typeof part?.text === "string")
+    .map((part) => part.text as string)
+    .join("")
+    .trim();
+}
+
+export function estimatedCostUsd(inputTokens: number | null, outputTokens: number | null): number | null {
+  if (inputTokens == null && outputTokens == null) return null;
+  const inputRate = Number(Deno.env.get("GEMINI_INPUT_USD_PER_MILLION") ?? "0.30");
+  const outputRate = Number(Deno.env.get("GEMINI_OUTPUT_USD_PER_MILLION") ?? "2.50");
+  const input = ((inputTokens ?? 0) * (Number.isFinite(inputRate) ? inputRate : 0.30)) / 1_000_000;
+  const output = ((outputTokens ?? 0) * (Number.isFinite(outputRate) ? outputRate : 2.50)) / 1_000_000;
+  return Math.round((input + output) * 1_000_000) / 1_000_000;
+}
+
+export function logDaily(fields: Record<string, unknown>) {
+  console.log(JSON.stringify({ event: "daily-edit", at: new Date().toISOString(), ...fields }));
 }
 
 export function jsonResponse(payload: unknown, status = 200): Response {
